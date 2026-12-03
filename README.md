@@ -38,3 +38,13 @@ Note: For the time being, the instruction set and custom commands to be added to
 
 * If you are using a Linux distribution, navigate to the ".config/opencode" directory and copy the AGENTS.md file there.
 * For custom commands, navigate to the ".config/opencode/commands" directory and copy your custom commands there.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=OpenSoftware-World%2FAI-SDS&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=OpenSoftware-World/AI-SDS&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=OpenSoftware-World/AI-SDS&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=OpenSoftware-World/AI-SDS&type=date&legend=top-left" />
+ </picture>
+</a>

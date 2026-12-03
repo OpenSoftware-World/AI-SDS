@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dokümantasyon — AI-SDS</title>
+  <meta name="description" content="AI-SDS kurulumu, AGENTS.md kuralları, ask agent'ı, özel komutlar, skill'ler ve kullanım örnekleri.">
+  <meta name="theme-color" content="#f6f6f4">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Dokümantasyon — AI-SDS">
+  <meta property="og:description" content="AI-SDS'yi kurun, kuralları anlayın ve komutlar ile skill'leri kendi projelerinizde kullanın.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('aisds-theme');
+        var lang = localStorage.getItem('aisds-lang');
+        if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (lang !== 'tr' && lang !== 'en') lang = 'tr';
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('lang', lang);
+      } catch (e) { /* storage disabled: keep defaults */ }
+    })();
+  </script>
+</head>
+<body class="docs-page">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">İçeriğe geç</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Ana menü" data-i18n-attr="aria-label:nav.label">
+      <a class="brand" href="index.html" aria-label="AI-SDS ana sayfa" data-i18n-attr="aria-label:brand.home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <span class="brand-name">AI-SDS</span>
+          <span class="brand-sub" data-i18n="brand.sub">talimat seti</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menüyü aç">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#neden" data-i18n="nav.about">Neden</a>
+        <a href="index.html#icerik" data-i18n="nav.content">İçerik</a>
+        <a href="index.html#katalog" data-i18n="nav.catalog">Katalog</a>
+        <a href="index.html#kurulum" data-i18n="nav.install">Kurulum</a>
+        <a href="index.html#sss" data-i18n="nav.faq">SSS</a>
+        <a href="docs.html" aria-current="page" data-i18n="nav.docs">Dokümanlar</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn lang-btn" id="langToggle" type="button" aria-label="Dili değiştir: English">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/>
+          </svg>
+          <span id="langLabel">EN</span>
+        </button>
+        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Karanlık temaya geç" data-i18n-attr="aria-label:theme.toDark">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+        </button>
+        <a class="icon-btn github-btn" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer" aria-label="GitHub deposu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.6.5.5 5.7.5 12.1c0 5.1 3.3 9.5 7.9 11 .6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4 18.9 4.3 18.9 4.3c.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-11C23.5 5.7 18.4.5 12 .5Z"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1" class="docs-main">
+    <section class="docs-hero">
+      <div class="container">
+        <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span><span data-i18n="docs.hero.eyebrow">Dokümantasyon</span></p>
+        <h1 class="display reveal" data-i18n-html="docs.hero.title">AI-SDS'yi baştan<br>sona öğren.</h1>
+        <p class="lede reveal" data-i18n="docs.hero.lede">Kurulumdan günlük kullanıma kadar depodaki her parçanın ne işe yaradığını, neyi değiştirdiğini ve neyi değiştirmediğini bu sayfada bulabilirsiniz.</p>
+        <div class="docs-meta reveal">
+          <span data-i18n="docs.meta.lang">Dil: Türkçe</span>
+          <span data-i18n="docs.meta.license">Lisans: GPL-2.0</span>
+          <span data-i18n="docs.meta.tested">Test: opencode</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container docs-layout">
+      <aside class="toc" aria-labelledby="tocTitle">
+        <h2 id="tocTitle" data-i18n="docs.toc.title">İçindekiler</h2>
+        <nav aria-label="Sayfa içi gezinme" data-i18n-attr="aria-label:docs.toc.label">
+          <a href="#genel-bakis" data-i18n="docs.toc.overview">Genel bakış</a>
+          <a href="#gereksinimler" data-i18n="docs.toc.requirements">Gereksinimler</a>
+          <a href="#kurulum" data-i18n="docs.toc.install">Kurulum</a>
+          <a href="#agents-md" data-i18n="docs.toc.agents">AGENTS.md</a>
+          <a href="#agent-ask" data-i18n="docs.toc.ask">ask agent'ı</a>
+          <a href="#komutlar" data-i18n="docs.toc.commands">Komutlar</a>
+          <a href="#skills" data-i18n="docs.toc.skills">Skill'ler</a>
+          <a href="#kullanim" data-i18n="docs.toc.usage">Kullanım örnekleri</a>
+          <a href="#dogrulama" data-i18n="docs.toc.limits">Sınırlar ve doğrulama</a>
+          <a href="#katki" data-i18n="docs.toc.contribute">Katkı ve lisans</a>
+        </nav>
+      </aside>
+
+      <article class="prose">
+        <section id="genel-bakis">
+          <p class="section-index"><span>01</span> <span data-i18n="docs.overview.eyebrow">Genel bakış</span></p>
+          <h2 data-i18n="docs.overview.title">AI-SDS nedir?</h2>
+          <p data-i18n="docs.overview.p1">AI-SDS (AI Software Development System), yapay zekâ destekli kodlama araçlarıyla çalışırken daha sistematik ve doğru mimari kararlar alınmasına yardımcı olmak için hazırlanmış bir talimat setidir. Bir uygulama veya kütüphane değildir; markdown dosyalarından oluşur.</p>
+          <p data-i18n="docs.overview.p2">Proje iki tür kullanıcıyı hedefler: "vibe coding" yaklaşımıyla uygulama geliştiren veya geliştirmeye hazırlanan kişiler ve AI araçlarını kendi projelerindeki belirli işler için kullanmak isteyen geliştiriciler.</p>
+          <div class="callout">
+            <strong data-i18n="docs.overview.calloutTitle">Temel fikir</strong>
+            <p data-i18n="docs.overview.callout">Daha fazla kod değil, daha öngörülebilir yazılım. Kurallar; inceleme, planlama, doğrulama ve dürüst raporlama üzerine kuruludur.</p>
+          </div>
+          <h3 data-i18n="docs.overview.partsTitle">Dört parça</h3>
+          <ul>
+            <li data-i18n-html="docs.overview.part1"><code>AGENTS.md</code> — kodlama agent'ları için 11 bölümlük sistematik kural seti.</li>
+            <li data-i18n-html="docs.overview.part2"><code>commands/</code> — tekrar eden işleri tek çağrıya indiren dört özel komut.</li>
+            <li data-i18n-html="docs.overview.part3"><code>agents/</code> — yalnızca soru-cevap için tasarlanmış salt-okunur <code>ask</code> agent'ı.</li>
+            <li data-i18n-html="docs.overview.part4"><code>skills/</code> — ihtiyaç anında çağrılan on yeniden kullanılabilir beceri.</li>
+          </ul>
+        </section>
+
+        <section id="gereksinimler">
+          <p class="section-index"><span>02</span> <span data-i18n="docs.req.eyebrow">Gereksinimler</span></p>
+          <h2 data-i18n="docs.req.title">Başlamadan önce</h2>
+          <ul>
+            <li data-i18n="docs.req.l1">Bir terminal ve dosya kopyalama yetkisi.</li>
+            <li data-i18n="docs.req.l2">Depoyu klonlamak için Git (alternatif olarak GitHub'dan ZIP indirebilirsiniz).</li>
+            <li data-i18n="docs.req.l3">opencode kurulu ve yapılandırılmış bir ortam.</li>
+            <li data-i18n="docs.req.l4">Talimatları okuyup kendi iş akışınıza uygunluğunu değerlendirecek zaman.</li>
+          </ul>
+          <p data-i18n="docs.req.note">AI-SDS şu ana kadar yalnızca opencode üzerinde test edilmiştir. Başka bir araç kullanıyorsanız dosya yapısını o aracın beklediği biçime uyarlamanız gerekir.</p>
+        </section>
+
+        <section id="kurulum">
+          <p class="section-index"><span>03</span> <span data-i18n="docs.install.eyebrow">Kurulum</span></p>
+          <h2 data-i18n="docs.install.title">Dosyaları yapılandırma dizinine kopyala</h2>
+          <p data-i18n-html="docs.install.p1">README'de Linux dağıtımları için <code>~/.config/opencode</code> dizini işaret edilir. Aşağıdaki komutlar depoyu klonlar ve dosyaları ilgili alt klasörlere kopyalar.</p>
+          <div class="code-block">
+            <div class="code-head">
+              <span class="code-lang">bash</span>
+              <button class="copy-btn" type="button" data-copy-target="docsInstallCode">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                <span data-i18n="install.copy">Kopyala</span>
+              </button>
+            </div>
+<pre id="docsInstallCode"><code>git clone https://github.com/OpenSoftware-World/AI-SDS.git
+mkdir -p ~/.config/opencode/{commands,agents,skills}
+cp AI-SDS/AGENTS.md ~/.config/opencode/
+cp AI-SDS/commands/*.md ~/.config/opencode/commands/
+cp AI-SDS/agents/*.md ~/.config/opencode/agents/
+cp -r AI-SDS/skills/* ~/.config/opencode/skills/</code></pre>
+            <div class="code-foot"><span data-i18n="install.code.note">Linux / macOS · opencode yapılandırma yolu</span><span class="code-status" aria-live="polite"></span></div>
+          </div>
+          <p data-i18n="docs.install.p2">Kopyalama sonrası yeni bir opencode oturumu açın. Kuralların yüklendiğini görmek için küçük bir görev verin ve agent'ın önce projeyi inceleyip incelemediğini gözlemleyin.</p>
+          <h3 data-i18n="docs.install.verifyTitle">Kurulumu doğrulama</h3>
+          <div class="code-block">
+            <div class="code-head"><span class="code-lang">bash</span></div>
+<pre><code>ls ~/.config/opencode/AGENTS.md
+ls ~/.config/opencode/commands/
+ls ~/.config/opencode/skills/</code></pre>
+          </div>
+        </section>
+
+        <section id="agents-md">
+          <p class="section-index"><span>04</span> <span data-i18n="docs.agents.eyebrow">Çekirdek</span></p>
+          <h2 data-i18n="docs.agents.title">AGENTS.md — 11 bölüm kural</h2>
+          <p data-i18n="docs.agents.p1">Bu dosya, kodlama agent'ının çalışma biçimini tanımlar. Amaç modeli yavaşlatmak değil; değişiklik yapmadan önce düşünmesini ve işi kanıtla bitirmesini sağlamaktır.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th data-i18n="docs.agents.th1">Bölüm</th><th data-i18n="docs.agents.th2">Ne tanımlar?</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-i18n="docs.agents.s0">Kısa rol tanımı</td><td data-i18n="docs.agents.d0">Agent'ın uzman bir yazılım geliştirici gibi davranması.</td></tr>
+                <tr><td data-i18n="docs.agents.s1">Dalkavukluk yapma</td><td data-i18n="docs.agents.d1">Dürüstlük, belirsizlikte bunu söyleme, kanıta dayalı iletişim.</td></tr>
+                <tr><td data-i18n="docs.agents.s2">Genel kurallar</td><td data-i18n="docs.agents.d2">Dil, SOLID/Clean Code, kapsam dışına çıkmama, kullanıcıya açıklama.</td></tr>
+                <tr><td data-i18n="docs.agents.s3">Kodlamaya başlarken</td><td data-i18n="docs.agents.d3">Projeyi, README'yi ve mimariyi değişiklikten önce inceleme.</td></tr>
+                <tr><td data-i18n="docs.agents.s4">Kod yazım kalitesi</td><td data-i18n="docs.agents.d4">Okunabilirlik, isimlendirme, tekrarı azaltma, hata yönetimi.</td></tr>
+                <tr><td data-i18n="docs.agents.s5">Kod güvenliği</td><td data-i18n="docs.agents.d5">Gizli bilgileri koda yazmama, riskli komutlarda onay isteme.</td></tr>
+                <tr><td data-i18n="docs.agents.s6">Hata ayıklama</td><td data-i18n="docs.agents.d6">Hatayı yeniden üretme, kaynağı bulma, çözümü açıklama.</td></tr>
+                <tr><td data-i18n="docs.agents.s7">Arayüz tasarımı</td><td data-i18n="docs.agents.d7">Özgün, erişilebilir ve akıcı arayüzler.</td></tr>
+                <tr><td data-i18n="docs.agents.s8">Projeyi test etme</td><td data-i18n="docs.agents.d8">Mevcut test altyapısını kullanma; tüm testler çalışmadan bitmiş dememe.</td></tr>
+                <tr><td data-i18n="docs.agents.s9">Bağımlılık ve araçlar</td><td data-i18n="docs.agents.d9">Gereksiz bağımlılıktan kaçınma, açık kaynağı önceleme.</td></tr>
+                <tr><td data-i18n="docs.agents.s10">Dosya ve git yönetimi</td><td data-i18n="docs.agents.d10">İlgisiz dosyalara dokunmama, onaysız riskli işlem yapmama.</td></tr>
+                <tr><td data-i18n="docs.agents.s11">Çalışma sistemi ve iş sonu</td><td data-i18n="docs.agents.d11">Planlama, belirsizliği bildirme ve yapılan işi özetleyen rapor.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="agent-ask">
+          <p class="section-index"><span>05</span> <span data-i18n="docs.ask.eyebrow">Agent</span></p>
+          <h2 data-i18n="docs.ask.title">ask — salt-okunur soru-cevap</h2>
+          <p data-i18n="docs.ask.p1">Yalnızca soru sorup cevap almak istediğinizde kullanılan bir primary agent. Yapılandırmasında tüm eylem izinleri reddedilmiştir; bu yüzden dosya değiştirmez veya komut çalıştırmaz.</p>
+          <ul>
+            <li data-i18n="docs.ask.l1">Skill veya özel komut kullanamaz.</li>
+            <li data-i18n="docs.ask.l2">Rahatsız edici konulardan kaçınır.</li>
+            <li data-i18n="docs.ask.l3">Sağlık konularında kesin bilgi vermez.</li>
+          </ul>
+          <p data-i18n="docs.ask.p2">Kod üzerinde değişiklik yapmak yerine yalnızca bir konuyu anlamak istediğinizde bu agent'ı seçmek, yanlışlıkla dosya değiştirilmesini önler.</p>
+        </section>
+
+        <section id="komutlar">
+          <p class="section-index"><span>06</span> <span data-i18n="docs.commands.eyebrow">Komutlar</span></p>
+          <h2 data-i18n="docs.commands.title">Dört özel komut</h2>
+          <p data-i18n-html="docs.commands.p1">Komutlar, <code>commands/</code> klasöründeki markdown dosyalarıdır. opencode içinde çağrıldıklarında ilgili iş akışını başlatırlar.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th data-i18n="docs.commands.th1">Komut</th><th data-i18n="docs.commands.th2">Ne yapar?</th><th data-i18n="docs.commands.th3">Kodu değiştirir?</th></tr></thead>
+              <tbody>
+                <tr><td><code>/review</code></td><td data-i18n="docs.commands.review">Dil seçimi, teknolojiler, mimari, mantıksal hatalar ve AI gereksinimi açısından projeyi inceler.</td><td data-i18n="docs.commands.no">Hayır</td></tr>
+                <tr><td><code>/docs</code></td><td data-i18n="docs.commands.docs">Projeyi inceleyip rehber niteliğinde dökümanlar üretir.</td><td data-i18n="docs.commands.no">Hayır</td></tr>
+                <tr><td><code>/create-test</code></td><td data-i18n="docs.commands.createTest">Projeye uygun, doğruluğu kanıtlanabilir testler yazar.</td><td data-i18n="docs.commands.test">Test dosyaları ekler</td></tr>
+                <tr><td><code>/run-test</code></td><td data-i18n="docs.commands.runTest">Mevcut testleri tespit eder, çalıştırır ve sonuçları önceliklendirir.</td><td data-i18n="docs.commands.no">Hayır</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="skills">
+          <p class="section-index"><span>07</span> <span data-i18n="docs.skills.eyebrow">Skill'ler</span></p>
+          <h2 data-i18n="docs.skills.title">On yeniden kullanılabilir beceri</h2>
+          <p data-i18n="docs.skills.p1">Her skill, belirli bir işin nasıl yapılacağını adım adım anlatır. Agent ilgili beceriyi yalnızca ihtiyaç duyduğunda yükler; böylece bağlam gereksiz yere şişmez.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th data-i18n="docs.skills.th1">Skill</th><th data-i18n="docs.skills.th2">Ne yapar?</th></tr></thead>
+              <tbody>
+                <tr><td><code>check-management</code></td><td data-i18n="docs.skills.check">İş sonu denetimi yapar; sorunları kanıtlarıyla raporlar.</td></tr>
+                <tr><td><code>create-readme</code></td><td data-i18n="docs.skills.readme">Dürüst ve sade bir README.md hazırlar.</td></tr>
+                <tr><td><code>create-docs</code></td><td data-i18n="docs.skills.docs">Kullanıcıya rehberlik eden dökümanlar üretir.</td></tr>
+                <tr><td><code>git-management</code></td><td data-i18n="docs.skills.git">Değişiklikleri tespit edip commit hazırlar; gizli bilgileri korur.</td></tr>
+                <tr><td><code>create-website</code></td><td data-i18n="docs.skills.website">Özgün ve erişilebilir web sitesi tasarlama rehberi.</td></tr>
+                <tr><td><code>create-webapp</code></td><td data-i18n="docs.skills.webapp">Web uygulaması geliştirme rehberi.</td></tr>
+                <tr><td><code>create-skill</code></td><td data-i18n="docs.skills.skill">Yeni bir skill oluşturur.</td></tr>
+                <tr><td><code>review-docs</code></td><td data-i18n="docs.skills.reviewDocs">Dökümanları proje ve kaynak kodla karşılaştırarak değerlendirir.</td></tr>
+                <tr><td><code>python-requirements</code></td><td data-i18n="docs.skills.python">Python bağımlılıkları için requirements.txt oluşturur.</td></tr>
+                <tr><td><code>create-question</code></td><td data-i18n="docs.skills.question">Belirsizlikte net sorular ve seçenekler oluşturur.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="kullanim">
+          <p class="section-index"><span>08</span> <span data-i18n="docs.usage.eyebrow">Kullanım</span></p>
+          <h2 data-i18n="docs.usage.title">Günlük akışta nasıl kullanılır?</h2>
+          <p data-i18n="docs.usage.p1">Kurallar yüklendikten sonra doğal dilde görev verabilir veya ilgili komutu çağırabilirsiniz. Aşağıdaki örnekler, tipik kullanım senaryolarını gösterir.</p>
+          <div class="example-grid">
+            <div class="example">
+              <span class="tag" data-i18n="docs.usage.e1.tag">İnceleme</span>
+              <p data-i18n="docs.usage.e1.text">"Bu projeyi /review komutuyla incele ve mimari açıdan zayıf noktaları kanıtlarıyla raporla."</p>
+            </div>
+            <div class="example">
+              <span class="tag" data-i18n="docs.usage.e2.tag">Test</span>
+              <p data-i18n="docs.usage.e2.text">"/create-test ile bu proje için gerçekten gerekli testleri yaz; ardından /run-test ile çalıştır."</p>
+            </div>
+            <div class="example">
+              <span class="tag" data-i18n="docs.usage.e3.tag">Döküman</span>
+              <p data-i18n="docs.usage.e3.text">"create-docs becerisini kullanarak kurulum ve kullanım dökümanlarını hazırla."</p>
+            </div>
+            <div class="example">
+              <span class="tag" data-i18n="docs.usage.e4.tag">Commit</span>
+              <p data-i18n="docs.usage.e4.text">"git-management becerisiyle yalnızca bu özellikle ilgili değişiklikleri commit et."</p>
+            </div>
+          </div>
+          <p data-i18n="docs.usage.p2">Komut çağrıları aracın sürümüne göre değişebilir. opencode içinde komut adını yazdığınızda otomatik tamamlama yardımcı olur.</p>
+        </section>
+
+        <section id="dogrulama">
+          <p class="section-index"><span>09</span> <span data-i18n="docs.limits.eyebrow">Sınırlar ve doğrulama</span></p>
+          <h2 data-i18n="docs.limits.title">Çıktıyı doğrulamak sizin sorumluluğunuzda</h2>
+          <p data-i18n="docs.limits.p1">Talimat seti kaliteyi artırmayı hedefler; ancak hiçbir model %100 doğru değildir. Bu nedenle üretilen kodu ve raporları kendi gözünüzle kontrol edin.</p>
+          <ul>
+            <li data-i18n="docs.limits.l1">Kuralların kendi geliştirme sürecinizle uyumlu olup olmadığını kontrol edin.</li>
+            <li data-i18n="docs.limits.l2">Kritik güvenlik kararlarını AI'ya bırakmayın; kanıt isteyin.</li>
+            <li data-i18n="docs.limits.l3">Farklı modellerde sonuçları karşılaştırın ve bulgularınızı paylaşın.</li>
+            <li data-i18n="docs.limits.l4">Testlerin gerçekten çalıştığını ve kapsamının yeterli olduğunu doğrulayın.</li>
+          </ul>
+          <div class="callout callout-warn">
+            <strong data-i18n="docs.limits.calloutTitle">Önemli</strong>
+            <p data-i18n="docs.limits.callout">Proje şu anda yalnızca opencode üzerinde test edilmiştir ve talimatlar Türkçedir. Başka araçlarda veya dillerde davranış farklı olabilir.</p>
+          </div>
+        </section>
+
+        <section id="katki">
+          <p class="section-index"><span>10</span> <span data-i18n="docs.contribute.eyebrow">Katkı</span></p>
+          <h2 data-i18n="docs.contribute.title">Katkı ve lisans</h2>
+          <p data-i18n="docs.contribute.p1">Proje GNU GPL v2 lisansı ile yayımlanmıştır. Hata bildirimi, yeni skill önerisi veya farklı modellerdeki test sonuçları katkı olarak değerlidir.</p>
+          <ul>
+            <li data-i18n-html="docs.contribute.l1">Issue açmak için <a href='https://github.com/OpenSoftware-World/AI-SDS/issues' target='_blank' rel='noopener noreferrer'>GitHub Issues</a> sayfasını kullanın.</li>
+            <li data-i18n-html="docs.contribute.l2">Kod veya talimat değişikliği için <a href='https://github.com/OpenSoftware-World/AI-SDS/pulls' target='_blank' rel='noopener noreferrer'>pull request</a> gönderin.</li>
+            <li data-i18n-html="docs.contribute.l3">Lisans metninin tamamı <a href='https://github.com/OpenSoftware-World/AI-SDS/blob/main/LICENSE' target='_blank' rel='noopener noreferrer'>LICENSE</a> dosyasındadır.</li>
+          </ul>
+          <p data-i18n="docs.contribute.p2">Değişiklik önermeden önce mevcut kuralların felsefesini korumaya çalışın: dürüstlük, kanıt, küçük adımlar ve kapsam disiplini.</p>
+          <div class="docs-end">
+            <a class="btn btn-primary" href="index.html">
+              <span data-i18n="docs.end.home">Ana sayfaya dön</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="docs.end.repo">Depoyu aç</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-text"><span class="brand-name">AI-SDS</span><span class="brand-sub" data-i18n="brand.sub">talimat seti</span></span>
+        </a>
+        <p data-i18n="footer.tagline">AI destekli yazılım geliştirme için sistematik, dürüst ve açık kaynak bir talimat seti.</p>
+      </div>
+      <nav class="footer-col" aria-label="Site bağlantıları" data-i18n-attr="aria-label:footer.siteNav">
+        <h3 data-i18n="footer.site">Site</h3>
+        <a href="index.html" data-i18n="nav.home">Ana sayfa</a>
+        <a href="index.html#katalog" data-i18n="nav.catalog">Katalog</a>
+        <a href="index.html#kurulum" data-i18n="nav.install">Kurulum</a>
+        <a href="docs.html" data-i18n="nav.docs">Dokümanlar</a>
+      </nav>
+      <nav class="footer-col" aria-label="Proje bağlantıları" data-i18n-attr="aria-label:footer.projectNav">
+        <h3 data-i18n="footer.project">Proje</h3>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">Lisans (GPL-2.0)</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/issues" target="_blank" rel="noopener noreferrer" data-i18n="footer.issues">Issue'lar</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/pulls" target="_blank" rel="noopener noreferrer" data-i18n="footer.prs">Pull request'ler</a>
+      </nav>
+      <div class="footer-col">
+        <h3 data-i18n="footer.about">Hakkında</h3>
+        <p class="footer-note" data-i18n="footer.note">Bu site, depodaki mevcut dosyaları tanıtmak için hazırlanmış statik bir tanıtım sitesidir. Projeye ait olmayan hiçbir özellik iddia edilmez.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> AI-SDS · OpenSoftware-World</span>
+      <span data-i18n="footer.built">HTML, CSS ve JavaScript ile yazıldı.</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
