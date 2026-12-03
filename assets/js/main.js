@@ -199,6 +199,144 @@
     revealItems.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
+  /* ---------- Smooth wheel scrolling ---------- */
+
+  // Replaces the browser's instant/native wheel jump with a time based glide.
+  // The motion is frame-rate independent, so 120Hz screens feel the same as
+  // 60Hz, and it only ever touches wheel input: touch, keyboard, scrollbar and
+  // in-page anchors keep their native behaviour.
+  if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    var GLIDE_TAU = 150;        // ms. Mouse wheel: one notch becomes a soft glide.
+    var GLIDE_TAU_FINE = 70;    // ms. Trackpads already emit inertial deltas.
+    var GLIDE_STOP = 0.5;       // px. Distance at which the glide settles.
+    var GLIDE_MAX_DELTA = 2400; // px per event, keeps one flick controllable.
+
+    var glidePosition = window.scrollY;
+    var glideTarget = glidePosition;
+    var glideFrame = null;
+    var glideLast = 0;
+    var glideWritten = glidePosition;
+    var glideTau = GLIDE_TAU;
+    var lastWheelAt = 0;
+    var instantScroll = true;
+
+    function maxScrollY() {
+      return Math.max(0, doc.scrollHeight - window.innerHeight);
+    }
+
+    function clampScrollY(value) {
+      return Math.min(Math.max(value, 0), maxScrollY());
+    }
+
+    // 'instant' skips the CSS smooth behaviour, so every frame lands exactly
+    // where we ask. Browsers that reject it fall back to a style override.
+    function writeScrollY(value) {
+      glideWritten = value;
+      if (instantScroll) {
+        try {
+          window.scrollTo({ top: value, left: 0, behavior: 'instant' });
+          return;
+        } catch (e) {
+          instantScroll = false;
+        }
+      }
+      doc.style.scrollBehavior = 'auto';
+      window.scrollTo(0, value);
+      doc.style.scrollBehavior = '';
+    }
+
+    function glideStep(now) {
+      var dt = glideLast ? Math.min(now - glideLast, 64) : 16.7;
+      glideLast = now;
+
+      var remaining = glideTarget - glidePosition;
+      if (Math.abs(remaining) <= GLIDE_STOP) {
+        glidePosition = glideTarget = clampScrollY(glideTarget);
+        writeScrollY(Math.round(glidePosition));
+        glideFrame = null;
+        glideLast = 0;
+        return;
+      }
+
+      // Exponential ease: constant "feel" regardless of refresh rate.
+      glidePosition += remaining * (1 - Math.exp(-dt / glideTau));
+      writeScrollY(Math.round(glidePosition));
+      glideFrame = window.requestAnimationFrame(glideStep);
+    }
+
+    function startGlide() {
+      if (glideFrame !== null) return;
+      glideLast = 0;
+      glideFrame = window.requestAnimationFrame(glideStep);
+    }
+
+    // Convert the three wheel delta modes to pixels for a consistent feel.
+    function normalizeWheelDelta(event) {
+      var delta = event.deltaY;
+      if (event.deltaMode === 1) delta *= 16;
+      else if (event.deltaMode === 2) delta *= window.innerHeight;
+      return Math.max(-GLIDE_MAX_DELTA, Math.min(delta, GLIDE_MAX_DELTA));
+    }
+
+    // Leave scrolling to native handlers when the pointer is over a scrollable
+    // element (a long code block, for instance) that can still move.
+    function hasScrollableAncestor(node, deltaY) {
+      var el = node && node.nodeType === 1 ? node : null;
+      while (el && el !== body && el !== doc) {
+        var overflowY = window.getComputedStyle(el).overflowY;
+        if (/(auto|scroll|overlay)/.test(overflowY) && el.scrollHeight > el.clientHeight + 1) {
+          if (deltaY > 0 && el.scrollTop + el.clientHeight < el.scrollHeight - 1) return true;
+          if (deltaY < 0 && el.scrollTop > 0) return true;
+        }
+        el = el.parentElement;
+      }
+      return false;
+    }
+
+    window.addEventListener('wheel', function (event) {
+      if (event.defaultPrevented || event.ctrlKey || event.shiftKey) return;
+      if (body.classList.contains('nav-open')) return;
+
+      var delta = normalizeWheelDelta(event);
+      if (!delta || maxScrollY() <= 0) return;
+      if (hasScrollableAncestor(event.target, delta)) return;
+
+      event.preventDefault();
+
+      // High frequency + small jumps means a trackpad: it already carries its
+      // own momentum, so use a shorter ease to avoid a double-inertia feel.
+      var now = performance.now();
+      var isFineGrained = Math.abs(delta) < 60 && now - lastWheelAt < 40;
+      lastWheelAt = now;
+      glideTau = isFineGrained ? GLIDE_TAU_FINE : GLIDE_TAU;
+
+      // The page moved by another source (scrollbar, keyboard, anchor):
+      // resync instead of fighting that movement.
+      if (Math.abs(window.scrollY - glideWritten) > 1) {
+        glidePosition = glideTarget = window.scrollY;
+      }
+
+      glideTarget = clampScrollY(glideTarget + delta);
+      startGlide();
+    }, { passive: false });
+
+    // An external scroll source wins: drop our animation mid-flight.
+    window.addEventListener('scroll', function () {
+      if (glideFrame === null) return;
+      if (Math.abs(window.scrollY - glideWritten) > 2) {
+        glidePosition = glideTarget = window.scrollY;
+        window.cancelAnimationFrame(glideFrame);
+        glideFrame = null;
+        glideLast = 0;
+      }
+    }, { passive: true });
+
+    // Keep the animation state truthful when the page is resized or restored.
+    window.addEventListener('resize', function () {
+      glideTarget = clampScrollY(glideTarget);
+    }, { passive: true });
+  }
+
   /* ---------- Tabs ---------- */
 
   var tablist = document.querySelector('.tablist');
