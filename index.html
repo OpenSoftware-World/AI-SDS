@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI-SDS — AI ile kod yaz, mühendislikten vazgeçme</title>
+  <title>AI-SDS — Onu bir ekip arkadaşın gibi düşün</title>
   <meta name="description" content="AI-SDS, yapay zekâ destekli kodlama araçlarına sistematik kurallar, özel komutlar ve yeniden kullanılabilir beceriler kazandıran açık kaynak bir talimat setidir.">
   <meta name="theme-color" content="#f6f6f4">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="AI-SDS — AI destekli yazılım geliştirme için talimat seti">
+  <meta property="og:title" content="AI-SDS — Onu bir ekip arkadaşın olarak düşün.">
   <meta property="og:description" content="Daha hızlı kod değil, daha öngörülebilir yazılım. AI-SDS; AGENTS.md kuralları, özel komutlar, agent'lar ve skill'lerden oluşan açık kaynak bir talimat setidir.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -16,8 +16,10 @@
       try {
         var theme = localStorage.getItem('aisds-theme');
         var lang = localStorage.getItem('aisds-lang');
+
         if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         if (lang !== 'tr' && lang !== 'en') lang = 'tr';
+
         document.documentElement.setAttribute('data-theme', theme);
         document.documentElement.setAttribute('lang', lang);
       } catch (e) { /* storage disabled: keep defaults */ }
@@ -42,11 +44,11 @@
       </button>
 
       <div class="nav-links" id="navLinks">
-        <a href="#neden" data-i18n="nav.about">Neden</a>
-        <a href="#icerik" data-i18n="nav.content">İçerik</a>
-        <a href="#katalog" data-i18n="nav.catalog">Katalog</a>
-        <a href="#kurulum" data-i18n="nav.install">Kurulum</a>
-        <a href="#sss" data-i18n="nav.faq">SSS</a>
+        <a href="#why" data-i18n="nav.about">Neden</a>
+        <a href="#content" data-i18n="nav.content">İçerik</a>
+        <a href="#catalog" data-i18n="nav.catalog">Katalog</a>
+        <a href="#install" data-i18n="nav.install">Kurulum</a>
+        <a href="#faq" data-i18n="nav.faq">SSS</a>
         <a href="docs.html" data-i18n="nav.docs">Dokümanlar</a>
       </div>
 
@@ -86,7 +88,7 @@
           <h1 id="heroTitle" class="reveal" data-i18n-html="hero.title">AI ile kod yaz.<br><em>Mühendislikten</em> vazgeçme.</h1>
           <p class="lede reveal" data-i18n="hero.lede">AI-SDS, yapay zekâ destekli kodlama araçlarına sistematik kurallar, özel komutlar ve yeniden kullanılabilir beceriler kazandıran açık kaynak bir talimat setidir. Amaç daha hızlı kod değil; daha öngörülebilir yazılım.</p>
           <div class="hero-actions reveal">
-            <a class="btn btn-primary" href="#kurulum">
+            <a class="btn btn-primary" href="#install">
               <span data-i18n="hero.cta.primary">Kuruluma geç</span>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
@@ -106,17 +108,17 @@
               <span class="editor-tag">11</span>
             </div>
             <pre class="editor-body"><code><span class="ln">1</span><span class="c-comment"># AI destekli yazılım geliştirme için talimatlar</span>
-<span class="ln">2</span>
-<span class="ln">3</span><span class="c-head">## 1. Genel kurallar</span>
-<span class="ln">4</span><span class="c-dim">- Kullanıcı hangi dili konuşuyorsa o dil ile iletişim kur.</span>
-<span class="ln">5</span><span class="c-dim">- Kod yazarken SOLID, Clean code ve clean room</span>
-<span class="ln">6</span><span class="c-dim">  prensiplerine uy.</span>
-<span class="ln">7</span><span class="c-dim">- Bir projede değişiklik yapmadan önce o projeyi incele.</span>
-<span class="ln">8</span>
-<span class="ln">9</span><span class="c-head">## 5. Hata ayıklama</span>
-<span class="ln">10</span><span class="c-dim">- Kanıt yoksa düzeltme de yok.</span>
-<span class="ln">11</span><span class="c-mark">- Projenin tamamı doğrulanmadan "tamamlandı" deme.</span>
-<span class="ln">12</span></code></pre>
+              <span class="ln">2</span>
+              <span class="ln">3</span><span class="c-head">## 1. Genel kurallar</span>
+              <span class="ln">4</span><span class="c-dim">- Kullanıcı hangi dili konuşuyorsa o dil ile iletişim kur.</span>
+              <span class="ln">5</span><span class="c-dim">- Kod yazarken SOLID, Clean code ve clean room</span>
+              <span class="ln">6</span><span class="c-dim">  prensiplerine uy.</span>
+              <span class="ln">7</span><span class="c-dim">- Bir projede değişiklik yapmadan önce o projeyi incele.</span>
+              <span class="ln">8</span>
+              <span class="ln">9</span><span class="c-head">## 5. Hata ayıklama</span>
+              <span class="ln">10</span><span class="c-dim">- Kanıt yoksa düzeltme de yok.</span>
+              <span class="ln">11</span><span class="c-mark">- Projenin tamamı doğrulanmadan "tamamlandı" deme.</span>
+              <span class="ln">12</span></code></pre>
             <div class="editor-foot">
               <span class="editor-status"><span class="pulse"></span> <span data-i18n="hero.editor.status">sistematik kurallar yüklü</span></span>
               <span>v1</span>
@@ -162,7 +164,7 @@
     </section>
 
     <!-- Problem -->
-    <section class="section" id="neden" aria-labelledby="problemTitle">
+    <section class="section" id="why" aria-labelledby="problemTitle">
       <div class="container split">
         <div class="split-intro reveal">
           <p class="section-index"><span>01</span> <span data-i18n="problem.eyebrow">Problem</span></p>
@@ -219,7 +221,7 @@
     </section>
 
     <!-- Contents -->
-    <section class="section section-alt" id="icerik" aria-labelledby="contentTitle">
+    <section class="section section-alt" id="content" aria-labelledby="contentTitle">
       <div class="container">
         <header class="section-head reveal">
           <p class="section-index"><span>02</span> <span data-i18n="content.eyebrow">İçerik</span></p>
@@ -357,7 +359,7 @@
     </section>
 
     <!-- Catalog -->
-    <section class="section section-alt" id="katalog" aria-labelledby="catalogTitle">
+    <section class="section section-alt" id="catalog" aria-labelledby="catalogTitle">
       <div class="container">
         <header class="section-head reveal">
           <p class="section-index"><span>04</span> <span data-i18n="catalog.eyebrow">Katalog</span></p>
@@ -459,7 +461,7 @@
     </section>
 
     <!-- Install -->
-    <section class="section" id="kurulum" aria-labelledby="installTitle">
+    <section class="section" id="install" aria-labelledby="installTitle">
       <div class="container install-grid">
         <div class="reveal">
           <p class="section-index"><span>05</span> <span data-i18n="install.eyebrow">Kurulum</span></p>
@@ -532,7 +534,7 @@ ls ~/.config/opencode/</code></pre>
     </section>
 
     <!-- Limits -->
-    <section class="section section-alt" id="sinirlar" aria-labelledby="limitsTitle">
+    <section class="section section-alt" id="boundaries" aria-labelledby="limitsTitle">
       <div class="container">
         <header class="section-head reveal">
           <p class="section-index"><span>06</span> <span data-i18n="limits.eyebrow">Dürüst sınırlar</span></p>
@@ -571,7 +573,7 @@ ls ~/.config/opencode/</code></pre>
     </section>
 
     <!-- FAQ -->
-    <section class="section" id="sss" aria-labelledby="faqTitle">
+    <section class="section" id="faq" aria-labelledby="faqTitle">
       <div class="container faq-layout">
         <div class="faq-intro reveal">
           <p class="section-index"><span>07</span> <span data-i18n="faq.eyebrow">SSS</span></p>
@@ -647,9 +649,9 @@ ls ~/.config/opencode/</code></pre>
       </div>
       <nav class="footer-col" aria-label="Site bağlantıları" data-i18n-attr="aria-label:footer.siteNav">
         <h3 data-i18n="footer.site">Site</h3>
-        <a href="#neden" data-i18n="nav.about">Neden</a>
-        <a href="#katalog" data-i18n="nav.catalog">Katalog</a>
-        <a href="#kurulum" data-i18n="nav.install">Kurulum</a>
+        <a href="#why" data-i18n="nav.about">Neden</a>
+        <a href="#catalog" data-i18n="nav.catalog">Katalog</a>
+        <a href="#install" data-i18n="nav.install">Kurulum</a>
         <a href="docs.html" data-i18n="nav.docs">Dokümanlar</a>
       </nav>
       <nav class="footer-col" aria-label="Proje bağlantıları" data-i18n-attr="aria-label:footer.projectNav">
