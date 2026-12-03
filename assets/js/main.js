@@ -7,6 +7,7 @@
   var dict = window.AI_SDS_I18N || { tr: {}, en: {} };
   var lang = doc.getAttribute('lang') === 'en' ? 'en' : 'tr';
   var theme = doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // Optional deep links: ?lang=en&theme=dark (also useful for sharing a view).
   var params = new URLSearchParams(window.location.search);
@@ -65,9 +66,7 @@
       });
     });
 
-    var langLabel = document.getElementById('langLabel');
-    if (langLabel) langLabel.textContent = lang === 'tr' ? 'EN' : 'TR';
-
+    // The visible EN/TR codes are rendered by CSS from the html[lang] attribute.
     var langBtn = document.getElementById('langToggle');
     if (langBtn) {
       langBtn.setAttribute('aria-label', lang === 'tr' ? 'Dili değiştir: English' : 'Switch language: Türkçe');
@@ -92,6 +91,26 @@
 
   /* ---------- Theme ---------- */
 
+  // One timer per button: a rapid second tap restarts the animation cleanly
+  // instead of letting the previous timer strip the class mid-animation.
+  var tapTimers = typeof WeakMap === 'function' ? new WeakMap() : null;
+
+  function playNavPress(btn) {
+    if (!btn || reduceMotionQuery.matches) return;
+    if (tapTimers) {
+      var pending = tapTimers.get(btn);
+      if (pending) window.clearTimeout(pending);
+    }
+    btn.classList.remove('is-tapped');
+    void btn.offsetWidth; // force a reflow so the animation restarts from frame 0
+    btn.classList.add('is-tapped');
+    var timer = window.setTimeout(function () {
+      btn.classList.remove('is-tapped');
+      if (tapTimers) tapTimers.delete(btn);
+    }, 560); // past the longest keyframe (0.42s), so nothing is cut mid-flight
+    if (tapTimers) tapTimers.set(btn, timer);
+  }
+
   function applyTheme(next, announce) {
     theme = next === 'dark' ? 'dark' : 'light';
     doc.setAttribute('data-theme', theme);
@@ -111,6 +130,7 @@
   if (langToggle) {
     langToggle.addEventListener('click', function () {
       applyLanguage(lang === 'tr' ? 'en' : 'tr');
+      playNavPress(langToggle);
     });
   }
 
@@ -118,6 +138,7 @@
   if (themeToggle) {
     themeToggle.addEventListener('click', function () {
       applyTheme(theme === 'dark' ? 'light' : 'dark', true);
+      playNavPress(themeToggle);
     });
   }
 
@@ -182,7 +203,7 @@
   /* ---------- Reveal on scroll ---------- */
 
   var revealItems = document.querySelectorAll('.reveal');
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduceMotion = reduceMotionQuery.matches;
 
   if (!reduceMotion && 'IntersectionObserver' in window) {
     var revealObserver = new IntersectionObserver(function (entries) {
