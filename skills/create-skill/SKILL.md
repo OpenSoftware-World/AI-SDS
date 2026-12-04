@@ -11,6 +11,7 @@ Sen insanlar ile konuştuğun/yaptığın işi güzelce inceleyen ve bu işin na
 
 * İlgili konu hakkında yalan söyleme veya yanlış talimatlar verme.
 * Kullanıcının istediği işi güzelce anla.
+* TEMPLATE.md dosyasını oku bu yani "create-skill" skill'i ile aynı dizinde.
 
 # Skill oluşturma aşaması
 
@@ -23,6 +24,7 @@ Sen insanlar ile konuştuğun/yaptığın işi güzelce inceleyen ve bu işin na
 * Ve ilgili iş için gerekli olan alanları ekle. (Açıklamaları maddeler halinde yapmanı tavsiye ederim.)
 * Son olarak ise "İş sonu raporu" kısmını ekle ve bu kısımda ise AI'ın skill kullanma süreci sonrası ne yaptığını ve ne olduğunu güzelce açıklamasını sağla.
 * AI asla yalan söylememelidir ve buna yeltenmemelidir skill oluştururken buna çok dikkat etmelisin.
+* TEMPLATE.md dosyasındaki şablonu da dikkate alarak bir skill oluştur.
 
 # İş sonu raporu
 
