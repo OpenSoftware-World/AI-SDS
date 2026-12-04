@@ -843,6 +843,8 @@ code, pre { font-family: var(--font-mono); }
   border-color: transparent;
 }
 .card-wide:hover { border-color: transparent; box-shadow: var(--shadow-lg); }
+/* Invert selection on the dark card so the highlight stays visible */
+.card-wide ::selection { background: var(--bg); color: var(--ink); }
 .card-wide .tag { color: currentColor; opacity: 0.6; }
 .card-wide h3 {
   font-family: var(--font-display);
