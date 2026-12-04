@@ -31,8 +31,12 @@ I can say that, so far, I have only conducted tests on "opencode," and I have be
 Note: For the time being, the instruction set and custom commands to be added to this project will be in Turkish; however, I aim to make them available in other languages ​​as well, in a controlled manner, at a later stage.
 
 * The `AGENTS.md` file, which defines systematic rules for coding agents.
-* The `review.md` command, which allows you to examine an open-source project and identify its shortcomings.
-* The `docs.md` command, which enables you to generate documentation for your project.
+* The `commands/review.md` command, which allows you to examine an open-source project and identify its shortcomings.
+* The `commands/docs.md` command, which enables you to generate documentation for your project.
+* The `commands/create-test` is used to create executable tests for your projects.
+* The `commands/run-test` executes the available tests for your projects and reports the results.
+* `agents/ask.md`, a specialized agent configuration designed solely for asking questions and receiving answers.
+* And skills designed to be reusable for various needs.
 
 ## How do I use it?
 
