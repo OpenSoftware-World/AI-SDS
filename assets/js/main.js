@@ -19,6 +19,8 @@
   body.classList.add('js');
 
   var isDocs = body.classList.contains('docs-page');
+  var isBlog = body.classList.contains('blog-page');
+  var isBlogPost = body.classList.contains('blog-post-page');
 
   function t(key) {
     var table = dict[lang] || {};
@@ -27,18 +29,49 @@
 
   /* ---------- Language ---------- */
 
-  function setMeta() {
-    var titleKey = isDocs ? 'meta.docs.title' : 'meta.home.title';
-    var descKey = isDocs ? 'meta.docs.desc' : 'meta.home.desc';
-    document.title = t(titleKey);
+  function writeMeta(titleValue, descValue) {
+    document.title = titleValue;
 
     var desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute('content', t(descKey));
+    if (desc) desc.setAttribute('content', descValue);
 
     var ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute('content', t(titleKey));
+    if (ogTitle) ogTitle.setAttribute('content', titleValue);
     var ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute('content', t(descKey));
+    if (ogDesc) ogDesc.setAttribute('content', descValue);
+  }
+
+  function setMeta() {
+    // A blog post keeps its own title and description while the UI language changes.
+    if (isBlogPost) {
+      var postTitle = body.getAttribute('data-post-title') || '';
+      var postDesc = body.getAttribute('data-post-desc') || '';
+      writeMeta(
+        postTitle ? postTitle + ' — AI-SDS' : t('meta.blog.title'),
+        postDesc || t('meta.blog.desc')
+      );
+      return;
+    }
+
+    var titleKey = isDocs ? 'meta.docs.title' : (isBlog ? 'meta.blog.title' : 'meta.home.title');
+    var descKey = isDocs ? 'meta.docs.desc' : (isBlog ? 'meta.blog.desc' : 'meta.home.desc');
+    writeMeta(t(titleKey), t(descKey));
+  }
+
+  function formatDates() {
+    // Dates are rendered by the build script; the browser localises them in place.
+    var locale = lang === 'tr' ? 'tr-TR' : 'en-GB';
+    document.querySelectorAll('[data-format-date]').forEach(function (el) {
+      var iso = el.getAttribute('datetime');
+      if (!iso) return;
+      var value = new Date(iso + 'T00:00:00');
+      if (isNaN(value.getTime())) return;
+      try {
+        el.textContent = new Intl.DateTimeFormat(locale, {
+          day: 'numeric', month: 'long', year: 'numeric'
+        }).format(value);
+      } catch (e) { /* keep the server-rendered date */ }
+    });
   }
 
   function applyLanguage(next) {
@@ -87,6 +120,7 @@
     }
 
     setMeta();
+    formatDates();
   }
 
   /* ---------- Theme ---------- */
@@ -446,7 +480,7 @@
 
   /* ---------- Documentation table of contents ---------- */
 
-  if (isDocs && 'IntersectionObserver' in window) {
+  if ((isDocs || isBlogPost) && 'IntersectionObserver' in window) {
     var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc a[href^="#"]'));
     var linked = tocLinks.map(function (link) {
       return document.getElementById(link.getAttribute('href').slice(1));
