@@ -699,9 +699,10 @@ code, pre { font-family: var(--font-mono); }
   height: 54px;
   border: 1px solid var(--line-strong);
   border-radius: 50%;
-  font-size: 1.4rem;
+  color: var(--ink-2);
   flex: none;
 }
+.answer-mark svg { display: block; }
 .answer-panel h3 { margin: 0 0 7px; font-size: 1.2rem; letter-spacing: -0.01em; }
 .answer-panel p { margin: 0; color: var(--muted); font-size: 0.93rem; max-width: 62ch; }
 .chips {
@@ -741,6 +742,7 @@ code, pre { font-family: var(--font-mono); }
 }
 .card:hover { transform: translateY(-3px); border-color: var(--line-strong); box-shadow: var(--shadow); }
 .span-7 { grid-column: span 7; }
+.span-8 { grid-column: span 8; }
 .span-5 { grid-column: span 5; }
 .span-4 { grid-column: span 4; }
 .span-3 { grid-column: span 3; }
@@ -845,7 +847,12 @@ code, pre { font-family: var(--font-mono); }
 .card-wide:hover { border-color: transparent; box-shadow: var(--shadow-lg); }
 /* Invert selection on the dark card so the highlight stays visible */
 .card-wide ::selection { background: var(--bg); color: var(--ink); }
-.card-wide .tag { color: currentColor; opacity: 0.6; }
+/* Use blended colours instead of opacity: opacity makes the ::selection
+   highlight translucent, which turns it into a muddy grey on this dark card */
+.card-wide .tag {
+  color: var(--bg);
+  color: color-mix(in srgb, var(--bg) 60%, var(--ink));
+}
 .card-wide h3 {
   font-family: var(--font-display);
   font-weight: 400;
@@ -853,7 +860,12 @@ code, pre { font-family: var(--font-mono); }
   letter-spacing: -0.02em;
   margin: 10px 0 10px;
 }
-.card-wide p { color: inherit; opacity: 0.72; max-width: 68ch; margin-bottom: 0; }
+.card-wide p {
+  color: var(--bg);
+  color: color-mix(in srgb, var(--bg) 72%, var(--ink));
+  max-width: 68ch;
+  margin-bottom: 0;
+}
 .card-wide .btn { flex: none; }
 .card-wide .btn-ghost {
   color: var(--bg);
@@ -1179,8 +1191,14 @@ code, pre { font-family: var(--font-mono); }
 .faq[open] p { animation: fadeUp 0.3s ease both; }
 
 /* ---------- CTA ---------- */
-.cta-section { padding-top: 0; }
+/* Equal top and bottom padding keeps the closing card optically centred
+   between the rule above (blog section) and the rule below (footer) */
+.cta-section { padding-top: clamp(70px, 9vw, 118px); }
 .cta-panel {
+  /* Panel-local tokens follow the active theme, so the blends below stay
+     correct in both light and dark themes */
+  --panel-bg: var(--ink);
+  --panel-fg: var(--bg);
   position: relative;
   overflow: hidden;
   display: flex;
@@ -1188,10 +1206,14 @@ code, pre { font-family: var(--font-mono); }
   justify-content: space-between;
   gap: 40px;
   padding: clamp(32px, 5.6vw, 64px);
-  background: var(--ink);
-  color: var(--bg);
+  background: var(--panel-bg);
+  color: var(--panel-fg);
   border-radius: 30px;
 }
+/* Invert the selection against the panel so the highlight stays visible:
+   light highlight + dark (black) text on the dark panel, and the reverse
+   in the dark theme where the panel itself becomes light */
+.cta-panel ::selection { background: var(--panel-fg); color: var(--panel-bg); }
 .cta-panel::after {
   content: "";
   position: absolute;
@@ -1204,13 +1226,15 @@ code, pre { font-family: var(--font-mono); }
   opacity: 0.09;
   pointer-events: none;
 }
-.cta-eyebrow {
+/* Blend colours instead of using opacity: opacity makes the ::selection
+   highlight and text translucent, so selected text looks muddy grey */
+.cta-panel .cta-eyebrow {
   margin: 0 0 12px;
   font-family: var(--font-mono);
   font-size: 0.64rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  opacity: 0.62;
+  color: color-mix(in srgb, var(--panel-fg) 62%, var(--panel-bg));
 }
 .cta-panel h2 {
   margin: 0;
@@ -1221,7 +1245,12 @@ code, pre { font-family: var(--font-mono); }
   letter-spacing: -0.03em;
   color: inherit;
 }
-.cta-panel p { margin: 16px 0 0; max-width: 46ch; opacity: 0.72; font-size: 0.95rem; }
+.cta-panel p {
+  margin: 16px 0 0;
+  max-width: 46ch;
+  color: color-mix(in srgb, var(--panel-fg) 72%, var(--panel-bg));
+  font-size: 0.95rem;
+}
 .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; flex: none; }
 
 /* ---------- Footer ---------- */
@@ -1290,7 +1319,8 @@ code, pre { font-family: var(--font-mono); }
   gap: 8px;
   margin-top: 24px;
 }
-.docs-meta span {
+/* Direct children only: nested i18n spans must not render as pills */
+.docs-meta > span {
   padding: 4px 11px;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -1478,7 +1508,7 @@ code, pre { font-family: var(--font-mono); }
     font-size: 0.76rem;
   }
   .toc a.is-active { border-color: var(--ink); }
-  .span-7, .span-5, .span-4, .span-3 { grid-column: span 6; }
+  .span-7, .span-8, .span-5, .span-4, .span-3 { grid-column: span 6; }
   .steps { grid-template-columns: repeat(2, 1fr); }
   .step:nth-child(3) { border-left: none; border-top: 1px solid var(--line); }
   .step:nth-child(4) { border-top: 1px solid var(--line); }
@@ -1536,7 +1566,7 @@ code, pre { font-family: var(--font-mono); }
   .stat:nth-child(4) { border-top: 1px solid var(--line); }
   .manifesto-arrow { display: none; }
   .manifesto { gap: 10px 18px; }
-  .span-7, .span-5, .span-4, .span-3 { grid-column: span 12; }
+  .span-7, .span-8, .span-5, .span-4, .span-3 { grid-column: span 12; }
   .card-wide { flex-direction: column; align-items: flex-start; }
   .steps { grid-template-columns: 1fr; }
   .step { border-left: none !important; border-top: 1px solid var(--line); }
@@ -1562,7 +1592,8 @@ code, pre { font-family: var(--font-mono); }
   .editor-body { font-size: 0.66rem; padding: 14px 12px; }
   .editor-body .ln { width: 14px; margin-right: 9px; }
   .answer-panel { grid-template-columns: 1fr; }
-  .answer-mark { width: 42px; height: 42px; font-size: 1.1rem; }
+  .answer-mark { width: 42px; height: 42px; }
+  .answer-mark svg { width: 17px; height: 17px; }
   .card { padding: 20px; }
   .agent-panel { flex-direction: column; gap: 16px; }
   .cta-panel { padding: 28px 24px; border-radius: 24px; }
@@ -1577,7 +1608,7 @@ code, pre { font-family: var(--font-mono); }
 @media (max-width: 400px) {
   .container { width: calc(100% - 28px); }
   .nav-actions .lang-btn svg { display: none; }
-  .docs-meta span { font-size: 0.56rem; }
+  .docs-meta > span { font-size: 0.56rem; }
 }
 
 /* ---------- Motion & print ---------- */

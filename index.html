@@ -98,7 +98,7 @@
               <span data-i18n="hero.cta.secondary">GitHub'da incele</span>
             </a>
           </div>
-          <p class="hero-note reveal" data-i18n="hero.note">opencode üzerinde test edildi · Talimatlar şu an Türkçe</p>
+          <p class="hero-note reveal" data-i18n="hero.note">opencode üzerinde test edildi · Türkçe ve İngilizce</p>
         </div>
 
         <div class="hero-visual reveal" aria-hidden="true">
@@ -108,17 +108,17 @@
               <span class="editor-path">~/.config/opencode/AGENTS.md</span>
               <span class="editor-tag">11</span>
             </div>
-            <pre class="editor-body"><code><span class="ln">1</span><span class="c-comment"># AI destekli yazılım geliştirme için talimatlar</span>
+            <pre class="editor-body"><code><span class="ln">1</span><span class="c-comment" data-i18n="hero.editor.line1"># AI destekli yazılım geliştirme için talimatlar</span>
 <span class="ln">2</span>
-<span class="ln">3</span><span class="c-head">## 1. Genel kurallar</span>
-<span class="ln">4</span><span class="c-dim">- Kullanıcı hangi dili konuşuyorsa o dil ile iletişim kur.</span>
-<span class="ln">5</span><span class="c-dim">- Kod yazarken SOLID, Clean code ve clean room</span>
-<span class="ln">6</span><span class="c-dim">  prensiplerine uy.</span>
-<span class="ln">7</span><span class="c-dim">- Bir projede değişiklik yapmadan önce o projeyi incele.</span>
+<span class="ln">3</span><span class="c-head" data-i18n="hero.editor.line3">## 1. Genel kurallar</span>
+<span class="ln">4</span><span class="c-dim" data-i18n="hero.editor.line4">- Kullanıcı hangi dili konuşuyorsa o dil ile iletişim kur.</span>
+<span class="ln">5</span><span class="c-dim" data-i18n="hero.editor.line5">- Kod yazarken SOLID, Clean code ve clean room</span>
+<span class="ln">6</span><span class="c-dim" data-i18n="hero.editor.line6">  prensiplerine uy.</span>
+<span class="ln">7</span><span class="c-dim" data-i18n="hero.editor.line7">- Bir projede değişiklik yapmadan önce o projeyi incele.</span>
 <span class="ln">8</span>
-<span class="ln">9</span><span class="c-head">## 5. Hata ayıklama</span>
-<span class="ln">10</span><span class="c-dim">- Kanıt yoksa düzeltme de yok.</span>
-<span class="ln">11</span><span class="c-mark">- Projenin tamamı doğrulanmadan "tamamlandı" deme.</span>
+<span class="ln">9</span><span class="c-head" data-i18n="hero.editor.line9">## 5. Hata ayıklama</span>
+<span class="ln">10</span><span class="c-dim" data-i18n="hero.editor.line10">- Kanıt yoksa düzeltme de yok.</span>
+<span class="ln">11</span><span class="c-mark" data-i18n="hero.editor.line11">- Projenin tamamı doğrulanmadan "tamamlandı" deme.</span>
 <span class="ln">12</span></code></pre>
             <div class="editor-foot">
               <span class="editor-status"><span class="pulse"></span> <span data-i18n="hero.editor.status">sistematik kurallar yüklü</span></span>
@@ -140,7 +140,7 @@
           </div>
           <div class="stat">
             <dt data-i18n="hero.stat3.label">Yeniden kullanılabilir skill</dt>
-            <dd>10</dd>
+            <dd>11</dd>
           </div>
           <div class="stat">
             <dt data-i18n="hero.stat4.label">Salt-okunur agent</dt>
@@ -207,7 +207,9 @@
 
       <div class="container">
         <aside class="answer-panel reveal">
-          <span class="answer-mark" aria-hidden="true">→</span>
+          <span class="answer-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
           <div>
             <h3 data-i18n="problem.answer.title">AI-SDS bu riskleri azaltmayı hedefler.</h3>
             <p data-i18n="problem.answer.text">Bunu sihirli bir istemle değil; önce inceleme, açık kurallar, küçük ve doğrulanabilir adımlar ve dürüst raporlama üzerine kurulu bir çalışma sistemiyle yapar.</p>
@@ -267,10 +269,10 @@
             </ul>
           </article>
 
-          <article class="card span-5 reveal">
+          <article class="card span-4 reveal">
             <div class="card-top">
               <span class="tag" data-i18n="content.skills.tag">03 · Skill'ler</span>
-              <span class="card-meta">10</span>
+              <span class="card-meta">11</span>
             </div>
             <h3 data-i18n="content.skills.title">Yeniden kullanılabilir iş akışları</h3>
             <p data-i18n="content.skills.text">Denetimden dokümantasyona, web geliştirmeden git yönetimine kadar uzanan, ihtiyaç anında çağrılan beceriler.</p>
@@ -285,16 +287,30 @@
               <li>review-docs</li>
               <li>python-requirements</li>
               <li>create-question</li>
+              <li>translation-specialist</li>
             </ul>
           </article>
 
-          <article class="card span-3 reveal">
+          <article class="card span-4 reveal">
             <div class="card-top">
               <span class="tag" data-i18n="content.agent.tag">04 · Agent</span>
               <span class="card-meta">ask</span>
             </div>
             <h3 data-i18n="content.agent.title">Salt-okunur soru-cevap</h3>
             <p data-i18n="content.agent.text">Yalnızca soru sorup cevap almak için tasarlanmış agent. Tüm eylem izinleri kapalıdır; dosya yazmaz, komut çalıştırmaz.</p>
+          </article>
+
+          <article class="card span-4 card-lang reveal">
+            <div class="card-top">
+              <span class="tag" data-i18n="content.lang.tag">05 · Diller</span>
+              <span class="card-meta">tr / en</span>
+            </div>
+            <h3 data-i18n="content.lang.title">İki dilde, tek standart</h3>
+            <p data-i18n="content.lang.text">Kurallar, komutlar, agent'lar ve skill'ler hem Türkçe hem İngilizce sunulur; iki dil aynı iş akışını izler.</p>
+            <ul class="pill-list">
+              <li data-i18n="content.lang.c1">Türkçe (tr/)</li>
+              <li data-i18n="content.lang.c2">İngilizce (en/)</li>
+            </ul>
           </article>
 
           <article class="card span-4 card-license reveal">
@@ -310,7 +326,7 @@
             </a>
           </article>
 
-          <article class="card span-12 card-wide reveal">
+          <article class="card span-8 card-wide reveal">
             <div>
               <span class="tag" data-i18n="content.honest.tag">Dürüstlük ilkesi</span>
               <h3 data-i18n="content.honest.title">"Yaptım" demek yetmez; kanıt gerekir.</h3>
@@ -438,6 +454,10 @@
                 <div class="catalog-head"><code>create-question</code></div>
                 <p data-i18n="catalog.skills.question">Belirsizlikte net sorular ve seçenekler oluşturur; gereksiz detaya girmez.</p>
               </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>translation-specialist</code></div>
+                <p data-i18n="catalog.skills.translation">Dosya ve dökümanları, anlam kaybı olmadan istenen dile çevirir.</p>
+              </article>
             </div>
           </div>
 
@@ -505,16 +525,18 @@
                 <span data-i18n="install.copy">Kopyala</span>
               </button>
             </div>
-<pre id="installCode"><code><span class="c-comment"># 1. Depoyu klonla</span>
+<pre id="installCode"><code><span class="c-comment"># 1. Clone the repository</span>
 git clone https://github.com/OpenSoftware-World/AI-SDS.git
-<span class="c-comment"># 2. Yapılandırma klasörlerini hazırla</span>
+<span class="c-comment"># 2. Pick a language: tr (Turkish) or en (English)</span>
+LANG_DIR=tr
+<span class="c-comment"># 3. Create the configuration folders</span>
 mkdir -p ~/.config/opencode/{commands,agents,skills}
-<span class="c-comment"># 3. Dosyaları kopyala</span>
-cp AI-SDS/AGENTS.md ~/.config/opencode/
-cp AI-SDS/commands/*.md ~/.config/opencode/commands/
-cp AI-SDS/agents/*.md ~/.config/opencode/agents/
-cp -r AI-SDS/skills/* ~/.config/opencode/skills/
-<span class="c-comment"># 4. Kontrol et</span>
+<span class="c-comment"># 4. Copy the files</span>
+cp AI-SDS/$LANG_DIR/AGENTS.md ~/.config/opencode/
+cp AI-SDS/$LANG_DIR/commands/*.md ~/.config/opencode/commands/
+cp AI-SDS/$LANG_DIR/agents/*.md ~/.config/opencode/agents/
+cp -r AI-SDS/$LANG_DIR/skills/* ~/.config/opencode/skills/
+<span class="c-comment"># 5. Verify</span>
 ls ~/.config/opencode/</code></pre>
             <div class="code-foot">
               <span data-i18n="install.code.note">Linux / macOS · opencode yapılandırma yolu</span>
@@ -527,7 +549,8 @@ ls ~/.config/opencode/</code></pre>
               <li><code>AGENTS.md</code><span data-i18n="install.where.agents">Global kurallar</span></li>
               <li><code>commands/</code><span data-i18n="install.where.commands">/review, /docs, /create-test, /run-test</span></li>
               <li><code>agents/</code><span data-i18n="install.where.agentsDir">ask agent'ı</span></li>
-              <li><code>skills/</code><span data-i18n="install.where.skills">10 yeniden kullanılabilir beceri</span></li>
+              <li><code>skills/</code><span data-i18n="install.where.skills">11 yeniden kullanılabilir beceri</span></li>
+              <li><code>tr/ · en/</code><span data-i18n="install.where.langs">Dil klasörleri</span></li>
             </ul>
           </div>
         </div>
@@ -556,8 +579,8 @@ ls ~/.config/opencode/</code></pre>
           </article>
           <article class="limit-card reveal">
             <span class="limit-mark" aria-hidden="true">03</span>
-            <h3 data-i18n="limits.l3.title">Dil kapsamı sınırlı</h3>
-            <p data-i18n="limits.l3.text">Talimat seti ve özel komutlar şu an Türkçe. Diğer dillere kontrollü biçimde genişletilmesi hedefleniyor.</p>
+            <h3 data-i18n="limits.l3.title">İki dilde kullanım</h3>
+            <p data-i18n="limits.l3.text">Talimat seti, özel komutlar, agent'lar ve skill'ler Türkçe ve İngilizce olarak sunulur. Diller tr/ ve en/ klasörlerinde ayrı ayrı yer alır.</p>
           </article>
           <article class="limit-card reveal">
             <span class="limit-mark" aria-hidden="true">04</span>
@@ -605,7 +628,7 @@ ls ~/.config/opencode/</code></pre>
           </details>
           <details class="faq">
             <summary><span data-i18n="faq.q5">Komutlar ve skill'ler hangi dilde?</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <p data-i18n="faq.a5">Şu an Türkçe. README'de belirtildiği gibi, ileride kontrollü biçimde diğer dillere de sunulması hedefleniyor. Döküman üretimi gibi bazı iş akışları varsayılan olarak İngilizce çıktı verir.</p>
+            <p data-i18n="faq.a5">Türkçe ve İngilizce. Her iki dil de tr/ ve en/ klasörlerinde eksiksiz olarak sunulur; döküman üretimi gibi bazı iş akışları varsayılan olarak İngilizce çıktı verir.</p>
           </details>
           <details class="faq">
             <summary><span data-i18n="faq.q6">Nasıl katkı sağlayabilirim?</span><span class="faq-icon" aria-hidden="true"></span></summary>

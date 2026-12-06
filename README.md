@@ -28,7 +28,7 @@ I can say that, so far, I have only conducted tests on "opencode," and I have be
 
 ## What does it include?
 
-Note: For the time being, the instruction set and custom commands to be added to this project will be in Turkish; however, I aim to make them available in other languages ​​as well, in a controlled manner, at a later stage.
+The instruction set is provided in two languages, Turkish and English. Each language lives in its own folder, `tr/` and `en/`, with the same structure and the same workflow, so you can pick the one that suits you or keep both side by side.
 
 * The `AGENTS.md` file, which defines systematic rules for coding agents.
 * The `commands/review.md` command, which allows you to examine an open-source project and identify its shortcomings.
@@ -40,8 +40,10 @@ Note: For the time being, the instruction set and custom commands to be added to
 
 ## How do I use it?
 
-* If you are using a Linux distribution, navigate to the ".config/opencode" directory and copy the AGENTS.md file there.
+* Choose your language folder: `tr/` for Turkish or `en/` for English.
+* If you are using a Linux distribution, navigate to the ".config/opencode" directory and copy the `AGENTS.md` file from the chosen language folder there.
 * For custom commands, navigate to the ".config/opencode/commands" directory and copy your custom commands there.
+* For agents and skills, copy the `agents/` and `skills/` folders from the chosen language folder into ".config/opencode".
 
 ## Star History
 

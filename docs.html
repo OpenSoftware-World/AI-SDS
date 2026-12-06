@@ -82,7 +82,7 @@
         <h1 class="display reveal" data-i18n-html="docs.hero.title">AI-SDS'yi baştan<br>sona öğren.</h1>
         <p class="lede reveal" data-i18n="docs.hero.lede">Kurulumdan günlük kullanıma kadar depodaki her parçanın ne işe yaradığını, neyi değiştirdiğini ve neyi değiştirmediğini bu sayfada bulabilirsiniz.</p>
         <div class="docs-meta reveal">
-          <span data-i18n="docs.meta.lang">Dil: Türkçe</span>
+          <span data-i18n="docs.meta.lang">Dil: Türkçe ve İngilizce</span>
           <span data-i18n="docs.meta.license">Lisans: GPL-2.0</span>
           <span data-i18n="docs.meta.tested">Test: opencode</span>
         </div>
@@ -121,7 +121,7 @@
             <li data-i18n-html="docs.overview.part1"><code>AGENTS.md</code> — kodlama agent'ları için 11 bölümlük sistematik kural seti.</li>
             <li data-i18n-html="docs.overview.part2"><code>commands/</code> — tekrar eden işleri tek çağrıya indiren dört özel komut.</li>
             <li data-i18n-html="docs.overview.part3"><code>agents/</code> — yalnızca soru-cevap için tasarlanmış salt-okunur <code>ask</code> agent'ı.</li>
-            <li data-i18n-html="docs.overview.part4"><code>skills/</code> — ihtiyaç anında çağrılan on yeniden kullanılabilir beceri.</li>
+            <li data-i18n-html="docs.overview.part4"><code>skills/</code> — ihtiyaç anında çağrılan on bir yeniden kullanılabilir beceri.</li>
           </ul>
         </section>
 
@@ -150,11 +150,13 @@
               </button>
             </div>
 <pre id="docsInstallCode"><code>git clone https://github.com/OpenSoftware-World/AI-SDS.git
+<span class="c-comment"># Pick a language: tr (Turkish) or en (English)</span>
+LANG_DIR=tr
 mkdir -p ~/.config/opencode/{commands,agents,skills}
-cp AI-SDS/AGENTS.md ~/.config/opencode/
-cp AI-SDS/commands/*.md ~/.config/opencode/commands/
-cp AI-SDS/agents/*.md ~/.config/opencode/agents/
-cp -r AI-SDS/skills/* ~/.config/opencode/skills/</code></pre>
+cp AI-SDS/$LANG_DIR/AGENTS.md ~/.config/opencode/
+cp AI-SDS/$LANG_DIR/commands/*.md ~/.config/opencode/commands/
+cp AI-SDS/$LANG_DIR/agents/*.md ~/.config/opencode/agents/
+cp -r AI-SDS/$LANG_DIR/skills/* ~/.config/opencode/skills/</code></pre>
             <div class="code-foot"><span data-i18n="install.code.note">Linux / macOS · opencode yapılandırma yolu</span><span class="code-status" aria-live="polite"></span></div>
           </div>
           <p data-i18n="docs.install.p2">Kopyalama sonrası yeni bir opencode oturumu açın. Kuralların yüklendiğini görmek için küçük bir görev verin ve agent'ın önce projeyi inceleyip incelemediğini gözlemleyin.</p>
@@ -225,7 +227,7 @@ ls ~/.config/opencode/skills/</code></pre>
 
         <section id="skills">
           <p class="section-index"><span>07</span> <span data-i18n="docs.skills.eyebrow">Skill'ler</span></p>
-          <h2 data-i18n="docs.skills.title">On yeniden kullanılabilir beceri</h2>
+          <h2 data-i18n="docs.skills.title">On bir yeniden kullanılabilir beceri</h2>
           <p data-i18n="docs.skills.p1">Her skill, belirli bir işin nasıl yapılacağını adım adım anlatır. Agent ilgili beceriyi yalnızca ihtiyaç duyduğunda yükler; böylece bağlam gereksiz yere şişmez.</p>
           <div class="table-wrap">
             <table>
@@ -241,6 +243,7 @@ ls ~/.config/opencode/skills/</code></pre>
                 <tr><td><code>review-docs</code></td><td data-i18n="docs.skills.reviewDocs">Dökümanları proje ve kaynak kodla karşılaştırarak değerlendirir.</td></tr>
                 <tr><td><code>python-requirements</code></td><td data-i18n="docs.skills.python">Python bağımlılıkları için requirements.txt oluşturur.</td></tr>
                 <tr><td><code>create-question</code></td><td data-i18n="docs.skills.question">Belirsizlikte net sorular ve seçenekler oluşturur.</td></tr>
+                <tr><td><code>translation-specialist</code></td><td data-i18n="docs.skills.translation">Dosya ve dökümanları anlam kaybı olmadan istenen dile çevirir.</td></tr>
               </tbody>
             </table>
           </div>
@@ -283,7 +286,7 @@ ls ~/.config/opencode/skills/</code></pre>
           </ul>
           <div class="callout callout-warn">
             <strong data-i18n="docs.limits.calloutTitle">Önemli</strong>
-            <p data-i18n="docs.limits.callout">Proje şu anda yalnızca opencode üzerinde test edilmiştir ve talimatlar Türkçedir. Başka araçlarda veya dillerde davranış farklı olabilir.</p>
+            <p data-i18n="docs.limits.callout">Proje şu anda yalnızca opencode üzerinde test edilmiştir; talimatlar Türkçe ve İngilizce olarak sunulur. Başka araçlarda davranış farklı olabilir.</p>
           </div>
         </section>
 
