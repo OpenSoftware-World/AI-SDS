@@ -5,7 +5,10 @@
   var doc = document.documentElement;
   var body = document.body;
   var dict = window.AI_SDS_I18N || { tr: {}, en: {} };
-  var lang = doc.getAttribute('lang') === 'en' ? 'en' : 'tr';
+  var languages = (window.AI_SDS_LANGUAGES && window.AI_SDS_LANGUAGES.length)
+    ? window.AI_SDS_LANGUAGES
+    : [{ code: 'tr', name: 'Türkçe', short: 'TR' }, { code: 'en', name: 'English', short: 'EN' }];
+  var lang = doc.getAttribute('lang') || 'tr';
   var theme = doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -13,7 +16,7 @@
   var params = new URLSearchParams(window.location.search);
   var queryLang = params.get('lang');
   var queryTheme = params.get('theme');
-  if (queryLang === 'tr' || queryLang === 'en') lang = queryLang;
+  if (queryLang) lang = queryLang;
   if (queryTheme === 'light' || queryTheme === 'dark') theme = queryTheme;
 
   body.classList.add('js');
@@ -25,6 +28,13 @@
   function t(key) {
     var table = dict[lang] || {};
     return table[key] || (dict.tr && dict.tr[key]) || '';
+  }
+
+  function languageInfo(code) {
+    for (var i = 0; i < languages.length; i++) {
+      if (languages[i].code === code) return languages[i];
+    }
+    return null;
   }
 
   /* ---------- Language ---------- */
@@ -75,7 +85,7 @@
   }
 
   function applyLanguage(next) {
-    lang = next === 'en' ? 'en' : 'tr';
+    lang = languageInfo(next) ? next : 'tr';
     doc.setAttribute('lang', lang);
     try { localStorage.setItem('aisds-lang', lang); } catch (e) { /* ignore */ }
 
@@ -99,11 +109,28 @@
       });
     });
 
-    // The visible EN/TR codes are rendered by CSS from the html[lang] attribute.
+    // The visible code tracks the active language; the menu marks the selected row.
     var langBtn = document.getElementById('langToggle');
     if (langBtn) {
-      langBtn.setAttribute('aria-label', lang === 'tr' ? 'Dili değiştir: English' : 'Switch language: Türkçe');
-      langBtn.setAttribute('title', lang === 'tr' ? 'Switch to English' : 'Türkçeye geç');
+      langBtn.setAttribute('aria-label', t('lang.menuLabel'));
+      langBtn.setAttribute('title', t('lang.menuLabel'));
+    }
+
+    var langLabel = document.getElementById('langLabel');
+    if (langLabel) {
+      var current = languageInfo(lang);
+      langLabel.textContent = current ? current.short : lang.toUpperCase();
+    }
+
+    var langList = document.getElementById('langList');
+    if (langList) {
+      langList.setAttribute('aria-label', t('lang.menuLabel'));
+      Array.prototype.forEach.call(langList.querySelectorAll('.lang-option'), function (option) {
+        var selected = option.getAttribute('data-lang') === lang;
+        option.setAttribute('aria-checked', selected ? 'true' : 'false');
+        option.setAttribute('aria-label', option.getAttribute('data-name') +
+          (selected ? ', ' + t('lang.selected') : ''));
+      });
     }
 
     var navBtn = document.getElementById('navToggle');
@@ -161,11 +188,94 @@
     }
   }
 
+  /* ---------- Language menu ---------- */
+
+  var langMenu = document.getElementById('langMenu');
   var langToggle = document.getElementById('langToggle');
-  if (langToggle) {
+  var langList = document.getElementById('langList');
+
+  function closeLangMenu(focusTrigger) {
+    if (!langMenu || !langToggle) return;
+    langMenu.classList.remove('is-open');
+    langToggle.setAttribute('aria-expanded', 'false');
+    if (focusTrigger) langToggle.focus();
+  }
+
+  function openLangMenu() {
+    if (!langMenu || !langToggle || !langList) return;
+    if (!langList.children.length) return;
+    langMenu.classList.add('is-open');
+    langToggle.setAttribute('aria-expanded', 'true');
+    var selected = langList.querySelector('[aria-checked="true"]') || langList.firstElementChild;
+    if (selected) selected.focus();
+  }
+
+  // The list is built from AI_SDS_LANGUAGES so a new language only needs one entry.
+  if (langList) {
+    languages.forEach(function (item) {
+      var option = document.createElement('button');
+      option.type = 'button';
+      option.className = 'lang-option';
+      option.setAttribute('role', 'menuitemradio');
+      option.setAttribute('aria-checked', 'false');
+      option.setAttribute('data-lang', item.code);
+      option.setAttribute('data-name', item.name);
+      option.innerHTML =
+        '<span class="lang-option-name"></span>' +
+        '<span class="lang-option-meta"><span class="lang-option-code"></span>' +
+        '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" ' +
+        'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        '<path d="m5 12 5 5L20 7"/></svg></span>';
+      option.querySelector('.lang-option-name').textContent = item.name;
+      option.querySelector('.lang-option-code').textContent = item.short;
+      option.addEventListener('click', function () {
+        applyLanguage(item.code);
+        closeLangMenu(true);
+      });
+      langList.appendChild(option);
+    });
+
+    langList.addEventListener('keydown', function (event) {
+      var items = Array.prototype.slice.call(langList.querySelectorAll('.lang-option'));
+      var index = items.indexOf(document.activeElement);
+      var next = null;
+
+      if (event.key === 'ArrowDown') next = items[(index + 1) % items.length];
+      else if (event.key === 'ArrowUp') next = items[(index - 1 + items.length) % items.length];
+      else if (event.key === 'Home') next = items[0];
+      else if (event.key === 'End') next = items[items.length - 1];
+      else if (event.key === 'Escape') { closeLangMenu(true); return; }
+      else if (event.key === 'Tab') { closeLangMenu(false); return; }
+
+      if (next) {
+        event.preventDefault();
+        next.focus();
+      }
+    });
+  }
+
+  if (langMenu && langToggle) {
     langToggle.addEventListener('click', function () {
-      applyLanguage(lang === 'tr' ? 'en' : 'tr');
-      playNavPress(langToggle);
+      if (langToggle.getAttribute('aria-expanded') === 'true') closeLangMenu(false);
+      else openLangMenu();
+    });
+
+    langToggle.addEventListener('keydown', function (event) {
+      if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+      event.preventDefault();
+      openLangMenu();
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!langMenu.classList.contains('is-open')) return;
+      if (langMenu.contains(event.target)) return;
+      closeLangMenu(false);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape') return;
+      if (!langMenu.classList.contains('is-open')) return;
+      closeLangMenu(true);
     });
   }
 

@@ -1,4 +1,12 @@
 /* AI-SDS website translations. Keep keys in sync with data-i18n attributes. */
+
+/* Language registry for the header menu. Adding a language here (plus its
+   dictionary below and its folder in the repository) is all the menu needs. */
+window.AI_SDS_LANGUAGES = [
+  { code: 'tr', name: 'Türkçe', short: 'TR' },
+  { code: 'en', name: 'English', short: 'EN' }
+];
+
 window.AI_SDS_I18N = {
   tr: {
     "meta.home.title": "AI-SDS — Onu bir ekip arkadaşın gibi düşün",
@@ -27,6 +35,8 @@ window.AI_SDS_I18N = {
     "footer.projectNav": "Proje bağlantıları",
     "theme.toDark": "Karanlık temaya geç",
     "theme.toLight": "Aydınlık temaya geç",
+    "lang.menuLabel": "Dil seç",
+    "lang.selected": "seçili",
 
     "hero.badge": "Açık kaynak · GPL-2.0 · AI için talimat setleri",
     "hero.title": "AI ile kod yaz.<br><em>Mühendislikten</em> vazgeçme.",
@@ -436,6 +446,8 @@ window.AI_SDS_I18N = {
     "footer.projectNav": "Project links",
     "theme.toDark": "Switch to dark theme",
     "theme.toLight": "Switch to light theme",
+    "lang.menuLabel": "Choose language",
+    "lang.selected": "selected",
 
     "hero.badge": "Open source · GPL-2.0 · Instruction sets for AI",
     "hero.title": "Write code with AI.<br>Don't abandon <em>engineering</em>.",
