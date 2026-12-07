@@ -121,6 +121,7 @@
 
     setMeta();
     formatDates();
+    document.dispatchEvent(new CustomEvent('aisds:languagechange', { detail: { lang: lang } }));
   }
 
   /* ---------- Theme ---------- */
@@ -498,6 +499,173 @@
 
       linked.forEach(function (section) { tocObserver.observe(section); });
     }
+  }
+
+  /* ---------- Blog search and tag filter ---------- */
+
+  // The blog index is static, so filtering happens entirely in the browser.
+  // Every card carries a normalized data-search haystack and data-tags keys
+  // produced by scripts/build_blog.py.
+  var blogToolbar = document.querySelector('.blog-toolbar');
+
+  if (blogToolbar) {
+    var blogCards = Array.prototype.slice.call(
+      document.querySelectorAll('.blog-index-page .blog-card')
+    );
+    var blogSearch = document.getElementById('blogSearch');
+    var blogSearchClear = document.getElementById('blogSearchClear');
+    var blogTagGroup = document.getElementById('blogTags');
+    var blogResult = document.getElementById('blogResult');
+    var blogNoResults = document.getElementById('blogNoResults');
+    var blogReset = document.getElementById('blogReset');
+    var blogFeatured = document.getElementById('blogFeatured');
+    var blogGrid = document.getElementById('blogGrid');
+    var blogAllHead = document.getElementById('blogAllHead');
+
+    // Mirrors normalize_search_text() in the build script: accents and the
+    // Turkish dotless i are folded so "zeka" matches "zekâ".
+    function normalizeSearch(value) {
+      return String(value || '')
+        .toLowerCase()
+        .replace(/ı/g, 'i')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9]+/g, ' ')
+        .trim();
+    }
+
+    var blogIndex = blogCards.map(function (card) {
+      return {
+        card: card,
+        text: normalizeSearch(card.getAttribute('data-search') || card.textContent),
+        tags: (card.getAttribute('data-tags') || '').split('|').filter(Boolean)
+      };
+    });
+
+    var blogState = { tokens: [], tag: '' };
+
+    function blogCardMatches(entry) {
+      if (blogState.tag && entry.tags.indexOf(blogState.tag) === -1) return false;
+      for (var i = 0; i < blogState.tokens.length; i++) {
+        if (entry.text.indexOf(blogState.tokens[i]) === -1) return false;
+      }
+      return true;
+    }
+
+    function countVisibleCards(container) {
+      if (!container) return 0;
+      return container.querySelectorAll('.blog-card:not([hidden])').length;
+    }
+
+    function setActiveTag(tag) {
+      blogState.tag = tag || '';
+      if (!blogTagGroup) return;
+      Array.prototype.forEach.call(blogTagGroup.querySelectorAll('.blog-chip'), function (chip) {
+        var active = (chip.getAttribute('data-tag') || '') === blogState.tag;
+        chip.classList.toggle('is-active', active);
+        chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    function hasTagChip(tag) {
+      if (!blogTagGroup) return false;
+      return Array.prototype.some.call(
+        blogTagGroup.querySelectorAll('.blog-chip'),
+        function (chip) { return (chip.getAttribute('data-tag') || '') === tag; }
+      );
+    }
+
+    function updateBlogUrl() {
+      if (!window.history || !window.history.replaceState) return;
+      var urlParams = new URLSearchParams(window.location.search);
+      var query = blogSearch ? blogSearch.value.trim() : '';
+      if (query) urlParams.set('q', query);
+      else urlParams.delete('q');
+      if (blogState.tag) urlParams.set('tag', blogState.tag);
+      else urlParams.delete('tag');
+      var search = urlParams.toString();
+      var url = window.location.pathname + (search ? '?' + search : '') + window.location.hash;
+      window.history.replaceState(null, '', url);
+    }
+
+    function applyBlogFilters() {
+      blogState.tokens = normalizeSearch(blogSearch ? blogSearch.value : '').split(' ').filter(Boolean);
+
+      var visible = 0;
+      blogIndex.forEach(function (entry) {
+        var show = blogCardMatches(entry);
+        entry.card.hidden = !show;
+        if (show) visible += 1;
+      });
+
+      if (blogFeatured) blogFeatured.hidden = countVisibleCards(blogFeatured) === 0;
+      if (blogGrid) {
+        var gridVisible = countVisibleCards(blogGrid) > 0;
+        blogGrid.hidden = !gridVisible;
+        if (blogAllHead) blogAllHead.hidden = !gridVisible;
+      }
+
+      var filtering = blogState.tokens.length > 0 || blogState.tag !== '';
+      if (blogSearchClear) blogSearchClear.hidden = !(blogSearch && blogSearch.value);
+      if (blogNoResults) blogNoResults.hidden = !(filtering && visible === 0);
+
+      if (blogResult) {
+        if (!filtering) blogResult.textContent = '';
+        else if (visible === 0) blogResult.textContent = t('blog.resultsNone');
+        else blogResult.textContent = t('blog.results').replace('{n}', String(visible));
+      }
+
+      updateBlogUrl();
+    }
+
+    if (blogTagGroup) {
+      blogTagGroup.addEventListener('click', function (event) {
+        var chip = event.target.closest ? event.target.closest('.blog-chip') : null;
+        if (!chip) return;
+        var value = chip.getAttribute('data-tag') || '';
+        setActiveTag(value === blogState.tag ? '' : value);
+        applyBlogFilters();
+      });
+    }
+
+    if (blogSearch) {
+      blogSearch.addEventListener('input', applyBlogFilters);
+      blogSearch.addEventListener('keydown', function (event) {
+        if (event.key !== 'Escape' || !blogSearch.value) return;
+        blogSearch.value = '';
+        applyBlogFilters();
+        event.preventDefault();
+      });
+    }
+
+    if (blogSearchClear) {
+      blogSearchClear.addEventListener('click', function () {
+        if (blogSearch) {
+          blogSearch.value = '';
+          blogSearch.focus();
+        }
+        applyBlogFilters();
+      });
+    }
+
+    if (blogReset) {
+      blogReset.addEventListener('click', function () {
+        if (blogSearch) blogSearch.value = '';
+        setActiveTag('');
+        applyBlogFilters();
+        if (blogSearch) blogSearch.focus();
+      });
+    }
+
+    // Restore a shared ?q=...&tag=... view, then re-render on language change.
+    var blogParams = new URLSearchParams(window.location.search);
+    var initialQuery = blogParams.get('q') || '';
+    var initialTag = normalizeSearch(blogParams.get('tag') || '');
+    if (blogSearch && initialQuery) blogSearch.value = initialQuery;
+    if (initialTag && hasTagChip(initialTag)) setActiveTag(initialTag);
+
+    document.addEventListener('aisds:languagechange', applyBlogFilters);
+    applyBlogFilters();
   }
 
   /* ---------- Misc ---------- */

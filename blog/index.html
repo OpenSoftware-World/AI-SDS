@@ -90,8 +90,36 @@
     </section>
 
     <section class="container blog-listing" aria-label="Blog yazıları" data-i18n-attr="aria-label:blog.listLabel">
-        <div class="blog-featured">
-      <article class="blog-card reveal blog-card-featured" lang="tr">
+        <div class="blog-toolbar reveal" role="search">
+          <div class="blog-search">
+            <svg class="blog-search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+            </svg>
+            <input class="blog-search-input" id="blogSearch" type="search" autocomplete="off" spellcheck="false"
+              placeholder="Mutfağın içinden arama yap…" aria-label="Blog yazılarında ara"
+              data-i18n-attr="placeholder:blog.search.placeholder,aria-label:blog.search.label">
+            <button class="blog-search-clear" id="blogSearchClear" type="button"
+              aria-label="Aramayı temizle" data-i18n-attr="aria-label:blog.search.clear" hidden>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18"/>
+              </svg>
+            </button>
+          </div>
+          <div class="blog-filter">
+            <span class="blog-filter-label" data-i18n="blog.filter.label">Etikete göre filtrele</span>
+            <div class="blog-filter-chips" id="blogTags" role="group" aria-label="Etiketler" data-i18n-attr="aria-label:blog.tagsLabel">
+          <button class="blog-chip is-active" type="button" data-tag="" aria-pressed="true"><span data-i18n="blog.filter.all">Tümü</span></button>
+          <button class="blog-chip" type="button" data-tag="ai" aria-pressed="false">AI<span class="blog-chip-count" aria-hidden="true">1</span></button>
+          <button class="blog-chip" type="button" data-tag="ai destekli kod yazma" aria-pressed="false">AI destekli kod yazma<span class="blog-chip-count" aria-hidden="true">1</span></button>
+          <button class="blog-chip" type="button" data-tag="vibe code" aria-pressed="false">Vibe code<span class="blog-chip-count" aria-hidden="true">1</span></button>
+          <button class="blog-chip" type="button" data-tag="vibe coding" aria-pressed="false">Vibe coding<span class="blog-chip-count" aria-hidden="true">1</span></button>
+          <button class="blog-chip" type="button" data-tag="yapay zeka" aria-pressed="false">Yapay zekâ<span class="blog-chip-count" aria-hidden="true">1</span></button>
+            </div>
+          </div>
+          <p class="blog-result" id="blogResult" role="status" aria-live="polite"></p>
+        </div>
+        <div class="blog-featured" id="blogFeatured">
+      <article class="blog-card reveal blog-card-featured" lang="tr" data-search="vibe code nedir ai ile yazilim yapmanin ne demek oldugunu kisacasi vibe code kavramininin ne oldugunu anlatiyorum ai yapay zeka ai destekli kod yazma vibe code vibe coding eskiden insanlar kod yazmak veya bir proje gelistirmek istedikleri zaman oncelikle planlama yaparlardi ardindan bu projenin nasil olmasi gerektigi hakkinda fikir yuruterek projeyi gelistirmeye baslarlardi yani kisacasi eskiden olay suydu fikir bul planlama yap nasil olmali sorusuna cevap ver gelistirme asamasi urunlestirme asamasi ancak son yillarda ai modellerinin ve ai harness larin ai ya bilgisayarinizda is yaptirmak icin kullanilan araclar gelismesiyle beraber insanlar artik ai ile kodlama yapmaya proje gelistirmeye yoneldi yani olay suna dondu iyi bir ai sistemi kur ornek ai sds ikinci beyin fikir bul iyi bir prompt yaz yani ai ya ne yapmasi gerektigini acikla ardindan ai urunu gelistirsin sen de son kontrolleri yap ve yayimla ve tabii ki de boylelikle hayatimiza yeni bir kavram girmis oldu vibe code vibe code veya vibe coding nedir kisacasi hissederek kodlama yani en azindan ben oyle biliyorum ancak neyi ifade ediyor diye soracak olursaniz ai ya proje yaptirma anlamina gelir bakin burada olay farkli yani ai ya proje yaptirmakla ai ile gelistirme yapmanin arasinda ince bir fark vardir ai ile proje yaparsaniz vibe coding yapmis olursunuz ai ile beraber gelistirme yaparsaniz kendi projeniz uzerinde calismis gelistirme yapmis olursunuz vibe code u ogrendik peki ya vibe code nasil yapilir vibe code yapmak istiyorsaniz size verebilecegim en iyi tavsiye sudur hemen baslamayin bunun yerine yazilim ve teknik jargonu ogrenin kisacasi yazilimla ilgilenenlerin konustugu kavramlari ve anlamlarini ogrenin kendinizi teknik konularda gelistirin en onemlisi ise temel duzeyde de olsa bir ingilizceniz olmali bunlari yaptiktan sonra veya bunlari hayatiniza kattiktan sonra ilk is kendiniz icin uygun bir ai harness ai araci seciniz ben opencode kullaniyorum ve size de opencode u tavsiye ederim cunku acik kaynak olmasinin yani sira genis bir eklenti magazasi ve toplulugu var ihtiyaciniza uygun olan eklentileri kurabiliyorsunuz ayrica istediginiz ai model saglayicisini da ekleyip entegre edebiliyorsunuz ai araci sectikten sonra yapmak istediginiz is gorev icin en uygun modeli seciniz sadece fiyat olarak demiyorum yapmak istediginiz isi en iyi yapan modeli secmelisiniz model konusunda bir model tavsiyesi veremem ancak deepseek claude gpt modellerini incelemeniz ve arastirmaniz uzerinde bir tavsiye verebilirim vibe code yapmaya baslarken yukaridaki adimlari ve yapilmasi gerekenleri yaptiysaniz artik vibe code yapmaya buyuk olcude hazirsiniz demektir ilk oncelikle bir proje fikri bulunuz ardindan fikrinizi detaylandiriniz bunu ai ya guzelce acikladiktan sonra ai ya projeyi yaptiriniz ancak proje bittikten sonra kodu okuyup veya testleri calistirip projeyi bizzat kendinizin kontrol etmesini ve denemenizi oneriyorum bu sayede kritik hatalari veya kotu duran kisimlari duzeltebilirsiniz cikti kalitesini artirmak mumkun mu tabii ki de oncelikle ai sds talimatlarini kurmanizi tavsiye ederim ai sds ai ile vibe code veya bir proje uzerinde gelistirme yaparken ai in dikkat etmesi gereken yerleri yazilim gelistirirken uymasi gereken talimatlari yazilimin muhendislik tarafina uygun bir sekilde anlatir ai sds veya benzeri bir sistem kurduktan sonra verebilecegim bir tavsiye daha var mutlaka ikinci beyin sistemini kurunuz ikinci beyin ai ya sizi en iyi sekilde tanitir ve bunu sizin ai ile konusurken verdiginiz dikkat ettiginiz yerleri kaydederek yapar bu arada merak etmeyin yakin bir zamanda ikinci beyin olayini detayli bir sekilde aciklayan bir blog yazim da olacaktir peki ikinci beyin icin ne kullanmanizi tavsiye ederim tabii ki de avenoxai tarafindan gelistirilmis olan avenoxbeyin sistemini tavsiye ederim kurulumu da oldukca basit https avenox io beyin md adresini oku bu klasore ikinci beynimi kur mevcut kurulum varsa notlarimi koruyarak guncelle gerekli indirme ve kurulum adimlarini sen yap sonunda ornek bir bilgiyi kaydedip yeni oturumda geri okuyarak birlik" data-tags="ai|yapay zeka|ai destekli kod yazma|vibe code|vibe coding">
         <a class="blog-card-link" href="vibe-code-nedir.html">
           <div class="blog-card-top">
             <time datetime="2026-12-05" data-format-date>5 Aralık 2026</time>
@@ -107,6 +135,15 @@
           </div>
         </a>
       </article>
+        </div>
+
+        <div class="blog-empty blog-no-results" id="blogNoResults" hidden>
+          <span class="blog-empty-mark" aria-hidden="true">∅</span>
+          <h2 data-i18n="blog.noResults.title">Eşleşen yazı yok.</h2>
+          <p data-i18n="blog.noResults.text">Farklı bir arama terimi deneyin veya etiket filtresini kaldırın.</p>
+          <button class="btn btn-ghost blog-reset-btn" id="blogReset" type="button">
+            <span data-i18n="blog.noResults.reset">Filtreleri temizle</span>
+          </button>
         </div>
     </section>
   </main>

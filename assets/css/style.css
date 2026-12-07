@@ -1638,6 +1638,125 @@ code, pre { font-family: var(--font-mono); }
 .blog-hero .docs-meta b { color: var(--ink); font-weight: 600; }
 .blog-listing { padding-bottom: clamp(70px, 9vw, 110px); }
 
+/* Search box and tag filter on the blog index */
+/* Author display rules (.blog-grid, .blog-featured) would beat [hidden],
+   so the filtered sections need an explicit override. */
+.blog-index-page [hidden] { display: none !important; }
+.blog-toolbar {
+  margin-top: 34px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--bg-elev);
+}
+.blog-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.blog-search-icon {
+  position: absolute;
+  left: 16px;
+  color: var(--muted);
+  pointer-events: none;
+}
+.blog-search-input {
+  width: 100%;
+  padding: 13px 48px 13px 44px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  appearance: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.blog-search-input::placeholder { color: var(--muted); }
+.blog-search-input:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px rgba(128, 128, 128, 0.18);
+}
+.blog-search-input::-webkit-search-cancel-button,
+.blog-search-input::-webkit-search-decoration {
+  appearance: none;
+}
+.blog-search-clear {
+  position: absolute;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--bg-soft);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+.blog-search-clear:hover { color: var(--ink); }
+.blog-search-clear[hidden] { display: none; }
+
+.blog-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 14px;
+}
+.blog-filter-label {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.blog-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.blog-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.blog-chip:hover { border-color: var(--line-strong); color: var(--ink); }
+.blog-chip.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+.blog-chip-count {
+  font-size: 0.54rem;
+  opacity: 0.7;
+}
+.blog-result {
+  margin: 12px 2px 0;
+  min-height: 1em;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.blog-result:empty { margin-top: 0; min-height: 0; }
+
+.blog-no-results { margin-top: 24px; }
+.blog-no-results .blog-reset-btn { margin-top: 22px; }
+
 .blog-teaser-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));

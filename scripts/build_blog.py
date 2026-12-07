@@ -19,6 +19,12 @@ Each file in blog/posts/ starts with a small front matter block:
 The script writes blog/index.html and one HTML page per post. It also refreshes
 the latest-post cards inside index.html between the BLOG:LATEST markers.
 
+The blog index gets a client-side search box and a tag filter. Filtering needs
+no server or JS framework: each card on that page carries a normalized
+`data-search` haystack (title, description, tags, body) and its `data-tags`
+keys, and assets/js/main.js narrows the list as the visitor types or picks a
+tag. Because the payload is built here, re-run this script after editing posts.
+
 Only Python's standard library is used, so the site keeps its "no build
 dependencies" property. Run it after adding, editing or removing a post.
 """
@@ -135,6 +141,49 @@ def slugify(value: str) -> str:
     value = unicodedata.normalize("NFKC", value).translate(TURKISH_ASCII).lower()
     value = re.sub(r"[^a-z0-9]+", "-", value)
     return value.strip("-") or "yazi"
+
+
+def normalize_search_text(value: str) -> str:
+    """Fold Turkish and accented letters so search is forgiving.
+
+    The blog front end mirrors this function, so 'zeka' finds 'zekâ',
+    'yapay zeka' finds 'yapay zekâ' and casing never matters.
+    """
+    value = unicodedata.normalize("NFKD", value)
+    value = "".join(char for char in value if not unicodedata.combining(char))
+    value = value.translate(TURKISH_ASCII).casefold()
+    value = re.sub(r"[^a-z0-9]+", " ", value)
+    return " ".join(value.split())
+
+
+def searchable_text(post: Post) -> str:
+    """Build the lowercase haystack stored on each card for client-side search."""
+    body = re.sub(r"```.*?```", " ", post.body, flags=re.S)
+    body = re.sub(r"!\[([^\]]*)\]\([^)]+\)", r"\1", body)
+    body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", body)
+    body = re.sub(r"^#{1,6}\s+", "", body, flags=re.M)
+    body = re.sub(r"[*_`>#|~]+", " ", body)
+    body = re.sub(r"\s+", " ", body).strip()[:4000]
+    return normalize_search_text(
+        " ".join([post.title, post.description, " ".join(post.tags), body])
+    )
+
+
+def collect_tags(posts: list[Post]) -> list[tuple[str, str, int]]:
+    """Return unique tags as (normalized key, display label, post count)."""
+    counts: dict[str, int] = {}
+    labels: dict[str, str] = {}
+    for post in posts:
+        for tag in post.tags:
+            key = normalize_search_text(tag)
+            if not key:
+                continue
+            counts[key] = counts.get(key, 0) + 1
+            labels.setdefault(key, tag)
+    return sorted(
+        ((key, labels[key], counts[key]) for key in labels),
+        key=lambda item: (-item[2], item[1].casefold()),
+    )
 
 
 def plain_excerpt(text: str, limit: int = 180) -> str:
@@ -551,14 +600,25 @@ def tag_list(tags: list[str]) -> str:
     return f'<ul class="blog-tags" aria-label="Etiketler" data-i18n-attr="aria-label:blog.tagsLabel">{items}</ul>'
 
 
-def post_card(post: Post, href: str, *, featured: bool = False) -> str:
+def post_card(post: Post, href: str, *, featured: bool = False,
+              searchable: bool = False) -> str:
     classes = "blog-card reveal" + (" blog-card-featured" if featured else "")
     featured_tag = (
         '<span class="blog-featured-label" data-i18n="blog.featured">Son yazı</span>'
         if featured else ""
     )
     featured_line = f"\n            {featured_tag}" if featured_tag else ""
-    return f"""      <article class="{classes}" lang="{post.lang}">
+    # Only the blog index needs the client-side search payload; the homepage
+    # teaser stays lean.
+    search_attrs = ""
+    if searchable:
+        tag_keys = [normalize_search_text(tag) for tag in post.tags]
+        tag_keys = [key for key in dict.fromkeys(tag_keys) if key]
+        search_attrs = (
+            f' data-search="{html.escape(searchable_text(post))}"'
+            f' data-tags="{html.escape("|".join(tag_keys))}"'
+        )
+    return f"""      <article class="{classes}" lang="{post.lang}"{search_attrs}>
         <a class="blog-card-link" href="{href}">
           <div class="blog-card-top">
             <time datetime="{post.date.isoformat()}" data-format-date>{format_date(post.date, post.lang)}</time>
@@ -589,28 +649,84 @@ def render_home_latest(posts: list[Post]) -> str:
 # ---------- Blog index ----------
 
 
+def render_blog_toolbar(posts: list[Post]) -> str:
+    chips = [
+        '          <button class="blog-chip is-active" type="button" data-tag="" '
+        'aria-pressed="true"><span data-i18n="blog.filter.all">Tümü</span></button>'
+    ]
+    for key, label, count in collect_tags(posts):
+        chips.append(
+            f'          <button class="blog-chip" type="button" '
+            f'data-tag="{html.escape(key)}" aria-pressed="false">'
+            f'{html.escape(label)}<span class="blog-chip-count" aria-hidden="true">{count}</span>'
+            "</button>"
+        )
+    chip_html = "\n".join(chips)
+    return f"""        <div class="blog-toolbar reveal" role="search">
+          <div class="blog-search">
+            <svg class="blog-search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+            </svg>
+            <input class="blog-search-input" id="blogSearch" type="search" autocomplete="off" spellcheck="false"
+              placeholder="Yazılarda ara…" aria-label="Blog yazılarında ara"
+              data-i18n-attr="placeholder:blog.search.placeholder,aria-label:blog.search.label">
+            <button class="blog-search-clear" id="blogSearchClear" type="button"
+              aria-label="Aramayı temizle" data-i18n-attr="aria-label:blog.search.clear" hidden>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18"/>
+              </svg>
+            </button>
+          </div>
+          <div class="blog-filter">
+            <span class="blog-filter-label" data-i18n="blog.filter.label">Etikete göre filtrele</span>
+            <div class="blog-filter-chips" id="blogTags" role="group" aria-label="Etiketler" data-i18n-attr="aria-label:blog.tagsLabel">
+{chip_html}
+            </div>
+          </div>
+          <p class="blog-result" id="blogResult" role="status" aria-live="polite"></p>
+        </div>
+"""
+
+
 def render_blog_index(posts: list[Post]) -> str:
     post_count = len(posts)
     tag_count = len({tag for post in posts for tag in post.tags})
+    toolbar = render_blog_toolbar(posts) if posts else ""
+    no_results = "" if not posts else """        <div class="blog-empty blog-no-results" id="blogNoResults" hidden>
+          <span class="blog-empty-mark" aria-hidden="true">∅</span>
+          <h2 data-i18n="blog.noResults.title">Eşleşen yazı yok.</h2>
+          <p data-i18n="blog.noResults.text">Farklı bir arama terimi deneyin veya etiket filtresini kaldırın.</p>
+          <button class="btn btn-ghost blog-reset-btn" id="blogReset" type="button">
+            <span data-i18n="blog.noResults.reset">Filtreleri temizle</span>
+          </button>
+        </div>"""
 
     if posts:
-        featured = post_card(posts[0], posts[0].output_name, featured=True)
-        other_cards = "\n".join(post_card(post, post.output_name) for post in posts[1:])
+        featured = post_card(posts[0], posts[0].output_name, featured=True, searchable=True)
+        other_cards = "\n".join(
+            post_card(post, post.output_name, searchable=True) for post in posts[1:]
+        )
         if other_cards:
-            listing = f"""        <div class="blog-featured">
+            listing = f"""{toolbar}        <div class="blog-featured" id="blogFeatured">
 {featured}
         </div>
 
-        <div class="blog-section-head reveal">
+        <div class="blog-section-head reveal" id="blogAllHead">
           <h2 data-i18n="blog.all">Tüm yazılar</h2>
           <span class="blog-count"><b>{post_count}</b> <span data-i18n="blog.stat.posts">yazı</span></span>
         </div>
 
-        <div class="blog-grid">
+        <div class="blog-grid" id="blogGrid">
 {other_cards}
-        </div>"""
+        </div>
+
+{no_results}"""
         else:
-            listing = f'        <div class="blog-featured">\n{featured}\n        </div>'
+            listing = f"""{toolbar}        <div class="blog-featured" id="blogFeatured">
+{featured}
+        </div>
+
+{no_results}"""
     else:
         listing = """        <div class="blog-empty reveal">
           <span class="blog-empty-mark" aria-hidden="true">∅</span>
