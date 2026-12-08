@@ -45,6 +45,18 @@ The instruction set is provided in two languages, Turkish and English. Each lang
 * For custom commands, navigate to the ".config/opencode/commands" directory and copy your custom commands there.
 * For agents and skills, copy the `agents/` and `skills/` folders from the chosen language folder into ".config/opencode".
 
+## Website
+
+The `index.html`, `docs.html` and `blog/` pages form a dependency-free static site. Blog posts live in `blog/posts/` as Markdown; regenerate the blog, the RSS feed and the SEO files after editing them:
+
+```bash
+python3 scripts/build_blog.py
+```
+
+That command rewrites `blog/index.html` and the post pages, and refreshes `feed.xml` (RSS 2.0 for the blog), `sitemap.xml` and `robots.txt` in the project root. The public address used for absolute URLs is `SITE_URL` at the top of `scripts/build_blog.py`.
+
+Interface translations live in `assets/js/lang/`, one file per language (`tr.js`, `en.js`, `pt-BR.js`, ...). Each file registers its dictionary on `window.AI_SDS_I18N`; `assets/js/i18n.js` holds the language registry and loads those files. To add a language, add an entry to the registry in `i18n.js` and create the matching `assets/js/lang/<code>.js`. Every language should carry the same keys as the `data-i18n` attributes in the HTML pages.
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=OpenSoftware-World%2FAI-SDS&type=date&legend=top-left">

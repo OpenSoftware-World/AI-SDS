@@ -283,6 +283,10 @@ code, pre { font-family: var(--font-mono); }
 }
 .site-header > .nav {
   position: relative;
+  /* The frosted pill is painted by ::before, not by this element. A
+     backdrop-filter here would create a backdrop root and silently disable the
+     language menu's blur (the menu hangs below the pill, outside that root). */
+  isolation: isolate;
   pointer-events: auto;
   width: min(var(--max), calc(100% - 28px));
   margin-inline: auto;
@@ -291,19 +295,29 @@ code, pre { font-family: var(--font-mono); }
   gap: 14px;
   height: 64px;
   padding: 0 12px 0 18px;
+  border-radius: 999px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  transition: height 0.3s ease, box-shadow 0.3s ease;
+}
+/* Frosted navbar surface, kept on its own layer behind the nav content. */
+.site-header > .nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background: var(--header-bg);
   -webkit-backdrop-filter: blur(18px) saturate(150%);
   backdrop-filter: blur(18px) saturate(150%);
   border: 1px solid var(--line);
-  border-radius: 999px;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
-  transition: height 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border-radius: inherit;
+  transition: border-color 0.3s ease;
 }
 .site-header.is-scrolled > .nav {
   height: 60px;
   box-shadow: var(--shadow);
-  border-color: var(--line-strong);
 }
+.site-header.is-scrolled > .nav::before { border-color: var(--line-strong); }
 
 .brand {
   display: inline-flex;
@@ -411,11 +425,20 @@ code, pre { font-family: var(--font-mono); }
   /* Keeps the rounded hover/selected surfaces from merging into one block. */
   gap: 4px;
   min-width: 196px;
+  max-height: min(70vh, 480px);
+  overflow-y: auto;
   padding: 6px;
-  background: var(--bg-elev);
+  /* Same frosted surface as the navbar, using the same token and blur so the
+     menu reads as part of it. A thin scrollbar keeps the surface intact with
+     the 16-language list. */
+  background: var(--header-bg);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
   border: 1px solid var(--line);
   border-radius: 16px;
   box-shadow: var(--shadow-lg);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
   opacity: 0;
   visibility: hidden;
   transform: translateY(-6px) scale(0.97);
@@ -429,6 +452,16 @@ code, pre { font-family: var(--font-mono); }
   transform: none;
   transition: opacity 0.2s ease, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
 }
+/* WebKit scrollbar: a slim, theme-aware thumb instead of the default gutter. */
+.lang-list::-webkit-scrollbar { width: 8px; }
+.lang-list::-webkit-scrollbar-track { background: transparent; }
+.lang-list::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+.lang-list::-webkit-scrollbar-thumb:hover { background-color: var(--muted); }
 
 .lang-option {
   display: flex;
@@ -1688,6 +1721,26 @@ code, pre { font-family: var(--font-mono); }
 /* ---------- Blog ---------- */
 .blog-hero .lede { max-width: 68ch; }
 .blog-hero .docs-meta b { color: var(--ink); font-weight: 600; }
+
+/* RSS shortcut pill in the blog hero meta row */
+.blog-hero .blog-rss-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.blog-hero .blog-rss-link:hover {
+  color: var(--ink);
+  border-color: var(--line-strong);
+  background: var(--bg-soft);
+}
 .blog-listing { padding-bottom: clamp(70px, 9vw, 110px); }
 
 /* Search box and tag filter on the blog index */
@@ -1815,7 +1868,12 @@ code, pre { font-family: var(--font-mono); }
   gap: 12px;
   margin-top: 28px;
 }
-.blog-teaser-foot { margin-top: 26px; }
+.blog-teaser-foot {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
 .blog-empty-line {
   grid-column: 1 / -1;
   margin: 0;

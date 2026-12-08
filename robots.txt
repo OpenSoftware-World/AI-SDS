@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://opensoftware-world.com/AI-SDS/sitemap.xml

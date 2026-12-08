@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI-SDS Blog</title>
+    <link>https://opensoftware-world.com/AI-SDS/blog/</link>
+    <description>AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar.</description>
+    <language>tr</language>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://opensoftware-world.com/AI-SDS/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI-SDS ile yazılım geliştirmek</title>
+      <link>https://opensoftware-world.com/AI-SDS/blog/ai-sds-ile-yazilim-gelistirmek.html</link>
+      <guid isPermaLink="true">https://opensoftware-world.com/AI-SDS/blog/ai-sds-ile-yazilim-gelistirmek.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <description>AI-SDS ile nasıl yazılım geliştirileceğini kısaca anlatıyorum.</description>
+      <category>AI</category>
+      <category>Yapay zekâ</category>
+      <category>AI destekli kod yazma</category>
+      <category>AI-SDS</category>
+      <category>AI için talimatlar</category>
+    </item>
+    <item>
+      <title>Vibe code nedir?</title>
+      <link>https://opensoftware-world.com/AI-SDS/blog/vibe-code-nedir.html</link>
+      <guid isPermaLink="true">https://opensoftware-world.com/AI-SDS/blog/vibe-code-nedir.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <description>AI ile yazılım yapmanın ne demek olduğunu kısacası vibe code kavramınının ne olduğunu anlatıyorum.</description>
+      <category>AI</category>
+      <category>Yapay zekâ</category>
+      <category>AI destekli kod yazma</category>
+      <category>Vibe code</category>
+      <category>Vibe coding</category>
+    </item>
+  </channel>
+</rss>

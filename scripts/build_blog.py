@@ -19,6 +19,11 @@ Each file in blog/posts/ starts with a small front matter block:
 The script writes blog/index.html and one HTML page per post. It also refreshes
 the latest-post cards inside index.html between the BLOG:LATEST markers.
 
+Alongside the pages it refreshes the site's discovery files in the project root:
+feed.xml (an RSS 2.0 feed for the blog only), sitemap.xml and robots.txt. Every
+absolute URL comes from SITE_URL, so changing the deployment address is a
+one-line edit.
+
 The blog index gets a client-side search box and a tag filter. Filtering needs
 no server or JS framework: each card on that page carries a normalized
 `data-search` haystack (title, description, tags, body) and its `data-tags`
@@ -32,18 +37,31 @@ dependencies" property. Run it after adding, editing or removing a post.
 from __future__ import annotations
 
 import html
+import json
 import re
 import sys
 import unicodedata
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, datetime, time, timezone
+from email.utils import format_datetime
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent.parent
 BLOG_DIR = ROOT / "blog"
 POSTS_DIR = BLOG_DIR / "posts"
 DEFAULT_AUTHOR = "OpenSoftware-World"
 WORDS_PER_MINUTE = 200
+
+# Canonical public address of the deployed site. Used for SEO metadata, the
+# RSS feed and the sitemap so every absolute URL stays in one place.
+SITE_URL = "https://opensoftware-world.com/AI-SDS/"
+BLOG_URL = SITE_URL + "blog/"
+FEED_URL = SITE_URL + "feed.xml"
+FEED_TITLE = "AI-SDS Blog"
+FEED_DESCRIPTION = (
+    "AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar."
+)
 
 TR_MONTHS = [
     "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
@@ -539,6 +557,7 @@ def page_footer() -> str:
         <a href="../index.html#catalog" data-i18n="nav.catalog">Katalog</a>
         <a href="../index.html#install" data-i18n="nav.install">Kurulum</a>
         <a href="../docs.html" data-i18n="nav.docs">Dokümanlar</a>
+        <a href="../feed.xml" type="application/rss+xml">RSS</a>
       </nav>
       <nav class="footer-col" aria-label="Proje bağlantıları" data-i18n-attr="aria-label:footer.projectNav">
         <h3 data-i18n="footer.project">Proje</h3>
@@ -560,13 +579,61 @@ def page_footer() -> str:
 """
 
 
+def json_ld(data: dict) -> str:
+    """Serialise structured data so it can be embedded safely in a script tag."""
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    return payload.replace("</", "<\\/")
+
+
 def document_head(title: str, description: str, *, is_post: bool = False, lang: str = "tr",
-                  published: date | None = None) -> str:
+                  published: date | None = None, canonical: str | None = None,
+                  post: Post | None = None, is_blog_index: bool = False) -> str:
+    canonical = canonical or SITE_URL
     published_meta = ""
     if is_post and published:
         published_meta = (
             f'  <meta property="article:published_time" content="{published.isoformat()}">\n'
         )
+
+    structured = ""
+    if post is not None:
+        article = {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": post.title,
+            "description": post.description,
+            "datePublished": post.date.isoformat(),
+            "dateModified": (post.updated or post.date).isoformat(),
+            "inLanguage": post.lang,
+            "author": {"@type": "Organization", "name": post.author},
+            "publisher": {
+                "@type": "Organization",
+                "name": "AI-SDS",
+                "url": SITE_URL,
+            },
+            "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+            "url": canonical,
+            "keywords": ", ".join(post.tags),
+        }
+        structured = (
+            '  <script type="application/ld+json">'
+            f"{json_ld(article)}</script>\n"
+        )
+    elif is_blog_index:
+        blog = {
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            "name": FEED_TITLE,
+            "description": FEED_DESCRIPTION,
+            "url": canonical,
+            "inLanguage": "tr",
+            "publisher": {"@type": "Organization", "name": "AI-SDS", "url": SITE_URL},
+        }
+        structured = (
+            '  <script type="application/ld+json">'
+            f"{json_ld(blog)}</script>\n"
+        )
+
     return f"""<!DOCTYPE html>
 <html lang="{lang}" data-theme="light">
 <head>
@@ -574,11 +641,19 @@ def document_head(title: str, description: str, *, is_post: bool = False, lang: 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f6f6f4">
+  <link rel="canonical" href="{html.escape(canonical)}">
+  <link rel="alternate" type="application/rss+xml" title="{html.escape(FEED_TITLE)}" href="{html.escape(FEED_URL)}">
   <meta property="og:type" content="{'article' if is_post else 'website'}">
+  <meta property="og:site_name" content="AI-SDS">
+  <meta property="og:url" content="{html.escape(canonical)}">
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(description)}">
-{published_meta}  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{html.escape(title)}">
+  <meta name="twitter:description" content="{html.escape(description)}">
+{published_meta}{structured}  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script>
     (function () {{
@@ -740,7 +815,7 @@ def render_blog_index(posts: list[Post]) -> str:
           <p data-i18n="blog.empty.text">Yeni yazılar blog/posts klasörüne eklendiğinde burada görünür.</p>
         </div>"""
 
-    return f"""{document_head("Blog — AI-SDS", "AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar.", lang="tr")}<body class="blog-page blog-index-page">
+    return f"""{document_head("Blog — AI-SDS", "AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar.", lang="tr", canonical=BLOG_URL, is_blog_index=True)}<body class="blog-page blog-index-page">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">İçeriğe geç</a>
 
 {page_header()}
@@ -754,6 +829,13 @@ def render_blog_index(posts: list[Post]) -> str:
           <span><b>{post_count}</b> <span data-i18n="blog.stat.posts">yazı</span></span>
           <span><b>{tag_count}</b> <span data-i18n="blog.stat.topics">konu</span></span>
           <span data-i18n="blog.stat.lang">Yazılar kendi dilinde yayımlanır</span>
+          <a class="blog-rss-link" href="../feed.xml" type="application/rss+xml" aria-label="RSS akışına abone ol">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+              <circle cx="5" cy="19" r="1.6" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>RSS</span>
+          </a>
         </div>
       </div>
     </section>
@@ -831,7 +913,7 @@ def render_post(post: Post, previous: Post | None, next: Post | None) -> str:
         f'data-post-title="{html.escape(post.title)}" '
         f'data-post-desc="{html.escape(post.description)}"'
     )
-    return f"""{document_head(title, post.description or post.title, is_post=True, lang=post.lang, published=post.date)}<body{body_attrs}>
+    return f"""{document_head(title, post.description or post.title, is_post=True, lang=post.lang, published=post.date, canonical=BLOG_URL + post.output_name, post=post)}<body{body_attrs}>
   <a class="skip-link" href="#main" data-i18n="a11y.skip">İçeriğe geç</a>
 
 {page_header()}
@@ -901,6 +983,82 @@ def update_home_latest(posts: list[Post]) -> None:
     index_path.write_text(updated, encoding="utf-8")
 
 
+# ---------- Feed, sitemap and robots ----------
+
+
+def rfc822(value: date) -> str:
+    """Render a publication date as RFC 822 for RSS, in UTC."""
+    return format_datetime(datetime.combine(value, time(12, 0), tzinfo=timezone.utc))
+
+
+def render_feed(posts: list[Post]) -> str:
+    """Build an RSS 2.0 feed for the blog only."""
+    last_build = rfc822(posts[0].date) if posts else rfc822(date.today())
+    items = []
+    for post in posts:
+        url = BLOG_URL + post.output_name
+        categories = "".join(
+            f"      <category>{xml_escape(tag)}</category>\n" for tag in post.tags
+        )
+        items.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(post.title)}</title>\n"
+            f"      <link>{xml_escape(url)}</link>\n"
+            f'      <guid isPermaLink="true">{xml_escape(url)}</guid>\n'
+            f"      <pubDate>{rfc822(post.date)}</pubDate>\n"
+            f"      <description>{xml_escape(post.description)}</description>\n"
+            f"{categories}"
+            "    </item>"
+        )
+    item_block = "\n".join(items)
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{xml_escape(FEED_TITLE)}</title>\n"
+        f"    <link>{xml_escape(BLOG_URL)}</link>\n"
+        f"    <description>{xml_escape(FEED_DESCRIPTION)}</description>\n"
+        "    <language>tr</language>\n"
+        f"    <lastBuildDate>{last_build}</lastBuildDate>\n"
+        f'    <atom:link href="{xml_escape(FEED_URL)}" rel="self" type="application/rss+xml"/>\n'
+        f"{item_block}\n"
+        "  </channel>\n"
+        "</rss>\n"
+    )
+
+
+def render_sitemap(posts: list[Post]) -> str:
+    """List the public pages for search engines, newest content first."""
+    entries = [
+        (SITE_URL, None),
+        (SITE_URL + "docs.html", None),
+        (BLOG_URL, posts[0].date if posts else None),
+    ] + [
+        (BLOG_URL + post.output_name, post.updated or post.date) for post in posts
+    ]
+    urls = []
+    for loc, lastmod in entries:
+        lastmod_tag = f"\n    <lastmod>{lastmod.isoformat()}</lastmod>" if lastmod else ""
+        urls.append(
+            f"  <url>\n    <loc>{xml_escape(loc)}</loc>{lastmod_tag}\n  </url>"
+        )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(urls)
+        + "\n</urlset>\n"
+    )
+
+
+def render_robots() -> str:
+    """Point crawlers at the sitemap."""
+    return (
+        "User-agent: *\n"
+        "Allow: /\n"
+        f"\nSitemap: {SITE_URL}sitemap.xml\n"
+    )
+
+
 # ---------- Entry point ----------
 
 
@@ -917,6 +1075,10 @@ def main() -> int:
             (BLOG_DIR / post.output_name).write_text(
                 render_post(post, previous, next_post), encoding="utf-8"
             )
+
+        (ROOT / "feed.xml").write_text(render_feed(posts), encoding="utf-8")
+        (ROOT / "sitemap.xml").write_text(render_sitemap(posts), encoding="utf-8")
+        (ROOT / "robots.txt").write_text(render_robots(), encoding="utf-8")
 
         update_home_latest(posts)
 

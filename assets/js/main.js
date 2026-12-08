@@ -4,10 +4,10 @@
 
   var doc = document.documentElement;
   var body = document.body;
-  var dict = window.AI_SDS_I18N || { tr: {}, en: {} };
   var languages = (window.AI_SDS_LANGUAGES && window.AI_SDS_LANGUAGES.length)
     ? window.AI_SDS_LANGUAGES
-    : [{ code: 'tr', name: 'Türkçe', short: 'TR' }, { code: 'en', name: 'English', short: 'EN' }];
+    : [{ code: 'tr', name: 'Türkçe', short: 'TR', locale: 'tr-TR' },
+       { code: 'en', name: 'English', short: 'EN', locale: 'en-GB' }];
   var lang = doc.getAttribute('lang') || 'tr';
   var theme = doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -16,6 +16,10 @@
   var params = new URLSearchParams(window.location.search);
   var queryLang = params.get('lang');
   var queryTheme = params.get('theme');
+  // Keep the chosen language across pages; a ?lang= link still overrides it.
+  var storedLang = null;
+  try { storedLang = localStorage.getItem('aisds-lang'); } catch (e) { /* ignore */ }
+  if (!queryLang && storedLang) lang = storedLang;
   if (queryLang) lang = queryLang;
   if (queryTheme === 'light' || queryTheme === 'dark') theme = queryTheme;
 
@@ -25,7 +29,10 @@
   var isBlog = body.classList.contains('blog-page');
   var isBlogPost = body.classList.contains('blog-post-page');
 
+  // Read the dictionaries live: i18n.js fills them asynchronously, so the
+  // first render waits for its "aisds:i18nready" event (see the bottom).
   function t(key) {
+    var dict = window.AI_SDS_I18N || {};
     var table = dict[lang] || {};
     return table[key] || (dict.tr && dict.tr[key]) || '';
   }
@@ -70,7 +77,8 @@
 
   function formatDates() {
     // Dates are rendered by the build script; the browser localises them in place.
-    var locale = lang === 'tr' ? 'tr-TR' : 'en-GB';
+    var info = languageInfo(lang);
+    var locale = (info && info.locale) || 'en-GB';
     document.querySelectorAll('[data-format-date]').forEach(function (el) {
       var iso = el.getAttribute('datetime');
       if (!iso) return;
@@ -136,9 +144,7 @@
     var navBtn = document.getElementById('navToggle');
     if (navBtn) {
       var navOpen = navBtn.getAttribute('aria-expanded') === 'true';
-      navBtn.setAttribute('aria-label', lang === 'tr'
-        ? (navOpen ? 'Menüyü kapat' : 'Menüyü aç')
-        : (navOpen ? 'Close menu' : 'Open menu'));
+      navBtn.setAttribute('aria-label', t(navOpen ? 'nav.close' : 'nav.open'));
     }
 
     var themeBtn = document.getElementById('themeToggle');
@@ -296,7 +302,7 @@
   function closeNav() {
     if (!navToggle || !navLinks) return;
     navToggle.setAttribute('aria-expanded', 'false');
-    navToggle.setAttribute('aria-label', lang === 'tr' ? 'Menüyü aç' : 'Open menu');
+    navToggle.setAttribute('aria-label', t('nav.open'));
     navLinks.classList.remove('is-open');
     body.classList.remove('nav-open');
   }
@@ -308,7 +314,7 @@
         closeNav();
       } else {
         navToggle.setAttribute('aria-expanded', 'true');
-        navToggle.setAttribute('aria-label', lang === 'tr' ? 'Menüyü kapat' : 'Close menu');
+        navToggle.setAttribute('aria-label', t('nav.close'));
         navLinks.classList.add('is-open');
         body.classList.add('nav-open');
       }
@@ -783,6 +789,21 @@
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  applyLanguage(lang);
-  applyTheme(theme, false);
+  // The loader in i18n.js fills AI_SDS_I18N asynchronously, so the first
+  // render waits for its event instead of showing empty translations.
+  var started = false;
+  function start() {
+    if (started) return;
+    started = true;
+    applyLanguage(lang);
+    applyTheme(theme, false);
+  }
+
+  if (window.AI_SDS_I18N_READY) {
+    start();
+  } else {
+    document.addEventListener('aisds:i18nready', start, { once: true });
+    // Safety net: start anyway if the loader never fires its event.
+    window.addEventListener('load', start, { once: true });
+  }
 })();
