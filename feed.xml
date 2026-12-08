@@ -5,8 +5,19 @@
     <link>https://opensoftware-world.com/AI-SDS/blog/</link>
     <description>AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar.</description>
     <language>tr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://opensoftware-world.com/AI-SDS/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI-SDS üzerindeki rolüm</title>
+      <link>https://opensoftware-world.com/AI-SDS/blog/ai-sds-uzerindeki-rolum.html</link>
+      <guid isPermaLink="true">https://opensoftware-world.com/AI-SDS/blog/ai-sds-uzerindeki-rolum.html</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>AI-SDS projesinde AI ile benim aramdaki görev dağılımını sohbet tadında anlatıyorum.</description>
+      <category>AI</category>
+      <category>Yapay zekâ</category>
+      <category>AI-SDS</category>
+      <category>Görev dağılımı</category>
+    </item>
     <item>
       <title>AI-SDS ile yazılım geliştirmek</title>
       <link>https://opensoftware-world.com/AI-SDS/blog/ai-sds-ile-yazilim-gelistirmek.html</link>
