@@ -490,7 +490,7 @@ def page_header() -> str:
         <span class="brand-mark" aria-hidden="true">A</span>
         <span class="brand-text">
           <span class="brand-name">AI-SDS</span>
-          <span class="brand-sub" data-i18n="brand.sub">talimat seti</span>
+          <span class="brand-sub" data-i18n="brand.sub">herkes için</span>
         </span>
       </a>
 
@@ -546,7 +546,7 @@ def page_footer() -> str:
       <div class="footer-brand">
         <a class="brand" href="../index.html">
           <span class="brand-mark" aria-hidden="true">A</span>
-          <span class="brand-text"><span class="brand-name">AI-SDS</span><span class="brand-sub" data-i18n="brand.sub">talimat seti</span></span>
+          <span class="brand-text"><span class="brand-name">AI-SDS</span><span class="brand-sub" data-i18n="brand.sub">herkes için</span></span>
         </a>
         <p data-i18n="footer.tagline">AI destekli yazılım geliştirme için sistematik, dürüst ve açık kaynak bir talimat seti.</p>
       </div>
@@ -573,7 +573,7 @@ def page_footer() -> str:
     </div>
     <div class="container footer-bottom">
       <span>© <span id="year">2026</span> AI-SDS · OpenSoftware-World</span>
-      <span data-i18n="footer.built">Bu blog, AI-SDS sisteminden faydalanılarak yapılmıştır.</span>
+      <span data-i18n="footer.built">Bu site, AI-SDS sisteminden faydalanılarak yapılmıştır.</span>
     </div>
   </footer>
 """
@@ -655,18 +655,7 @@ def document_head(title: str, description: str, *, is_post: bool = False, lang: 
   <meta name="twitter:description" content="{html.escape(description)}">
 {published_meta}{structured}  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../assets/css/style.css">
-  <script>
-    (function () {{
-      try {{
-        var theme = localStorage.getItem('aisds-theme');
-        var lang = localStorage.getItem('aisds-lang');
-        if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        if (!lang || !/^[a-z]{{2}}(-[A-Za-z]{{2,}})?$/.test(lang)) lang = 'tr';
-        document.documentElement.setAttribute('data-theme', theme);
-        document.documentElement.setAttribute('lang', lang);
-      }} catch (e) {{ /* storage disabled: keep defaults */ }}
-    }})();
-  </script>
+  <script src="../assets/js/user-preferences.js"></script>
 </head>
 """
 
