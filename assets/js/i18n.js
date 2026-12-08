@@ -5,9 +5,11 @@
  * keys in each dictionary must stay in sync with the data-i18n attributes used
  * in the HTML pages.
  *
- * The language files are loaded in parallel. Once every one of them has
- * finished, this loader fires the "aisds:i18nready" event so main.js can start
- * with the complete dictionaries in place.
+ * Only the visitor's active language is downloaded up front; the others are
+ * fetched on demand through window.AI_SDS_LOAD_LANGUAGE() when the language
+ * menu picks one. This keeps the first visit small instead of shipping every
+ * dictionary to every page. Once the initial file has finished, this loader
+ * fires the "aisds:i18nready" event so main.js can render.
  */
 (function () {
   'use strict';
@@ -37,34 +39,105 @@
   window.AI_SDS_I18N = window.AI_SDS_I18N || {};
   window.AI_SDS_I18N_READY = false;
 
+  // English is the site default. user-preferences.js (loaded first) publishes
+  // the same value so both scripts agree on the fallback language.
+  var DEFAULT_LANGUAGE = window.AI_SDS_DEFAULT_LANG || 'en';
+
   var current = document.currentScript;
   var base = (current && current.src)
     ? current.src.replace(/[^/]*$/, '') + 'lang/'
     : 'assets/js/lang/';
 
-  var remaining = window.AI_SDS_LANGUAGES.length;
+  var pending = {}; // code -> Promise, so parallel requests share one download
+
+  function isKnown(code) {
+    return window.AI_SDS_LANGUAGES.some(function (language) {
+      return language.code === code;
+    });
+  }
+
+  function isLoaded(code) {
+    return !!(window.AI_SDS_I18N && window.AI_SDS_I18N[code]);
+  }
+
+  /* Fetches one dictionary. Returns a Promise that settles when the file is
+     evaluated (or failed). A loaded language resolves immediately, and repeat
+     calls while a download is in flight reuse the same promise. */
+  function loadLanguage(code) {
+    if (!isKnown(code)) return Promise.reject(new Error('Unknown language: ' + code));
+    if (isLoaded(code)) return Promise.resolve();
+
+    if (!pending[code]) {
+      pending[code] = new Promise(function (resolve, reject) {
+        var script = document.createElement('script');
+        script.src = base + encodeURIComponent(code) + '.js';
+        script.onload = function () {
+          delete pending[code];
+          resolve();
+        };
+        // A missing file cleanup keeps the menu usable and lets a retry happen.
+        script.onerror = function () {
+          delete pending[code];
+          reject(new Error('Could not load language: ' + code));
+        };
+        document.head.appendChild(script);
+      });
+    }
+    return pending[code];
+  }
+
+  window.AI_SDS_LOAD_LANGUAGE = loadLanguage;
 
   function ready() {
     window.AI_SDS_I18N_READY = true;
     document.dispatchEvent(new CustomEvent('aisds:i18nready'));
   }
 
-  function finish() {
-    remaining -= 1;
-    if (remaining === 0) ready();
+  // Mirror main.js: ?lang= wins, then the stored choice, then the default.
+  // The source tells main.js whether the boot language is a real preference
+  // (query/stored) or just the fallback default, which must not be persisted.
+  function initialLanguage() {
+    var params;
+    try { params = new URLSearchParams(window.location.search); } catch (e) { params = null; }
+    var query = params ? params.get('lang') : null;
+    if (query && isKnown(query)) return { code: query, source: 'query' };
+
+    var stored = null;
+    try { stored = localStorage.getItem('aisds-lang'); } catch (e) { /* ignore */ }
+    if (stored && isKnown(stored)) return { code: stored, source: 'stored' };
+
+    return { code: DEFAULT_LANGUAGE, source: 'default' };
   }
 
-  if (remaining === 0) {
+  var initial = initialLanguage();
+
+  /* Load the active language first. If its file is missing, fall back to the
+     default language (then Turkish) so the page still renders translated. */
+  function fallbackLanguages() {
+    return [DEFAULT_LANGUAGE, 'tr'].filter(function (code, index, list) {
+      return isKnown(code) && code !== initial.code && list.indexOf(code) === index;
+    });
+  }
+
+  function bootWith(code, source) {
+    window.AI_SDS_I18N_LANG = code;
+    window.AI_SDS_I18N_LANG_SOURCE = source;
     ready();
-    return;
   }
 
-  window.AI_SDS_LANGUAGES.forEach(function (language) {
-    var script = document.createElement('script');
-    script.src = base + encodeURIComponent(language.code) + '.js';
-    script.async = false; // preserve registry order
-    script.onload = finish;
-    script.onerror = finish; // a missing file still lets the page boot
-    document.head.appendChild(script);
+  function tryFallbacks(index) {
+    var chain = fallbackLanguages();
+    if (index >= chain.length) return bootWith(initial.code, 'fallback');
+    loadLanguage(chain[index]).then(function () {
+      bootWith(chain[index], 'fallback');
+    }, function () {
+      tryFallbacks(index + 1);
+    });
+  }
+
+  loadLanguage(initial.code).then(function () {
+    bootWith(initial.code, initial.source);
+  }, function () {
+    tryFallbacks(0);
   });
 })();

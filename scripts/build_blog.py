@@ -1,46 +1,7 @@
 #!/usr/bin/env python3
-"""Build the static AI-SDS blog from Markdown posts.
-
-Usage:
-    python3 scripts/build_blog.py
-
-Each file in blog/posts/ starts with a small front matter block:
-
-    ---
-    title: "Post title"
-    description: "One sentence shown in listings and meta tags."
-    date: 2026-12-05
-    tags: AI-SDS, yapay zekâ
-    author: OpenSoftware-World
-    lang: tr
-    draft: false
-    ---
-
-The script writes blog/index.html and one HTML page per post. It also refreshes
-the latest-post cards inside index.html between the BLOG:LATEST markers.
-
-Alongside the pages it refreshes the site's discovery files in the project root:
-feed.xml (an RSS 2.0 feed for the blog only), sitemap.xml and robots.txt. Every
-absolute URL comes from SITE_URL, so changing the deployment address is a
-one-line edit.
-
-The blog index gets a client-side search box and a tag filter. Filtering needs
-no server or JS framework: each card on that page carries a normalized
-`data-search` haystack (title, description, tags, body) and its `data-tags`
-keys, and assets/js/main.js narrows the list as the visitor types or picks a
-tag. Because the payload is built here, re-run this script after editing posts.
-
-Only Python's standard library is used, so the site keeps its "no build
-dependencies" property. Run it after adding, editing or removing a post.
-"""
 
 from __future__ import annotations
-
-import html
-import json
-import re
-import sys
-import unicodedata
+import html, json, re, sys, unicodedata
 from dataclasses import dataclass, field
 from datetime import date, datetime, time, timezone
 from email.utils import format_datetime
@@ -485,43 +446,43 @@ def format_date(value: date, lang: str) -> str:
 def page_header() -> str:
     """Navigation shared by the generated blog pages (paths are relative to /blog/)."""
     return """  <header class="site-header">
-    <nav class="nav" aria-label="Ana menü" data-i18n-attr="aria-label:nav.label">
-      <a class="brand" href="../index.html" aria-label="AI-SDS ana sayfa" data-i18n-attr="aria-label:brand.home">
+    <nav class="nav" aria-label="Main menu" data-i18n-attr="aria-label:nav.label">
+      <a class="brand" href="../index.html" aria-label="AI-SDS home" data-i18n-attr="aria-label:brand.home">
         <span class="brand-mark" aria-hidden="true">A</span>
         <span class="brand-text">
           <span class="brand-name">AI-SDS</span>
-          <span class="brand-sub" data-i18n="brand.sub">herkes için</span>
+          <span class="brand-sub" data-i18n="brand.sub">for everyone</span>
         </span>
       </a>
 
-      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menüyü aç">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
         <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
       </button>
 
       <div class="nav-links" id="navLinks">
-        <a href="../index.html#why" data-i18n="nav.about">Neden</a>
-        <a href="../index.html#content" data-i18n="nav.content">İçerik</a>
-        <a href="../index.html#catalog" data-i18n="nav.catalog">Katalog</a>
-        <a href="../index.html#install" data-i18n="nav.install">Kurulum</a>
-        <a href="../index.html#faq" data-i18n="nav.faq">SSS</a>
-        <a href="../docs.html" data-i18n="nav.docs">Dokümanlar</a>
+        <a href="../index.html#why" data-i18n="nav.about">Why</a>
+        <a href="../index.html#content" data-i18n="nav.content">Content</a>
+        <a href="../index.html#catalog" data-i18n="nav.catalog">Catalog</a>
+        <a href="../index.html#install" data-i18n="nav.install">Install</a>
+        <a href="../index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="../docs.html" data-i18n="nav.docs">Docs</a>
         <a href="index.html" aria-current="page" data-i18n="nav.blog">Blog</a>
       </div>
 
       <div class="nav-actions">
         <div class="lang-menu" id="langMenu">
-          <button class="icon-btn lang-btn" id="langToggle" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langList" aria-label="Dil seç">
+          <button class="icon-btn lang-btn" id="langToggle" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langList" aria-label="Choose language">
             <svg class="lang-globe" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
               <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/>
             </svg>
-            <span class="lang-label" id="langLabel" aria-hidden="true">TR</span>
+            <span class="lang-label" id="langLabel" aria-hidden="true">EN</span>
             <svg class="lang-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m6 9 6 6 6-6"/>
             </svg>
           </button>
-          <div class="lang-list" id="langList" role="menu" aria-label="Dil seç"></div>
+          <div class="lang-list" id="langList" role="menu" aria-label="Choose language"></div>
         </div>
-        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Karanlık temaya geç" data-i18n-attr="aria-label:theme.toDark">
+        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" data-i18n-attr="aria-label:theme.toDark">
           <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
           </svg>
@@ -529,7 +490,7 @@ def page_header() -> str:
             <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
           </svg>
         </button>
-        <a class="icon-btn github-btn" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer" aria-label="GitHub deposu">
+        <a class="icon-btn github-btn" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
             <path d="M12 .5C5.6.5.5 5.7.5 12.1c0 5.1 3.3 9.5 7.9 11 .6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4 18.9 4.3 18.9 4.3c.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-11C23.5 5.7 18.4.5 12 .5Z"/>
           </svg>
@@ -546,34 +507,34 @@ def page_footer() -> str:
       <div class="footer-brand">
         <a class="brand" href="../index.html">
           <span class="brand-mark" aria-hidden="true">A</span>
-          <span class="brand-text"><span class="brand-name">AI-SDS</span><span class="brand-sub" data-i18n="brand.sub">herkes için</span></span>
+          <span class="brand-text"><span class="brand-name">AI-SDS</span><span class="brand-sub" data-i18n="brand.sub">for everyone</span></span>
         </a>
-        <p data-i18n="footer.tagline">AI destekli yazılım geliştirme için sistematik, dürüst ve açık kaynak bir talimat seti.</p>
+        <p data-i18n="footer.tagline">An open-source instruction set that aims to systematize AI-assisted software development and offer a higher-quality experience.</p>
       </div>
-      <nav class="footer-col" aria-label="Site bağlantıları" data-i18n-attr="aria-label:footer.siteNav">
+      <nav class="footer-col" aria-label="Site links" data-i18n-attr="aria-label:footer.siteNav">
         <h3 data-i18n="footer.site">Site</h3>
-        <a href="../index.html" data-i18n="nav.home">Ana sayfa</a>
+        <a href="../index.html" data-i18n="nav.home">Home</a>
         <a href="index.html" data-i18n="nav.blog">Blog</a>
-        <a href="../index.html#catalog" data-i18n="nav.catalog">Katalog</a>
-        <a href="../index.html#install" data-i18n="nav.install">Kurulum</a>
-        <a href="../docs.html" data-i18n="nav.docs">Dokümanlar</a>
+        <a href="../index.html#catalog" data-i18n="nav.catalog">Catalog</a>
+        <a href="../index.html#install" data-i18n="nav.install">Install</a>
+        <a href="../docs.html" data-i18n="nav.docs">Docs</a>
         <a href="../feed.xml" type="application/rss+xml">RSS</a>
       </nav>
-      <nav class="footer-col" aria-label="Proje bağlantıları" data-i18n-attr="aria-label:footer.projectNav">
-        <h3 data-i18n="footer.project">Proje</h3>
+      <nav class="footer-col" aria-label="Project links" data-i18n-attr="aria-label:footer.projectNav">
+        <h3 data-i18n="footer.project">Project</h3>
         <a href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/OpenSoftware-World/AI-SDS/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">Lisans (GPL-2.0)</a>
-        <a href="https://github.com/OpenSoftware-World/AI-SDS/issues" target="_blank" rel="noopener noreferrer" data-i18n="footer.issues">Issue'lar</a>
-        <a href="https://github.com/OpenSoftware-World/AI-SDS/pulls" target="_blank" rel="noopener noreferrer" data-i18n="footer.prs">Pull request'ler</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">License (GPL-2.0)</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/issues" target="_blank" rel="noopener noreferrer" data-i18n="footer.issues">Issues</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/pulls" target="_blank" rel="noopener noreferrer" data-i18n="footer.prs">Pull requests</a>
       </nav>
       <div class="footer-col">
-        <h3 data-i18n="footer.about">Hakkında</h3>
-        <p class="footer-note" data-i18n="blog.footerNote">Bu blogda AI-SDS'nin mutfağı, tasarım kararları ve yapay zekâ destekli geliştirme üzerine notlar paylaşılır.</p>
+        <h3 data-i18n="footer.about">About</h3>
+        <p class="footer-note" data-i18n="blog.footerNote">This blog shares notes on the AI-SDS kitchen, design decisions and AI-assisted development.</p>
       </div>
     </div>
     <div class="container footer-bottom">
       <span>© <span id="year">2026</span> AI-SDS · OpenSoftware-World</span>
-      <span data-i18n="footer.built">Bu site, AI-SDS sisteminden faydalanılarak yapılmıştır.</span>
+      <span data-i18n="footer.built">This site was built using the AI-SDS system.</span>
     </div>
   </footer>
 """
@@ -667,14 +628,14 @@ def tag_list(tags: list[str]) -> str:
     if not tags:
         return ""
     items = "".join(f"<li>{html.escape(tag)}</li>" for tag in tags)
-    return f'<ul class="blog-tags" aria-label="Etiketler" data-i18n-attr="aria-label:blog.tagsLabel">{items}</ul>'
+    return f'<ul class="blog-tags" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel">{items}</ul>'
 
 
 def post_card(post: Post, href: str, *, featured: bool = False,
               searchable: bool = False) -> str:
     classes = "blog-card reveal" + (" blog-card-featured" if featured else "")
     featured_tag = (
-        '<span class="blog-featured-label" data-i18n="blog.featured">Son yazı</span>'
+        '<span class="blog-featured-label" data-i18n="blog.featured">Latest post</span>'
         if featured else ""
     )
     featured_line = f"\n            {featured_tag}" if featured_tag else ""
@@ -691,9 +652,9 @@ def post_card(post: Post, href: str, *, featured: bool = False,
     return f"""      <article class="{classes}" lang="{post.lang}"{search_attrs}>
         <a class="blog-card-link" href="{href}">
           <div class="blog-card-top">
-            <time datetime="{post.date.isoformat()}" data-format-date>{format_date(post.date, post.lang)}</time>
+            <time datetime="{post.date.isoformat()}" data-format-date>{format_date(post.date, "en")}</time>
             <span class="blog-card-dot" aria-hidden="true">·</span>
-            <span><b>{post.reading_minutes}</b> <span data-i18n="blog.minRead">dk okuma</span></span>{featured_line}
+            <span><b>{post.reading_minutes}</b> <span data-i18n="blog.minRead">min read</span></span>{featured_line}
           </div>
           <h2>{html.escape(post.title)}</h2>
           <p>{html.escape(post.description)}</p>
@@ -709,7 +670,7 @@ def render_home_latest(posts: list[Post]) -> str:
     if not posts:
         return (
             '        <p class="blog-empty-line" data-i18n="home.blog.empty">'
-            "İlk yazı yakında burada olacak.</p>"
+            "The first post will be here soon.</p>"
         )
     return "\n".join(
         post_card(post, f"blog/{post.output_name}") for post in posts[:3]
@@ -722,7 +683,7 @@ def render_home_latest(posts: list[Post]) -> str:
 def render_blog_toolbar(posts: list[Post]) -> str:
     chips = [
         '          <button class="blog-chip is-active" type="button" data-tag="" '
-        'aria-pressed="true"><span data-i18n="blog.filter.all">Tümü</span></button>'
+        'aria-pressed="true"><span data-i18n="blog.filter.all">All</span></button>'
     ]
     for key, label, count in collect_tags(posts):
         chips.append(
@@ -738,18 +699,18 @@ def render_blog_toolbar(posts: list[Post]) -> str:
               <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
             </svg>
             <input class="blog-search-input" id="blogSearch" type="search" autocomplete="off" spellcheck="false"
-              placeholder="Yazılarda ara…" aria-label="Blog yazılarında ara"
+              placeholder="Search from inside the kitchen..." aria-label="Search blog posts"
               data-i18n-attr="placeholder:blog.search.placeholder,aria-label:blog.search.label">
             <button class="blog-search-clear" id="blogSearchClear" type="button"
-              aria-label="Aramayı temizle" data-i18n-attr="aria-label:blog.search.clear" hidden>
+              aria-label="Clear search" data-i18n-attr="aria-label:blog.search.clear" hidden>
               <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path d="M6 6l12 12M18 6 6 18"/>
               </svg>
             </button>
           </div>
           <div class="blog-filter">
-            <span class="blog-filter-label" data-i18n="blog.filter.label">Etikete göre filtrele</span>
-            <div class="blog-filter-chips" id="blogTags" role="group" aria-label="Etiketler" data-i18n-attr="aria-label:blog.tagsLabel">
+            <span class="blog-filter-label" data-i18n="blog.filter.label">Filter by tag</span>
+            <div class="blog-filter-chips" id="blogTags" role="group" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel">
 {chip_html}
             </div>
           </div>
@@ -764,10 +725,10 @@ def render_blog_index(posts: list[Post]) -> str:
     toolbar = render_blog_toolbar(posts) if posts else ""
     no_results = "" if not posts else """        <div class="blog-empty blog-no-results" id="blogNoResults" hidden>
           <span class="blog-empty-mark" aria-hidden="true">∅</span>
-          <h2 data-i18n="blog.noResults.title">Eşleşen yazı yok.</h2>
-          <p data-i18n="blog.noResults.text">Farklı bir arama terimi deneyin veya etiket filtresini kaldırın.</p>
+          <h2 data-i18n="blog.noResults.title">No matching posts.</h2>
+          <p data-i18n="blog.noResults.text">Try a different search term or remove the tag filter.</p>
           <button class="btn btn-ghost blog-reset-btn" id="blogReset" type="button">
-            <span data-i18n="blog.noResults.reset">Filtreleri temizle</span>
+            <span data-i18n="blog.noResults.reset">Clear filters</span>
           </button>
         </div>"""
 
@@ -782,8 +743,8 @@ def render_blog_index(posts: list[Post]) -> str:
         </div>
 
         <div class="blog-section-head reveal" id="blogAllHead">
-          <h2 data-i18n="blog.all">Tüm yazılar</h2>
-          <span class="blog-count"><b>{post_count}</b> <span data-i18n="blog.stat.posts">yazı</span></span>
+          <h2 data-i18n="blog.all">All posts</h2>
+          <span class="blog-count"><b>{post_count}</b> <span data-i18n="blog.stat.posts">posts</span></span>
         </div>
 
         <div class="blog-grid" id="blogGrid">
@@ -800,25 +761,25 @@ def render_blog_index(posts: list[Post]) -> str:
     else:
         listing = """        <div class="blog-empty reveal">
           <span class="blog-empty-mark" aria-hidden="true">∅</span>
-          <h2 data-i18n="blog.empty.title">İlk yazı yolda.</h2>
-          <p data-i18n="blog.empty.text">Yeni yazılar blog/posts klasörüne eklendiğinde burada görünür.</p>
+          <h2 data-i18n="blog.empty.title">The first post is on its way.</h2>
+          <p data-i18n="blog.empty.text">New posts appear here when they are added to the blog/posts folder.</p>
         </div>"""
 
-    return f"""{document_head("Blog — AI-SDS", "AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar.", lang="tr", canonical=BLOG_URL, is_blog_index=True)}<body class="blog-page blog-index-page">
-  <a class="skip-link" href="#main" data-i18n="a11y.skip">İçeriğe geç</a>
+    return f"""{document_head("Blog — AI-SDS", "Notes on software, AI and product design from the AI-SDS kitchen.", lang="en", canonical=BLOG_URL, is_blog_index=True)}<body class="blog-page blog-index-page">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
 {page_header()}
   <main id="main" tabindex="-1" class="docs-main blog-main">
     <section class="docs-hero blog-hero">
       <div class="container">
         <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span><span data-i18n="blog.hero.eyebrow">Blog</span></p>
-        <h1 class="display reveal" data-i18n-html="blog.hero.title">Mutfağın<br><em>içinden.</em></h1>
-        <p class="lede reveal" data-i18n="blog.hero.lede">AI-SDS'nin nasıl doğduğunu, hangi kararları neden aldığımızı ve yapay zekâ destekli yazılım geliştirmenin gerçek mutfağını burada anlatıyorum.</p>
+        <h1 class="display reveal" data-i18n-html="blog.hero.title">From the<br><em>kitchen.</em></h1>
+        <p class="lede reveal" data-i18n="blog.hero.lede">This is where I explain how AI-SDS came to be, why we made the decisions we did, and the real kitchen of AI-assisted software development.</p>
         <div class="docs-meta reveal">
-          <span><b>{post_count}</b> <span data-i18n="blog.stat.posts">yazı</span></span>
-          <span><b>{tag_count}</b> <span data-i18n="blog.stat.topics">konu</span></span>
-          <span data-i18n="blog.stat.lang">Yazılar kendi dilinde yayımlanır</span>
-          <a class="blog-rss-link" href="../feed.xml" type="application/rss+xml" aria-label="RSS akışına abone ol">
+          <span><b>{post_count}</b> <span data-i18n="blog.stat.posts">posts</span></span>
+          <span><b>{tag_count}</b> <span data-i18n="blog.stat.topics">topics</span></span>
+          <span data-i18n="blog.stat.lang">Posts are published in their own language</span>
+          <a class="blog-rss-link" href="../feed.xml" type="application/rss+xml" aria-label="Follow via RSS">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
               <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
               <circle cx="5" cy="19" r="1.6" fill="currentColor" stroke="none"/>
@@ -829,7 +790,7 @@ def render_blog_index(posts: list[Post]) -> str:
       </div>
     </section>
 
-    <section class="container blog-listing" aria-label="Blog yazıları" data-i18n-attr="aria-label:blog.listLabel">
+    <section class="container blog-listing" aria-label="Blog posts" data-i18n-attr="aria-label:blog.listLabel">
 {listing}
     </section>
   </main>
@@ -856,8 +817,8 @@ def render_post(post: Post, previous: Post | None, next: Post | None) -> str:
             for heading_id, title, level in toc
         )
         toc_html = f"""      <aside class="toc blog-toc" aria-labelledby="tocTitle">
-        <h2 id="tocTitle" data-i18n="blog.toc.title">İçindekiler</h2>
-        <nav aria-label="Yazı içi gezinme" data-i18n-attr="aria-label:blog.toc.label">
+        <h2 id="tocTitle" data-i18n="blog.toc.title">Contents</h2>
+        <nav aria-label="On-page navigation" data-i18n-attr="aria-label:blog.toc.label">
 {links}
         </nav>
       </aside>
@@ -868,9 +829,9 @@ def render_post(post: Post, previous: Post | None, next: Post | None) -> str:
     updated_html = ""
     if post.updated:
         updated_html = (
-            f'<span class="blog-meta-item"><span data-i18n="blog.updated">Güncellendi</span> '
+            f'<span class="blog-meta-item"><span data-i18n="blog.updated">Updated</span> '
             f'<time datetime="{post.updated.isoformat()}" data-format-date>'
-            f"{format_date(post.updated, post.lang)}</time></span>"
+            f"{format_date(post.updated, "en")}</time></span>"
         )
     updated_line = f"\n          {updated_html}" if updated_html else ""
 
@@ -879,18 +840,18 @@ def render_post(post: Post, previous: Post | None, next: Post | None) -> str:
     if previous:
         nav_items.append(
             f'        <a class="blog-post-nav-item" href="{previous.output_name}">'
-            f'<span data-i18n="blog.newer">Daha yeni</span>'
+            f'<span data-i18n="blog.newer">Newer</span>'
             f"<strong>{html.escape(previous.title)}</strong></a>"
         )
     if next:
         nav_items.append(
             f'        <a class="blog-post-nav-item blog-post-nav-next" href="{next.output_name}">'
-            f'<span data-i18n="blog.older">Daha eski</span>'
+            f'<span data-i18n="blog.older">Older</span>'
             f"<strong>{html.escape(next.title)}</strong></a>"
         )
     if nav_items:
         post_nav = (
-            '      <nav class="blog-post-nav" aria-label="Diğer yazılar" '
+            '      <nav class="blog-post-nav" aria-label="More posts" '
             'data-i18n-attr="aria-label:blog.postNav">\n'
             + "\n".join(nav_items)
             + "\n      </nav>"
@@ -902,22 +863,22 @@ def render_post(post: Post, previous: Post | None, next: Post | None) -> str:
         f'data-post-title="{html.escape(post.title)}" '
         f'data-post-desc="{html.escape(post.description)}"'
     )
-    return f"""{document_head(title, post.description or post.title, is_post=True, lang=post.lang, published=post.date, canonical=BLOG_URL + post.output_name, post=post)}<body{body_attrs}>
-  <a class="skip-link" href="#main" data-i18n="a11y.skip">İçeriğe geç</a>
+    return f"""{document_head(title, post.description or post.title, is_post=True, lang="en", published=post.date, canonical=BLOG_URL + post.output_name, post=post)}<body{body_attrs}>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
 {page_header()}
   <main id="main" tabindex="-1" class="docs-main blog-main">
     <section class="docs-hero blog-post-hero">
       <div class="container">
-        <nav class="blog-breadcrumb" aria-label="Sayfa yolu" data-i18n-attr="aria-label:blog.breadcrumbLabel">
+        <nav class="blog-breadcrumb" aria-label="Breadcrumb" data-i18n-attr="aria-label:blog.breadcrumbLabel">
           <a href="index.html" data-i18n="nav.blog">Blog</a>
           <span aria-hidden="true">/</span>
           <span lang="{post.lang}">{html.escape(post.title)}</span>
         </nav>
         <div class="blog-post-meta reveal">
-          <time datetime="{post.date.isoformat()}" data-format-date>{format_date(post.date, post.lang)}</time>
+          <time datetime="{post.date.isoformat()}" data-format-date>{format_date(post.date, "en")}</time>
           <span class="blog-card-dot" aria-hidden="true">·</span>
-          <span><b>{post.reading_minutes}</b> <span data-i18n="blog.minRead">dk okuma</span></span>
+          <span><b>{post.reading_minutes}</b> <span data-i18n="blog.minRead">min read</span></span>
           <span class="blog-card-dot" aria-hidden="true">·</span>
           <span>{html.escape(post.author)}</span>{updated_line}
         </div>
@@ -934,7 +895,7 @@ def render_post(post: Post, previous: Post | None, next: Post | None) -> str:
         <div class="blog-post-end">
           <a class="btn btn-ghost" href="index.html">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-            <span data-i18n="blog.back">Tüm yazılara dön</span>
+            <span data-i18n="blog.back">Back to all posts</span>
           </a>
         </div>
 {post_nav}

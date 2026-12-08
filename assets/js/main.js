@@ -8,7 +8,9 @@
     ? window.AI_SDS_LANGUAGES
     : [{ code: 'tr', name: 'Türkçe', short: 'TR', locale: 'tr-TR' },
        { code: 'en', name: 'English', short: 'EN', locale: 'en-GB' }];
-  var lang = doc.getAttribute('lang') || 'tr';
+  // English is the site default; a stored choice or ?lang= still wins.
+  var DEFAULT_LANGUAGE = window.AI_SDS_DEFAULT_LANG || 'en';
+  var lang = doc.getAttribute('lang') || DEFAULT_LANGUAGE;
   var theme = doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   var reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -33,8 +35,14 @@
   // first render waits for its "aisds:i18nready" event (see the bottom).
   function t(key) {
     var dict = window.AI_SDS_I18N || {};
-    var table = dict[lang] || {};
-    return table[key] || (dict.tr && dict.tr[key]) || '';
+    var table = dict[lang];
+    if (table && table[key]) return table[key];
+    // Only the active language is downloaded, so fall back to whichever
+    // dictionary is actually present instead of assuming Turkish is loaded.
+    for (var code in dict) {
+      if (dict[code] && dict[code][key]) return dict[code][key];
+    }
+    return '';
   }
 
   function languageInfo(code) {
@@ -42,6 +50,19 @@
       if (languages[i].code === code) return languages[i];
     }
     return null;
+  }
+
+  function hasDictionary(code) {
+    return !!(window.AI_SDS_I18N && window.AI_SDS_I18N[code]);
+  }
+
+  // i18n.js exposes the on-demand loader it already uses for the first paint.
+  function loadLanguage(code) {
+    if (hasDictionary(code)) return Promise.resolve();
+    if (typeof window.AI_SDS_LOAD_LANGUAGE === 'function') {
+      return window.AI_SDS_LOAD_LANGUAGE(code);
+    }
+    return Promise.reject(new Error('Language loader unavailable'));
   }
 
   /* ---------- Language ---------- */
@@ -92,10 +113,59 @@
     });
   }
 
-  function applyLanguage(next) {
-    lang = languageInfo(next) ? next : 'tr';
+  var pendingLang = null;
+
+  function setLangBusy(busy) {
+    var btn = document.getElementById('langToggle');
+    if (!btn) return;
+    if (busy) btn.setAttribute('aria-busy', 'true');
+    else btn.removeAttribute('aria-busy');
+  }
+
+  // Picks the requested language. A dictionary that is not loaded yet is
+  // fetched on demand and the UI only switches once it is ready, so no frame
+  // ever renders with missing translations. `remember` is false when the
+  // language comes from the default or a failed download, never from a choice.
+  function applyLanguage(next, remember) {
+    var code = languageInfo(next) ? next : DEFAULT_LANGUAGE;
+    if (hasDictionary(code)) {
+      pendingLang = null;
+      setLangBusy(false);
+      renderLanguage(code, remember);
+      return;
+    }
+
+    pendingLang = code;
+    setLangBusy(true);
+    loadLanguage(code).then(function () {
+      if (pendingLang !== code) return;
+      pendingLang = null;
+      setLangBusy(false);
+      renderLanguage(code, remember);
+    }, function () {
+      if (pendingLang !== code) return;
+      pendingLang = null;
+      setLangBusy(false);
+      // The file is missing: keep a language that can actually be rendered.
+      var keep = (lang !== code && hasDictionary(lang)) ? lang
+        : (hasDictionary(DEFAULT_LANGUAGE) ? DEFAULT_LANGUAGE
+        : (hasDictionary('tr') ? 'tr' : null));
+      if (keep) renderLanguage(keep, false);
+      else if (languageInfo(DEFAULT_LANGUAGE)) {
+        loadLanguage(DEFAULT_LANGUAGE).then(function () {
+          renderLanguage(DEFAULT_LANGUAGE, false);
+        }, function () { /* keep page default */ });
+      }
+    });
+  }
+
+  function renderLanguage(next, remember) {
+    lang = languageInfo(next) ? next : DEFAULT_LANGUAGE;
     doc.setAttribute('lang', lang);
-    try { localStorage.setItem('aisds-lang', lang); } catch (e) { /* ignore */ }
+    // Default and fallback renders must not overwrite the visitor's choice.
+    if (remember !== false) {
+      try { localStorage.setItem('aisds-lang', lang); } catch (e) { /* ignore */ }
+    }
 
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var value = t(el.getAttribute('data-i18n'));
@@ -795,7 +865,14 @@
   function start() {
     if (started) return;
     started = true;
-    applyLanguage(lang);
+    // i18n.js reports the language it actually booted with; that differs from
+    // `lang` when the requested dictionary file is missing. Only an explicit
+    // ?lang= deep link is persisted here; defaults and fallbacks must not
+    // overwrite a stored preference.
+    applyLanguage(
+      window.AI_SDS_I18N_LANG || lang,
+      window.AI_SDS_I18N_LANG_SOURCE === 'query'
+    );
     applyTheme(theme, false);
   }
 
