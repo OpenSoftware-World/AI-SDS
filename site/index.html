@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-SDS — Think of it as a teammate</title>
+  <meta name="description" content="AI-SDS is an open-source instruction set that gives AI-powered coding tools systematic rules, custom commands and reusable skills.">
+  <meta name="theme-color" content="#f6f6f4">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://opensoftware-world.com/AI-SDS/">
+  <link rel="alternate" type="application/rss+xml" title="AI-SDS Blog" href="https://opensoftware-world.com/AI-SDS/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI-SDS">
+  <meta property="og:url" content="https://opensoftware-world.com/AI-SDS/">
+  <meta property="og:title" content="AI-SDS — Think of it as a teammate">
+  <meta property="og:description" content="AI-SDS is an open-source instruction set that gives AI-powered coding tools systematic rules, custom commands and reusable skills.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI-SDS — Think of it as a teammate">
+  <meta name="twitter:description" content="AI-SDS is an open-source instruction set that gives AI-powered coding tools systematic rules, custom commands and reusable skills.">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"AI-SDS","alternateName":"AI Software Development System","description":"AI-powered coding tools for systematic rules, custom commands and reusable skills.","url":"https://opensoftware-world.com/AI-SDS/","codeRepository":"https://github.com/OpenSoftware-World/AI-SDS","license":"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html","programmingLanguage":"Markdown","author":{"@type":"Organization","name":"OpenSoftware-World","url":"https://github.com/OpenSoftware-World"},"isAccessibleForFree":true}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/user-preferences.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main menu" data-i18n-attr="aria-label:nav.label">
+      <a class="brand" href="index.html" aria-label="AI-SDS home" data-i18n-attr="aria-label:brand.home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <span class="brand-name">AI-SDS</span>
+          <span class="brand-sub" data-i18n="brand.sub">for everyone</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#why" data-i18n="nav.about">Why</a>
+        <a href="#content" data-i18n="nav.content">Content</a>
+        <a href="#catalog" data-i18n="nav.catalog">Catalog</a>
+        <a href="#install" data-i18n="nav.install">Install</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="docs.html" data-i18n="nav.docs">Docs</a>
+        <a href="blog/index.html" data-i18n="nav.blog">Blog</a>
+        <a href="updates/index.html" data-i18n="nav.updates">Updates</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="lang-menu" id="langMenu">
+          <button class="icon-btn lang-btn" id="langToggle" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langList" aria-label="Choose language">
+            <svg class="lang-globe" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/>
+            </svg>
+            <span class="lang-label" id="langLabel" aria-hidden="true">EN</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="lang-list" id="langList" role="menu" aria-label="Choose language"></div>
+        </div>
+        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" data-i18n-attr="aria-label:theme.toDark">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+        </button>
+        <a class="icon-btn github-btn" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.6.5.5 5.7.5 12.1c0 5.1 3.3 9.5 7.9 11 .6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4 18.9 4.3 18.9 4.3c.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-11C23.5 5.7 18.4.5 12 .5Z"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="pulse" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Open source · GPL-2.0 · Instruction sets for AI</span>
+          </p>
+          <h1 id="heroTitle" class="reveal" data-i18n-html="hero.title">Write code with AI.<br>Don't abandon <em>engineering</em>.</h1>
+          <p class="lede reveal" data-i18n="hero.lede">AI-SDS is an open-source instruction set that gives AI-powered coding tools systematic rules, custom commands and reusable skills. The aim is not faster code; it is more predictable software.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#install">
+              <span data-i18n="hero.cta.primary">Go to installation</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.6.5.5 5.7.5 12.1c0 5.1 3.3 9.5 7.9 11 .6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4 18.9 4.3 18.9 4.3c.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-11C23.5 5.7 18.4.5 12 .5Z"/></svg>
+              <span data-i18n="hero.cta.secondary">View on GitHub</span>
+            </a>
+          </div>
+          <p class="hero-note reveal" data-i18n="hero.note">Tested on opencode · Turkish and English</p>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="editor">
+            <div class="editor-top">
+              <span class="editor-dots"><i></i><i></i><i></i></span>
+              <span class="editor-path">~/.config/opencode/AGENTS.md</span>
+              <span class="editor-tag">11</span>
+            </div>
+            <pre class="editor-body"><code><span class="ln">1</span><span class="c-comment" data-i18n="hero.editor.line1"># Instructions for AI-powered software development tools</span>
+<span class="ln">2</span>
+<span class="ln">3</span><span class="c-head" data-i18n="hero.editor.line3">## 1. General rules</span>
+<span class="ln">4</span><span class="c-dim" data-i18n="hero.editor.line4">- Communicate in whichever language the user speaks.</span>
+<span class="ln">5</span><span class="c-dim" data-i18n="hero.editor.line5">- Follow SOLID, Clean Code and clean room</span>
+<span class="ln">6</span><span class="c-dim" data-i18n="hero.editor.line6">  principles when writing code.</span>
+<span class="ln">7</span><span class="c-dim" data-i18n="hero.editor.line7">- Before making changes in a project, inspect the project.</span>
+<span class="ln">8</span>
+<span class="ln">9</span><span class="c-head" data-i18n="hero.editor.line9">## 5. Debugging</span>
+<span class="ln">10</span><span class="c-dim" data-i18n="hero.editor.line10">- No evidence, no fix.</span>
+<span class="ln">11</span><span class="c-mark" data-i18n="hero.editor.line11">- Do not say "done" before the whole project is verified.</span>
+<span class="ln">12</span></code></pre>
+            <div class="editor-foot">
+              <span class="editor-status"><span class="pulse"></span> <span data-i18n="hero.editor.status">systematic rules loaded</span></span>
+              <span>v1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <dl class="stats">
+          <div class="stat">
+            <dt data-i18n="hero.stat1.label">Rule sections</dt>
+            <dd>11</dd>
+          </div>
+          <div class="stat">
+            <dt data-i18n="hero.stat2.label">Custom commands</dt>
+            <dd>4</dd>
+          </div>
+          <div class="stat">
+            <dt data-i18n="hero.stat3.label">Reusable skills</dt>
+            <dd>12</dd>
+          </div>
+          <div class="stat">
+            <dt data-i18n="hero.stat4.label">Read-only agent</dt>
+            <dd>1</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="container">
+        <div class="manifesto reveal" role="list" aria-label="AI-SDS workflow" data-i18n-attr="aria-label:strip.label">
+          <span role="listitem"><b>01</b> <span data-i18n="strip.1">Inspect</span></span>
+          <span class="manifesto-arrow" aria-hidden="true">→</span>
+          <span role="listitem"><b>02</b> <span data-i18n="strip.2">Plan</span></span>
+          <span class="manifesto-arrow" aria-hidden="true">→</span>
+          <span role="listitem"><b>03</b> <span data-i18n="strip.3">Implement</span></span>
+          <span class="manifesto-arrow" aria-hidden="true">→</span>
+          <span role="listitem"><b>04</b> <span data-i18n="strip.4">Verify</span></span>
+          <span class="manifesto-arrow" aria-hidden="true">→</span>
+          <span role="listitem"><b>05</b> <span data-i18n="strip.5">Report</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="section" id="why" aria-labelledby="problemTitle">
+      <div class="container split">
+        <div class="split-intro reveal">
+          <p class="section-index"><span>01</span> <span data-i18n="problem.eyebrow">Problem</span></p>
+          <h2 id="problemTitle" class="display" data-i18n-html="problem.title">Fast code,<br><em>fragile</em> software.</h2>
+          <p class="lede" data-i18n="problem.lede">AI accelerated code generation; however, changes made without reading context, inconsistent architectural decisions and unverified "done" reports came along with it.</p>
+        </div>
+
+        <div class="issue-list">
+          <article class="issue reveal">
+            <span class="issue-num" aria-hidden="true">01</span>
+            <div>
+              <h3 data-i18n="problem.i1.title">Loss of context</h3>
+              <p data-i18n="problem.i1.text">The model may start changing files directly without reading the project's architecture and existing decisions.</p>
+            </div>
+          </article>
+          <article class="issue reveal">
+            <span class="issue-num" aria-hidden="true">02</span>
+            <div>
+              <h3 data-i18n="problem.i2.title">Inconsistent decisions</h3>
+              <p data-i18n="problem.i2.text">Each session may produce different naming, different layers and different dependency choices.</p>
+            </div>
+          </article>
+          <article class="issue reveal">
+            <span class="issue-num" aria-hidden="true">03</span>
+            <div>
+              <h3 data-i18n="problem.i3.title">Confidence without evidence</h3>
+              <p data-i18n="problem.i3.text">Work can be considered finished without running tests, reproducing the error and verifying the output.</p>
+            </div>
+          </article>
+          <article class="issue reveal">
+            <span class="issue-num" aria-hidden="true">04</span>
+            <div>
+              <h3 data-i18n="problem.i4.title">Scope creep</h3>
+              <p data-i18n="problem.i4.text">Files unrelated to the requested feature get changed; the cost of review and rollback grows.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="container">
+        <aside class="answer-panel reveal">
+          <span class="answer-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+          <div>
+            <h3 data-i18n="problem.answer.title">AI-SDS aims to reduce these risks.</h3>
+            <p data-i18n="problem.answer.text">It does this not with a magic prompt, but with a working system built on inspection first, explicit rules, small and verifiable steps and honest reporting.</p>
+          </div>
+          <ul class="chips" aria-label="Approach">
+            <li data-i18n="problem.answer.c1">Systematic rules</li>
+            <li data-i18n="problem.answer.c2">Reusable workflows</li>
+            <li data-i18n="problem.answer.c3">Evidence-based verification</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contents -->
+    <section class="section section-alt" id="content" aria-labelledby="contentTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>02</span> <span data-i18n="content.eyebrow">Content</span></p>
+          <h2 id="contentTitle" class="display" data-i18n-html="content.title">What is in the repository?</h2>
+          <p class="lede" data-i18n="content.lede">AI-SDS is not an application; it is an instruction collection made of markdown files. Four parts complete each other: rules, commands, agents and skills.</p>
+        </header>
+
+        <div class="bento">
+          <article class="card span-7 reveal">
+            <div class="card-top">
+              <span class="tag" data-i18n="content.agents.tag">01 · Core</span>
+              <span class="card-meta">AGENTS.md</span>
+            </div>
+            <h3 data-i18n="content.agents.title">11 sections of rules for coding agents</h3>
+            <p data-i18n="content.agents.text">It defines the entire way of working, from inspecting the project to making a commit. General principles, security, debugging, testing and end-of-work reporting are in a single file.</p>
+            <ul class="rule-grid">
+              <li data-i18n="content.agents.r1">Inspection and architecture</li>
+              <li data-i18n="content.agents.r2">Code quality</li>
+              <li data-i18n="content.agents.r3">Security</li>
+              <li data-i18n="content.agents.r4">Debugging</li>
+              <li data-i18n="content.agents.r5">Git and file management</li>
+              <li data-i18n="content.agents.r6">Final report</li>
+            </ul>
+            <a class="card-link" href="docs.html#agents-md">
+              <span data-i18n="content.agents.link">Read all 11 sections</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="card span-5 reveal">
+            <div class="card-top">
+              <span class="tag" data-i18n="content.commands.tag">02 · Commands</span>
+              <span class="card-meta">/</span>
+            </div>
+            <h3 data-i18n="content.commands.title">4 custom commands</h3>
+            <p data-i18n="content.commands.text">They reduce repeated work to a single call; most of them inspect and report without changing code.</p>
+            <ul class="cmd-mini">
+              <li><code>/review</code><span data-i18n="content.commands.c1">Reviews the project from multiple angles</span></li>
+              <li><code>/docs</code><span data-i18n="content.commands.c2">Produces documentation</span></li>
+              <li><code>/create-test</code><span data-i18n="content.commands.c3">Writes runnable tests</span></li>
+              <li><code>/run-test</code><span data-i18n="content.commands.c4">Runs the tests and reports</span></li>
+            </ul>
+          </article>
+
+          <article class="card span-4 reveal">
+            <div class="card-top">
+              <span class="tag" data-i18n="content.skills.tag">03 · Skills</span>
+              <span class="card-meta">12</span>
+            </div>
+            <h3 data-i18n="content.skills.title">Reusable workflows</h3>
+            <p data-i18n="content.skills.text">Skills invoked when needed, ranging from auditing to documentation, from web development to git management.</p>
+            <ul class="pill-list">
+              <li>check-management</li>
+              <li>create-readme</li>
+              <li>create-docs</li>
+              <li>git-management</li>
+              <li>create-website</li>
+              <li>create-webapp</li>
+              <li>create-skill</li>
+              <li>review-docs</li>
+              <li>python-requirements</li>
+              <li>create-question</li>
+              <li>translation-specialist</li>
+              <li>grammar-fix</li>
+            </ul>
+          </article>
+
+          <article class="card span-4 reveal">
+            <div class="card-top">
+              <span class="tag" data-i18n="content.agent.tag">04 · Agent</span>
+              <span class="card-meta">ask</span>
+            </div>
+            <h3 data-i18n="content.agent.title">Read-only Q&amp;A</h3>
+            <p data-i18n="content.agent.text">An agent designed only for asking questions and getting answers. All action permissions are disabled; it writes no files and runs no commands.</p>
+          </article>
+
+          <article class="card span-4 card-lang reveal">
+            <div class="card-top">
+              <span class="tag" data-i18n="content.lang.tag">05 · Languages</span>
+              <span class="card-meta">tr / en</span>
+            </div>
+            <h3 data-i18n="content.lang.title">Two languages, one standard</h3>
+            <p data-i18n="content.lang.text">Rules, commands, agents and skills are available in both Turkish and English; both languages follow the same workflow. The site interface is available in Turkish, English, German, Spanish, French, Italian, Swedish, Dutch, Danish, Finnish, Irish, Norwegian (Bokmål), Portuguese, Brazilian Portuguese, Japanese, Korean and Simplified Chinese.</p>
+            <ul class="pill-list">
+              <li data-i18n="content.lang.c1">Turkish (instructions/tr/)</li>
+              <li data-i18n="content.lang.c2">English (instructions/en/)</li>
+            </ul>
+          </article>
+
+          <article class="card span-4 card-license reveal">
+            <div class="card-top">
+              <span class="tag" data-i18n="content.license.tag">06 · License</span>
+              <span class="card-meta">GPL-2.0</span>
+            </div>
+            <h3 data-i18n="content.license.title">Open source, open to contribution</h3>
+            <p data-i18n="content.license.text">Licensed under GNU GPL v2. You can use it, modify it and adapt it to your own workflow.</p>
+            <a class="card-link" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="content.license.link">View the repository</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+
+          <article class="card span-8 card-wide reveal">
+            <div>
+              <span class="tag" data-i18n="content.honest.tag">Honesty principle</span>
+              <h3 data-i18n="content.honest.title">"I did it" is not enough; evidence is required.</h3>
+              <p data-i18n="content.honest.text">AI-SDS explicitly asks the model not to flatter, to say so when it is wrong and not to consider unverified work complete. This is a matter of security as much as a quality preference.</p>
+            </div>
+            <a class="btn btn-ghost" href="#boundaries">
+              <span data-i18n="content.honest.link">See the limits</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow -->
+    <section class="section" id="akis" aria-labelledby="flowTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>03</span> <span data-i18n="flow.eyebrow">Working style</span></p>
+          <h2 id="flowTitle" class="display" data-i18n-html="flow.title">The loop is short,<br>the discipline is constant.</h2>
+          <p class="lede" data-i18n="flow.lede">The rules are not a single giant prompt. They define a four-step loop repeated on every task.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <h3 data-i18n="flow.s1.title">Inspect</h3>
+            <p data-i18n="flow.s1.text">Read the folder structure, README, language and architecture before making any changes.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">02</span>
+            <h3 data-i18n="flow.s2.title">Plan</h3>
+            <p data-i18n="flow.s2.text">Draw up a short plan for simple work and a concise one for complex work; ask the user when uncertain.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">03</span>
+            <h3 data-i18n="flow.s3.title">Implement</h3>
+            <p data-i18n="flow.s3.text">Change only the relevant files; preserve existing patterns and add no unnecessary dependencies.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">04</span>
+            <h3 data-i18n="flow.s4.title">Verify and report</h3>
+            <p data-i18n="flow.s4.text">Run the tests, prioritise the results and clearly write down the solved and unsolved problems.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section class="section section-alt" id="catalog" aria-labelledby="catalogTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>04</span> <span data-i18n="catalog.eyebrow">Catalog</span></p>
+          <h2 id="catalogTitle" class="display" data-i18n-html="catalog.title">Commands and skills</h2>
+          <p class="lede" data-i18n="catalog.lede">Every file in the repository has a single job. Below you can see what each tool does and what it does not change.</p>
+        </header>
+
+        <div class="tabs reveal">
+          <div class="tablist" role="tablist" aria-label="Catalog categories" data-i18n-attr="aria-label:catalog.tabsLabel">
+            <button class="tab is-active" id="tab-commands" role="tab" aria-selected="true" aria-controls="panel-commands" type="button" data-i18n="catalog.tab.commands">Commands</button>
+            <button class="tab" id="tab-skills" role="tab" aria-selected="false" aria-controls="panel-skills" type="button" tabindex="-1" data-i18n="catalog.tab.skills">Skills</button>
+            <button class="tab" id="tab-agent" role="tab" aria-selected="false" aria-controls="panel-agent" type="button" tabindex="-1" data-i18n="catalog.tab.agent">Agent</button>
+          </div>
+
+          <div class="tabpanel is-active" id="panel-commands" role="tabpanel" aria-labelledby="tab-commands">
+            <div class="catalog-grid">
+              <article class="catalog-card">
+                <div class="catalog-head"><code>/review</code><span class="badge" data-i18n="catalog.readonly">writes no code</span></div>
+                <p data-i18n="catalog.commands.review">Reviews the project for language choice, technologies, architecture, logical errors and the need for AI; reports the findings without hiding them.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>/docs</code><span class="badge" data-i18n="catalog.readonly">writes no code</span></div>
+                <p data-i18n="catalog.commands.docs">Inspects the project and produces documentation users can understand. It changes no code; it writes documentation in English by default.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>/create-test</code><span class="badge badge-ink" data-i18n="catalog.writes">writes tests</span></div>
+                <p data-i18n="catalog.commands.createTest">Briefly inspects the project and creates provably correct and genuinely necessary tests with the appropriate library for the relevant language.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>/run-test</code><span class="badge" data-i18n="catalog.executes">executes</span></div>
+                <p data-i18n="catalog.commands.runTest">Detects the existing test files and tools, runs the tests and reports the results in priority order.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="tabpanel" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
+            <div class="catalog-grid catalog-grid-3">
+              <article class="catalog-card">
+                <div class="catalog-head"><code>check-management</code></div>
+                <p data-i18n="catalog.skills.check">End-of-work review: syntax, readability, SOLID/Clean Code, maintainability, security and test results.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>create-readme</code></div>
+                <p data-i18n="catalog.skills.readme">Prepares a README.md that describes the project honestly and plainly; it does not write about features that do not exist.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>create-docs</code></div>
+                <p data-i18n="catalog.skills.docs">Produces documentation that guides users; it does not present the project as different from what it is.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>git-management</code></div>
+                <p data-i18n="catalog.skills.git">Detects changed files and prepares a commit; it does not commit secrets and does not change code.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>create-website</code></div>
+                <p data-i18n="catalog.skills.website">A UI/UX-focused workflow for designing an accessible, original and fast website.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>create-webapp</code></div>
+                <p data-i18n="catalog.skills.webapp">A guide to developing a web application with technology choices suited to the problem.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>create-skill</code></div>
+                <p data-i18n="catalog.skills.skill">Creates a new reusable skill; applies the naming and description rules.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>review-docs</code></div>
+                <p data-i18n="catalog.skills.reviewDocs">Compares the documentation with the project and source code; it only inspects and never edits.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>python-requirements</code></div>
+                <p data-i18n="catalog.skills.python">Detects Python dependencies and creates requirements.txt with the installed versions.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>create-question</code></div>
+                <p data-i18n="catalog.skills.question">Creates clear questions and options under uncertainty; it avoids unnecessary detail.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>translation-specialist</code></div>
+                <p data-i18n="catalog.skills.translation">Translates files and documents into the requested language without losing meaning.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>grammar-fix</code></div>
+                <p data-i18n="catalog.skills.grammar">Corrects grammar errors in writing and documents without changing the meaning or tone.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="tabpanel" id="panel-agent" role="tabpanel" aria-labelledby="tab-agent" hidden>
+            <div class="agent-panel">
+              <div class="agent-icon" aria-hidden="true">?</div>
+              <div>
+                <h3><code>ask</code> — <span data-i18n="catalog.agent.title">read-only Q&amp;A agent</span></h3>
+                <p data-i18n="catalog.agent.text">Used only when you want to ask a question and get an answer. All action permissions are denied; it cannot invoke skills or custom commands, modify files or run commands. It takes care not to give definitive information on sensitive topics such as health.</p>
+                <ul class="chips">
+                  <li data-i18n="catalog.agent.c1">File writing disabled</li>
+                  <li data-i18n="catalog.agent.c2">Command execution disabled</li>
+                  <li data-i18n="catalog.agent.c3">Question → answer only</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="catalog-note reveal" data-i18n="catalog.note">This list reflects the current files in the repository. It must be updated as new commands and skills are added.</p>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section class="section" id="install" aria-labelledby="installTitle">
+      <div class="container install-grid">
+        <div class="reveal">
+          <p class="section-index"><span>05</span> <span data-i18n="install.eyebrow">Install</span></p>
+          <h2 id="installTitle" class="display" data-i18n-html="install.title">Install and start<br>in three steps.</h2>
+          <p class="lede" data-i18n="install.lede">Installation requires no package manager. Copying the files into opencode's configuration directory is enough.</p>
+
+          <ol class="install-steps">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <h3 data-i18n="install.s1.title">Clone the repository</h3>
+                <p data-i18n="install.s1.text">Clone the repository in a terminal with Git installed or download it from GitHub.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <h3 data-i18n="install.s2.title">Copy the files</h3>
+                <p data-i18n="install.s2.text">Copy the rules, commands, agents and skills into the relevant configuration folders.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <h3 data-i18n="install.s3.title">Restart opencode</h3>
+                <p data-i18n="install.s3.text">Rules and commands load in the new session. First try a small task in your project.</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="install-warn" data-i18n="install.warn">Note: The instructions are currently tested only on opencode. For different tools you must adapt the directory structure yourself.</p>
+        </div>
+
+        <div class="reveal">
+          <div class="code-block">
+            <div class="code-head">
+              <span class="code-lang">bash</span>
+              <button class="copy-btn" type="button" data-copy-target="installCode">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                <span data-i18n="install.copy">Copy</span>
+              </button>
+            </div>
+<pre id="installCode"><code><span class="c-comment"># 1. Clone the repository</span>
+git clone https://github.com/OpenSoftware-World/AI-SDS.git
+<span class="c-comment"># 2. Pick a language: tr (Turkish) or en (English)</span>
+LANG_DIR=tr
+<span class="c-comment"># 3. Create the configuration folders</span>
+mkdir -p ~/.config/opencode/{commands,agents,skills}
+<span class="c-comment"># 4. Copy the files</span>
+cp AI-SDS/instructions/$LANG_DIR/AGENTS.md ~/.config/opencode/
+cp AI-SDS/instructions/$LANG_DIR/commands/*.md ~/.config/opencode/commands/
+cp AI-SDS/instructions/$LANG_DIR/agents/*.md ~/.config/opencode/agents/
+cp -r AI-SDS/instructions/$LANG_DIR/skills/* ~/.config/opencode/skills/
+<span class="c-comment"># 5. Verify</span>
+ls ~/.config/opencode/</code></pre>
+            <div class="code-foot">
+              <span data-i18n="install.code.note">Linux · opencode configuration path</span>
+              <span class="code-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="install-extra">
+            <h3 data-i18n="install.where.title">Where does it go?</h3>
+            <ul class="path-list">
+              <li><code>AGENTS.md</code><span data-i18n="install.where.agents">Global rules</span></li>
+              <li><code>commands/</code><span data-i18n="install.where.commands">/review, /docs, /create-test, /run-test</span></li>
+              <li><code>agents/</code><span data-i18n="install.where.agentsDir">the ask agent</span></li>
+              <li><code>skills/</code><span data-i18n="install.where.skills">12 reusable skills</span></li>
+              <li><code>instructions/tr/ · instructions/en/</code><span data-i18n="install.where.langs">Language folders</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Limits -->
+    <section class="section section-alt" id="boundaries" aria-labelledby="limitsTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>06</span> <span data-i18n="limits.eyebrow">Honest limits</span></p>
+          <h2 id="limitsTitle" class="display" data-i18n-html="limits.title">What does it <em>not</em> promise?</h2>
+          <p class="lede" data-i18n="limits.lede">An instruction set does not replace the model. Knowing AI-SDS's limits is the first condition for using it in the right place.</p>
+        </header>
+
+        <div class="limit-grid">
+          <article class="limit-card reveal">
+            <span class="limit-mark" aria-hidden="true">01</span>
+            <h3 data-i18n="limits.l1.title">No 100% accuracy guarantee</h3>
+            <p data-i18n="limits.l1.text">The instructions aim to improve output quality, but they do not guarantee that the generated code will always be correct. Verifying the output is up to you.</p>
+          </article>
+          <article class="limit-card reveal">
+            <span class="limit-mark" aria-hidden="true">02</span>
+            <h3 data-i18n="limits.l2.title">Tested on a single tool</h3>
+            <p data-i18n="limits.l2.text">So far it has only been tried on opencode. Results may vary on different harnesses and models; contributions can expand this knowledge.</p>
+          </article>
+          <article class="limit-card reveal">
+            <span class="limit-mark" aria-hidden="true">03</span>
+            <h3 data-i18n="limits.l3.title">Turkish and English only</h3>
+            <p data-i18n="limits.l3.text">The instruction set currently supports only Turkish and English; other languages are not available yet. Each language lives in its own folder, instructions/tr/ and instructions/en/.</p>
+          </article>
+          <article class="limit-card reveal">
+            <span class="limit-mark" aria-hidden="true">04</span>
+            <h3 data-i18n="limits.l4.title">It may not fit your workflow</h3>
+            <p data-i18n="limits.l4.text">Before using it, check whether the rules are compatible with your own processes. You can fork and adapt the parts that do not fit.</p>
+          </article>
+          <article class="limit-card reveal">
+            <span class="limit-mark" aria-hidden="true">05</span>
+            <h3 data-i18n="limits.l5.title">Be careful with critical systems</h3>
+            <p data-i18n="limits.l5.text">In projects where a security vulnerability would have serious consequences, do not leave every step to AI. Verify critical decisions with human eyes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
+          <p class="section-index"><span>07</span> <span data-i18n="faq.eyebrow">FAQ</span></p>
+          <h2 id="faqTitle" class="display" data-i18n-html="faq.title">Frequently asked questions</h2>
+          <p class="lede" data-i18n="faq.lede">The most frequently asked questions and their clear answers before you start.</p>
+          <a class="btn btn-ghost" href="docs.html">
+            <span data-i18n="faq.docs">Go to the documentation</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq">
+            <summary><span data-i18n="faq.q1">Is AI-SDS an application?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a1">No. It is not runnable software; it is an instruction set made of markdown files. It defines the rules and workflows that your AI coding tool reads.</p>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q2">Which tools does it work with?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a2">The repository contains an AGENTS.md, commands, an agent and a skill structure prepared for opencode. It has currently been tested only on opencode. To use it with other tools you must adapt the file structure.</p>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q3">Is it free?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a3">Yes. The project is published as open source under the GNU GPL v2 license. You can use it, modify it and distribute it; derivative works must be shared under the same license.</p>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q4">Does it put an end to vibe coding entirely?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a4">No. It does not reject rapid development with AI; it aims to make this process more systematic and verifiable. The final responsibility still belongs to the developer.</p>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q5">What language are the commands and skills in?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a5">Turkish and English. Both languages are provided in full in the instructions/tr/ and instructions/en/ folders; some workflows, such as documentation generation, produce English output by default.</p>
+          </details>
+          <details class="faq">
+            <summary><span data-i18n="faq.q6">How can I contribute?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a6">You can open an issue or send a pull request on the GitHub repository. Sharing test results from different models is especially valuable; the project's development is open to community feedback.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="section section-alt" id="blog" aria-labelledby="blogTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>08</span> <span data-i18n="home.blog.eyebrow">Blog</span></p>
+          <h2 id="blogTitle" class="display" data-i18n-html="home.blog.title">From the<br><em>kitchen.</em></h2>
+          <p class="lede" data-i18n="home.blog.lede">I write here about the decisions behind the project, the pitfalls of AI-assisted development and the methods that actually work.</p>
+        </header>
+
+        <div class="blog-teaser-grid">
+          <!-- BLOG:LATEST:START -->
+      <article class="blog-card reveal" lang="tr">
+        <a class="blog-card-link" href="blog/ai-sds-uzerindeki-rolum.html">
+          <div class="blog-card-top">
+            <time datetime="2026-12-08" data-format-date>8 December 2026</time>
+            <span class="blog-card-dot" aria-hidden="true">·</span>
+            <span><b>5</b> <span data-i18n="blog.minRead">min read</span></span>
+          </div>
+          <h2>AI-SDS üzerindeki rolüm</h2>
+          <p>AI-SDS projesinde AI ile benim aramdaki görev dağılımını sohbet tadında anlatıyorum.</p>
+          <div class="blog-card-bottom">
+            <ul class="blog-tags" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel"><li>AI</li><li>Yapay zekâ</li><li>AI-SDS</li><li>Görev dağılımı</li></ul>
+            <span class="blog-card-arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+      </article>
+      <article class="blog-card reveal" lang="tr">
+        <a class="blog-card-link" href="blog/ai-sds-ile-yazilim-gelistirmek.html">
+          <div class="blog-card-top">
+            <time datetime="2026-12-07" data-format-date>7 December 2026</time>
+            <span class="blog-card-dot" aria-hidden="true">·</span>
+            <span><b>7</b> <span data-i18n="blog.minRead">min read</span></span>
+          </div>
+          <h2>AI-SDS ile yazılım geliştirmek</h2>
+          <p>AI-SDS ile nasıl yazılım geliştirileceğini kısaca anlatıyorum.</p>
+          <div class="blog-card-bottom">
+            <ul class="blog-tags" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel"><li>AI</li><li>Yapay zekâ</li><li>AI destekli kod yazma</li><li>AI-SDS</li><li>AI için talimatlar</li></ul>
+            <span class="blog-card-arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+      </article>
+      <article class="blog-card reveal" lang="tr">
+        <a class="blog-card-link" href="blog/vibe-code-nedir.html">
+          <div class="blog-card-top">
+            <time datetime="2026-12-05" data-format-date>5 December 2026</time>
+            <span class="blog-card-dot" aria-hidden="true">·</span>
+            <span><b>4</b> <span data-i18n="blog.minRead">min read</span></span>
+          </div>
+          <h2>Vibe code nedir?</h2>
+          <p>AI ile yazılım yapmanın ne demek olduğunu kısacası vibe code kavramınının ne olduğunu anlatıyorum.</p>
+          <div class="blog-card-bottom">
+            <ul class="blog-tags" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel"><li>AI</li><li>Yapay zekâ</li><li>AI destekli kod yazma</li><li>Vibe code</li><li>Vibe coding</li></ul>
+            <span class="blog-card-arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+      </article>
+        <!-- BLOG:LATEST:END -->
+        </div>
+
+        <div class="blog-teaser-foot reveal">
+          <a class="btn btn-ghost" href="blog/index.html">
+            <span data-i18n="home.blog.all">See all posts</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost blog-rss-btn" href="feed.xml" type="application/rss+xml">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+              <circle cx="5" cy="19" r="1.6" fill="currentColor" stroke="none"/>
+            </svg>
+            <span data-i18n="blog.rss.subscribe">Follow via RSS</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section" aria-labelledby="ctaTitle">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div>
+            <p class="cta-eyebrow" data-i18n="cta.eyebrow">Open source · GPL-2.0</p>
+            <h2 id="ctaTitle" class="display" data-i18n-html="cta.title">Add the standards<br>to your workflow.</h2>
+            <p data-i18n="cta.text">From clone to installation takes a few minutes. The rules are yours; verifying the output is still yours.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-invert" href="#install">
+              <span data-i18n="cta.primary">Installation steps</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-outline-invert" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.6.5.5 5.7.5 12.1c0 5.1 3.3 9.5 7.9 11 .6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4 18.9 4.3 18.9 4.3c.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-11C23.5 5.7 18.4.5 12 .5Z"/></svg>
+              <span data-i18n="cta.secondary">GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-text"><span class="brand-name">AI-SDS</span><span class="brand-sub" data-i18n="brand.sub">for everyone</span></span>
+        </a>
+        <p data-i18n="footer.tagline">An open-source instruction set that aims to systematize AI-assisted software development and offer a higher-quality experience.</p>
+      </div>
+      <nav class="footer-col" aria-label="Site links" data-i18n-attr="aria-label:footer.siteNav">
+        <h3 data-i18n="footer.site">Site</h3>
+        <a href="#why" data-i18n="nav.about">Why</a>
+        <a href="blog/index.html" data-i18n="nav.blog">Blog</a>
+        <a href="updates/index.html" data-i18n="nav.updates">Updates</a>
+        <a href="#catalog" data-i18n="nav.catalog">Catalog</a>
+        <a href="#install" data-i18n="nav.install">Install</a>
+        <a href="docs.html" data-i18n="nav.docs">Docs</a>
+        <a href="feed.xml" type="application/rss+xml">RSS</a>
+      </nav>
+      <nav class="footer-col" aria-label="Project links" data-i18n-attr="aria-label:footer.projectNav">
+        <h3 data-i18n="footer.project">Project</h3>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">License (GPL-2.0)</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/issues" target="_blank" rel="noopener noreferrer" data-i18n="footer.issues">Issues</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/pulls" target="_blank" rel="noopener noreferrer" data-i18n="footer.prs">Pull requests</a>
+      </nav>
+      <div class="footer-col">
+        <h3 data-i18n="footer.about">About</h3>
+        <p class="footer-note" data-i18n="footer.note">The most important place you should reference before using AI-SDS.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> AI-SDS · OpenSoftware-World</span>
+      <span data-i18n="footer.built">This site was built using the AI-SDS system.</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

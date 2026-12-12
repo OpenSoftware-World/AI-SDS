@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — AI-SDS</title>
+  <meta name="description" content="Notes on software, AI and product design from the AI-SDS kitchen.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f6f6f4">
+  <link rel="canonical" href="https://opensoftware-world.com/AI-SDS/blog/">
+  <link rel="alternate" type="application/rss+xml" title="AI-SDS Blog" href="https://opensoftware-world.com/AI-SDS/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI-SDS">
+  <meta property="og:url" content="https://opensoftware-world.com/AI-SDS/blog/">
+  <meta property="og:title" content="Blog — AI-SDS">
+  <meta property="og:description" content="Notes on software, AI and product design from the AI-SDS kitchen.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Blog — AI-SDS">
+  <meta name="twitter:description" content="Notes on software, AI and product design from the AI-SDS kitchen.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"AI-SDS Blog","description":"AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar.","url":"https://opensoftware-world.com/AI-SDS/blog/","inLanguage":"tr","publisher":{"@type":"Organization","name":"AI-SDS","url":"https://opensoftware-world.com/AI-SDS/"}}</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/user-preferences.js"></script>
+</head>
+<body class="blog-page blog-index-page">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main menu" data-i18n-attr="aria-label:nav.label">
+      <a class="brand" href="../index.html" aria-label="AI-SDS home" data-i18n-attr="aria-label:brand.home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <span class="brand-name">AI-SDS</span>
+          <span class="brand-sub" data-i18n="brand.sub">for everyone</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html#why" data-i18n="nav.about">Why</a>
+        <a href="../index.html#content" data-i18n="nav.content">Content</a>
+        <a href="../index.html#catalog" data-i18n="nav.catalog">Catalog</a>
+        <a href="../index.html#install" data-i18n="nav.install">Install</a>
+        <a href="../index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="../docs.html" data-i18n="nav.docs">Docs</a>
+        <a href="index.html" aria-current="page" data-i18n="nav.blog">Blog</a>
+        <a href="../updates/index.html" data-i18n="nav.updates">Updates</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="lang-menu" id="langMenu">
+          <button class="icon-btn lang-btn" id="langToggle" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langList" aria-label="Choose language">
+            <svg class="lang-globe" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/>
+            </svg>
+            <span class="lang-label" id="langLabel" aria-hidden="true">EN</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="lang-list" id="langList" role="menu" aria-label="Choose language"></div>
+        </div>
+        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" data-i18n-attr="aria-label:theme.toDark">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+        </button>
+        <a class="icon-btn github-btn" href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.6.5.5 5.7.5 12.1c0 5.1 3.3 9.5 7.9 11 .6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4 18.9 4.3 18.9 4.3c.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.6 11.6 0 0 0 7.9-11C23.5 5.7 18.4.5 12 .5Z"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1" class="docs-main blog-main">
+    <section class="docs-hero blog-hero">
+      <div class="container">
+        <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span><span data-i18n="blog.hero.eyebrow">Blog</span></p>
+        <h1 class="display reveal" data-i18n-html="blog.hero.title">From the<br><em>kitchen.</em></h1>
+        <p class="lede reveal" data-i18n="blog.hero.lede">This is where I explain how AI-SDS came to be, why we made the decisions we did, and the real kitchen of AI-assisted software development.</p>
+        <div class="docs-meta reveal">
+          <span><b>3</b> <span data-i18n="blog.stat.posts">posts</span></span>
+          <span><b>8</b> <span data-i18n="blog.stat.topics">topics</span></span>
+          <span data-i18n="blog.stat.lang">Posts are published in their own language</span>
+          <a class="blog-rss-link" href="../feed.xml" type="application/rss+xml" aria-label="Follow via RSS">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+              <circle cx="5" cy="19" r="1.6" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>RSS</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container blog-listing" aria-label="Blog posts" data-i18n-attr="aria-label:blog.listLabel">
+        <div class="blog-toolbar reveal" role="search">
+          <div class="blog-search">
+            <svg class="blog-search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+            </svg>
+            <input class="blog-search-input" id="blogSearch" type="search" autocomplete="off" spellcheck="false"
+              placeholder="Search from inside the kitchen..." aria-label="Search blog posts"
+              data-i18n-attr="placeholder:blog.search.placeholder,aria-label:blog.search.label">
+            <button class="blog-search-clear" id="blogSearchClear" type="button"
+              aria-label="Clear search" data-i18n-attr="aria-label:blog.search.clear" hidden>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18"/>
+              </svg>
+            </button>
+          </div>
+          <div class="blog-filter">
+            <span class="blog-filter-label" data-i18n="blog.filter.label">Filter by tag</span>
+            <div class="blog-filter-chips" id="blogTags" role="group" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel">
+          <button class="blog-chip is-active" type="button" data-tag="" aria-pressed="true"><span data-i18n="blog.filter.all">All</span></button>
+          <button class="blog-chip" type="button" data-tag="ai" aria-pressed="false">AI<span class="blog-chip-count" aria-hidden="true">3</span></button>
+          <button class="blog-chip" type="button" data-tag="yapay zeka" aria-pressed="false">Yapay zekâ<span class="blog-chip-count" aria-hidden="true">3</span></button>
+          <button class="blog-chip" type="button" data-tag="ai destekli kod yazma" aria-pressed="false">AI destekli kod yazma<span class="blog-chip-count" aria-hidden="true">2</span></button>
+          <button class="blog-chip" type="button" data-tag="ai sds" aria-pressed="false">AI-SDS<span class="blog-chip-count" aria-hidden="true">2</span></button>
+          <button class="blog-chip" type="button" data-tag="ai icin talimatlar" aria-pressed="false">AI için talimatlar<span class="blog-chip-count" aria-hidden="true">1</span></button>
+          <button class="blog-chip" type="button" data-tag="gorev dagilimi" aria-pressed="false">Görev dağılımı<span class="blog-chip-count" aria-hidden="true">1</span></button>
+          <button class="blog-chip" type="button" data-tag="vibe code" aria-pressed="false">Vibe code<span class="blog-chip-count" aria-hidden="true">1</span></button>
+          <button class="blog-chip" type="button" data-tag="vibe coding" aria-pressed="false">Vibe coding<span class="blog-chip-count" aria-hidden="true">1</span></button>
+            </div>
+          </div>
+          <p class="blog-result" id="blogResult" role="status" aria-live="polite"></p>
+        </div>
+        <div class="blog-featured" id="blogFeatured">
+      <article class="blog-card reveal blog-card-featured" lang="tr" data-search="ai sds uzerindeki rolum ai sds projesinde ai ile benim aramdaki gorev dagilimini sohbet tadinda anlatiyorum ai yapay zeka ai sds gorev dagilimi oncelikle merhabalar durup dururken dedim ki hazir ai sds projem ai icin olusturulmus talimatlar ve ai sds web sitesi gelisiyorken gideyim ai sds uzerindeki emegimi gorunur kilayim yani insanlara ai sds icin ne yaptigimi veya ai ya ne yaptirdigimi anlatayim dedim bu sohbet tadinda ama kisa bir blog olacak kisaca ai sds ve web sitesi icin ne yapildi ai sds icin son zamanlarda translation specialist ve grammar fix adinda iki yeni skill olusturdum ayrica soru cevap kullanim senaryolarinizda kullanabileceginiz ask adinda bir ozel ajan olusturdum ha bir de ai bu sure zarfinda bos durmadi o da ai sds talimatlarimi ingilizceye cevirdi bu sayede instructions tr ve instructions en olarak kullanilabiliyor o kisim kullanicinin tercihine kalmis bir sey onun disinda ai sds web sitesi icin 15 adet dil daha ekledi artik 17 dilde ai sds web sitesi goruntulenebiliyor bu arada dil destegi getirecegimiz ulkeleri ozellikle sectim yani kisacasi iyi bir gelistirici toplulugu olan ve gelismis olan ulkeleri ekledim cunku amacim yazilim gelistirme ile ilgilenen insanlara ulasabilmek ve onlara hitap edebilmek ve son olarak da ai bu web sitesindeki blog kismi icin filtrelerle arama yapabileceginiz bir arama kutusu ekledi nasil ama ai iyi calismis degil mi bence ai ajanimiza bir tesekkur etmeliyiz d ben edeyim tesekkurler ai ajanim yahu iyi guzel gelistirme yapildi da avantaji ne olacak cok guzel bir soru ve bu soruya verebilecegim guzel bir cevabim var tabii ki de ilk ve en onemli katkisi ai in daha sistematik ve stabil yazilimlar uretme ihtimalinin guclenmesi yani bu talimatlarla beraber onu hedefliyorum ikinci katkisi ise artik daha fazla insana hitap edebilecegim web sitesi icin destek simdiden getirildi bile yakin bir zamanda talimatlar icinde bir destek gelebilir d peki ai sds icin baska ne yapilacak durust olayim su anda planladigim bir talimat gelistirme listem yok ben aklima geldikce ve gerekli gordugum an ilgili dosyayi acip duzeltmeyi yapip kapatiyorum sonra onu kendi bilgisayarima yukleyip ufak bir test yapiyorum baktim sonuclar guzel yani ufak da olsa bir gelisme var o zaman degisiklikleri pushluyorum gidiyor yani ai sds icin sabit bir calisma zamani plani yok ilham ne zaman gelirse is o zaman yapiliyor ve bitiyor ancak ai her zaman web sitesi icin calismaya devam ediyor o benim gibi dinlenmiyor daha dogrusu pek dinlenemiyor diyelim d simdi gelelim asil konuya yani proje icindeki gorev dagilimlarimiza ai sds projemin oldukca guzel ve gelistiricilerin yazilimlarina deger katabilecek bir proje oldugunu dusunuyorum bu projenin sahibi olmak beni gururlandiriyor ayrica baska insanlara hitap etme istegim ise capcanli duruyor o halde boyle bir sah eser tek bir kisi tarafindan yapilmis olabilir mi tabii ki de hayir ben bu ai sds projemi gelistirirken uzerinde calisirken ai dan faydalaniyorum benim gorevlerim ai sds nin turkce talimatlari uzerinde duzenleme ve gelistirme yapmak instructions tr ai sds web sitesini test edip web sitesindeki hatalari ekran goruntusu ve detayli bir aciklama ile ai ya raporlamak ardindan ilgili duzeltme sonrasinda da ufak bir test yapmak ai sds nin insanlara daha cok faydali olabilmesi ve insanlarca daha iyi anlasilabilmesi icin blog yazilari yazmak yani blog yazilarimi ben yapiyorum absurt gelebilir ama zaten olmasi gereken de o bazen ai sds icin ufak kod duzeltmeleri veya ufak capli optimizasyonlar yapmak evet bazen ben de ai sds web sitesinin gelistirilme surecine katiliyorum ai sds web sitesi icin yapilan degisiklikleri okuyup uygun bir sekilde kontrollerimi yapip ardindan web sitesi icin yapilan degisiklikleri yayina almak ai in gorevleri benim talimatlarim dogrultusunda benim ai sds icin turkce yazmis oldugum talimatlari farkli dillere kelimesi kelimesine ayni olacak sekilde cevirmek ai sds web sitesini yine ayni sekilde benim talimatlarim dogrultusunda gelistirmek ai sds web sitesinde verilen bilgilerin dogrulugundan ve dokumanlarin gu" data-tags="ai|yapay zeka|ai sds|gorev dagilimi">
+        <a class="blog-card-link" href="ai-sds-uzerindeki-rolum.html">
+          <div class="blog-card-top">
+            <time datetime="2026-12-08" data-format-date>8 December 2026</time>
+            <span class="blog-card-dot" aria-hidden="true">·</span>
+            <span><b>5</b> <span data-i18n="blog.minRead">min read</span></span>
+            <span class="blog-featured-label" data-i18n="blog.featured">Latest post</span>
+          </div>
+          <h2>AI-SDS üzerindeki rolüm</h2>
+          <p>AI-SDS projesinde AI ile benim aramdaki görev dağılımını sohbet tadında anlatıyorum.</p>
+          <div class="blog-card-bottom">
+            <ul class="blog-tags" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel"><li>AI</li><li>Yapay zekâ</li><li>AI-SDS</li><li>Görev dağılımı</li></ul>
+            <span class="blog-card-arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+      </article>
+        </div>
+
+        <div class="blog-section-head reveal" id="blogAllHead">
+          <h2 data-i18n="blog.all">All posts</h2>
+          <span class="blog-count"><b>3</b> <span data-i18n="blog.stat.posts">posts</span></span>
+        </div>
+
+        <div class="blog-grid" id="blogGrid">
+      <article class="blog-card reveal" lang="tr" data-search="ai sds ile yazilim gelistirmek ai sds ile nasil yazilim gelistirilecegini kisaca anlatiyorum ai yapay zeka ai destekli kod yazma ai sds ai icin talimatlar tekrardan merhabalar gecen gun sizlere vibe code nedir adli blog gonderimde ai ile yazilim gelistirmenin ne oldugunu ve hayatimiza yeni giren bir kavram olan vibe code kavraminin ne oldugunu anlatmistim bugun ise o konudan cok sapmadan yani kisacasi sifirdan yepyeni bir konuya girmeden ai sds yi yani ai ile yazilim gelistirmeyi daha sistematik hale getirmeyi amaclayan ai talimat sistemini kullanarak nasil yazilim gelistirebileceginizi ve nasil kullanabileceginizi orneklendirerek anlatacagim yani en azindan bunu hedefliyorum d biliyorsunuz ki benim ai sds ile amacladigim sey su insanlar ai kullansin ancak ai ile yazilim gelistirme yaparken zarar gormesinler yani ai in yaptigi dusuk kalite isler onlari daha fazla mesai yapmalari icin zorlamasin ben de ai sds ile sistem kurarak yani ai ya yazilimda muhendisligin ne oldugunu sistematik bir sekilde anlatarak ve ona nasil yazilim gelistirmesi gerektigini soyleyerek gelistiricilerin ai ile beraber gelistirme yapabilmelerini hedefliyorum bu arada ufak bir bilgi daha vereyim evet ai sds sistemi tek basina kullanilabilir ancak ai sds yi bir ikinci beyin sistemiyle kullanmaniz ai in size sagladigi faydayi arttiracaktir cunku modele istenen veriyi vermis oluyorsunuz neyse lafi fazla uzatmadan konuya gelelim ilk oncelikle ai sds nasil indirilir ve kurulur ai sds github reposunu tarayicinizda actiktan sonra orada karsiniza kod yazan yesil bir buton cikacak ona tiklayin ardindan zip dosyasini indir veya zip olarak indir tarzinda bir buton cikmasi lazim ona tiklayin ve ai sds yi bilgisayariniza indirin ardindan zip i cikarin ve ai sds yi hangi dilde kullanmak istiyorsaniz o klasoru acin turkce ise instructions tr klasorune tiklayin ve ai sds de faydali gordugunuz ve kullanmak istediginiz parcalari alip nasil kullanmak istediginize gore degisebilecek adimlarla bilgisayariniza kurun ai sds neleri icerir ve neleri kurmaliyiz yazilim gelistirmeyi sistematik bir sekilde anlatan bir agents md dosyasi icerir bu dosya ai sds nin en onemli bilesenidir bunu kesinlikle kullanmanizi oneriyorum agents klasorunde ise opencode gibi kodlama ajanlarinda kullanabileceginiz ozel yapilandirilmis ask ajanini icerir yani ask md eger ai ajaninizla sadece kod yazmak degil de onu yalnizca soru cevap seklinde kullanmak isteyebileceginiz durumlar icin ask ajanini kullanabilirsiniz eger ai ajaninizla agirlikli olarak is yapiyorsaniz bunu kurmaniza gerek yok istege bagli olarak kurabilirsiniz commands klasorunde ise proje icin calistirilabilir testler olusturmaktan tutun dokuman olusturma ve incelemeye kadar kullanabileceginiz ozel komutlar mevcuttur bu komutlarla ekstra bir degisiklik yapmadan sadece komutun adini yazarak ilgili isi ai ajaniniza yaptirabilirsiniz ornegin docs ai ajanina dokuman olusturmasini soyler eger bu tarz boyle rutin olabilecek rutine oturtulabilecek isler yapiyorsaniz ozel komutlari kurmanizi yine ayni sekilde kesinlikle oneriyorum cunku yazilim gelistirme sureclerinize oldukca katki saglayacaktir ve son olarak skills klasorune gelelim d yani ai sds nin asil meyvesini verecegi kisma bu klasorde yer alan beceriler sayesinde ai ajaninizin gerekli gordugu durumlarda ilgili talimatlari okuyarak yani kisacasi ilgili beceriyi kullanarak o isi daha kaliteli yapmasini saglayabilirsiniz ornegin ai ajaniniza bana not almak icin not olustur adinda bir skill olustur derseniz ai ajaniniz create skill becerisini okuyup onu kullanarak sizlere not olustur adinda bir beceri olusturacaktir ve bunu bilgisayariniza yukleyecektir eger bu tarz boyle spesifik isler icin de ai dan en yuksek verimi almak istiyorsaniz ozel becerileri de ayni sekilde kesinlikle kurmanizi oneririm yani ozetle ai sds sunlari icerir agents md ana talimatlar kesinlikle kurmalisiniz bu dosya ai sds nin cekirdek yani en onemli kismini olusturuyor agents ask soru cevap icin ozel ajan eger ai ya is yaptirmak disinda cok kullanmiyorsaniz bunu kurmaniza ger" data-tags="ai|yapay zeka|ai destekli kod yazma|ai sds|ai icin talimatlar">
+        <a class="blog-card-link" href="ai-sds-ile-yazilim-gelistirmek.html">
+          <div class="blog-card-top">
+            <time datetime="2026-12-07" data-format-date>7 December 2026</time>
+            <span class="blog-card-dot" aria-hidden="true">·</span>
+            <span><b>7</b> <span data-i18n="blog.minRead">min read</span></span>
+          </div>
+          <h2>AI-SDS ile yazılım geliştirmek</h2>
+          <p>AI-SDS ile nasıl yazılım geliştirileceğini kısaca anlatıyorum.</p>
+          <div class="blog-card-bottom">
+            <ul class="blog-tags" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel"><li>AI</li><li>Yapay zekâ</li><li>AI destekli kod yazma</li><li>AI-SDS</li><li>AI için talimatlar</li></ul>
+            <span class="blog-card-arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+      </article>
+      <article class="blog-card reveal" lang="tr" data-search="vibe code nedir ai ile yazilim yapmanin ne demek oldugunu kisacasi vibe code kavramininin ne oldugunu anlatiyorum ai yapay zeka ai destekli kod yazma vibe code vibe coding eskiden insanlar kod yazmak veya bir proje gelistirmek istedikleri zaman oncelikle planlama yaparlardi ardindan bu projenin nasil olmasi gerektigi hakkinda fikir yuruterek projeyi gelistirmeye baslarlardi yani kisacasi eskiden olay suydu fikir bul planlama yap nasil olmali sorusuna cevap ver gelistirme asamasi urunlestirme asamasi ancak son yillarda ai modellerinin ve ai harness larin ai ya bilgisayarinizda is yaptirmak icin kullanilan araclar gelismesiyle beraber insanlar artik ai ile kodlama yapmaya proje gelistirmeye yoneldi yani olay suna dondu iyi bir ai sistemi kur ornek ai sds ikinci beyin fikir bul iyi bir prompt yaz yani ai ya ne yapmasi gerektigini acikla ardindan ai urunu gelistirsin sen de son kontrolleri yap ve yayimla ve tabii ki de boylelikle hayatimiza yeni bir kavram girmis oldu vibe code vibe code veya vibe coding nedir kisacasi hissederek kodlama yani en azindan ben oyle biliyorum ancak neyi ifade ediyor diye soracak olursaniz ai ya proje yaptirma anlamina gelir bakin burada olay farkli yani ai ya proje yaptirmakla ai ile gelistirme yapmanin arasinda ince bir fark vardir ai ile proje yaparsaniz vibe coding yapmis olursunuz ai ile beraber gelistirme yaparsaniz kendi projeniz uzerinde calismis gelistirme yapmis olursunuz vibe code u ogrendik peki ya vibe code nasil yapilir vibe code yapmak istiyorsaniz size verebilecegim en iyi tavsiye sudur hemen baslamayin bunun yerine yazilim ve teknik jargonu ogrenin kisacasi yazilimla ilgilenenlerin konustugu kavramlari ve anlamlarini ogrenin kendinizi teknik konularda gelistirin en onemlisi ise temel duzeyde de olsa bir ingilizceniz olmali bunlari yaptiktan sonra veya bunlari hayatiniza kattiktan sonra ilk is kendiniz icin uygun bir ai harness ai araci seciniz ben opencode kullaniyorum ve size de opencode u tavsiye ederim cunku acik kaynak olmasinin yani sira genis bir eklenti magazasi ve toplulugu var ihtiyaciniza uygun olan eklentileri kurabiliyorsunuz ayrica istediginiz ai model saglayicisini da ekleyip entegre edebiliyorsunuz ai araci sectikten sonra yapmak istediginiz is gorev icin en uygun modeli seciniz sadece fiyat olarak demiyorum yapmak istediginiz isi en iyi yapan modeli secmelisiniz model konusunda bir model tavsiyesi veremem ancak deepseek claude gpt modellerini incelemeniz ve arastirmaniz uzerinde bir tavsiye verebilirim vibe code yapmaya baslarken yukaridaki adimlari ve yapilmasi gerekenleri yaptiysaniz artik vibe code yapmaya buyuk olcude hazirsiniz demektir ilk oncelikle bir proje fikri bulunuz ardindan fikrinizi detaylandiriniz bunu ai ya guzelce acikladiktan sonra ai ya projeyi yaptiriniz ancak proje bittikten sonra kodu okuyup veya testleri calistirip projeyi bizzat kendinizin kontrol etmesini ve denemenizi oneriyorum bu sayede kritik hatalari veya kotu duran kisimlari duzeltebilirsiniz cikti kalitesini artirmak mumkun mu tabii ki de oncelikle ai sds talimatlarini kurmanizi tavsiye ederim ai sds ai ile vibe code veya bir proje uzerinde gelistirme yaparken ai in dikkat etmesi gereken yerleri yazilim gelistirirken uymasi gereken talimatlari yazilimin muhendislik tarafina uygun bir sekilde anlatir ai sds veya benzeri bir sistem kurduktan sonra verebilecegim bir tavsiye daha var mutlaka ikinci beyin sistemini kurunuz ikinci beyin ai ya sizi en iyi sekilde tanitir ve bunu sizin ai ile konusurken verdiginiz dikkat ettiginiz yerleri kaydederek yapar bu arada merak etmeyin yakin bir zamanda ikinci beyin olayini detayli bir sekilde aciklayan bir blog yazim da olacaktir peki ikinci beyin icin ne kullanmanizi tavsiye ederim tabii ki de avenoxai tarafindan gelistirilmis olan avenoxbeyin sistemini tavsiye ederim kurulumu da oldukca basit https avenox io beyin md adresini oku bu klasore ikinci beynimi kur mevcut kurulum varsa notlarimi koruyarak guncelle gerekli indirme ve kurulum adimlarini sen yap sonunda ornek bir bilgiyi kaydedip yeni oturumda geri okuyarak birlik" data-tags="ai|yapay zeka|ai destekli kod yazma|vibe code|vibe coding">
+        <a class="blog-card-link" href="vibe-code-nedir.html">
+          <div class="blog-card-top">
+            <time datetime="2026-12-05" data-format-date>5 December 2026</time>
+            <span class="blog-card-dot" aria-hidden="true">·</span>
+            <span><b>4</b> <span data-i18n="blog.minRead">min read</span></span>
+          </div>
+          <h2>Vibe code nedir?</h2>
+          <p>AI ile yazılım yapmanın ne demek olduğunu kısacası vibe code kavramınının ne olduğunu anlatıyorum.</p>
+          <div class="blog-card-bottom">
+            <ul class="blog-tags" aria-label="Tags" data-i18n-attr="aria-label:blog.tagsLabel"><li>AI</li><li>Yapay zekâ</li><li>AI destekli kod yazma</li><li>Vibe code</li><li>Vibe coding</li></ul>
+            <span class="blog-card-arrow" aria-hidden="true">→</span>
+          </div>
+        </a>
+      </article>
+        </div>
+
+        <div class="blog-empty blog-no-results" id="blogNoResults" hidden>
+          <span class="blog-empty-mark" aria-hidden="true">∅</span>
+          <h2 data-i18n="blog.noResults.title">No matching posts.</h2>
+          <p data-i18n="blog.noResults.text">Try a different search term or remove the tag filter.</p>
+          <button class="btn btn-ghost blog-reset-btn" id="blogReset" type="button">
+            <span data-i18n="blog.noResults.reset">Clear filters</span>
+          </button>
+        </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-text"><span class="brand-name">AI-SDS</span><span class="brand-sub" data-i18n="brand.sub">for everyone</span></span>
+        </a>
+        <p data-i18n="footer.tagline">An open-source instruction set that aims to systematize AI-assisted software development and offer a higher-quality experience.</p>
+      </div>
+      <nav class="footer-col" aria-label="Site links" data-i18n-attr="aria-label:footer.siteNav">
+        <h3 data-i18n="footer.site">Site</h3>
+        <a href="../index.html" data-i18n="nav.home">Home</a>
+        <a href="index.html" data-i18n="nav.blog">Blog</a>
+        <a href="../updates/index.html" data-i18n="nav.updates">Updates</a>
+        <a href="../index.html#catalog" data-i18n="nav.catalog">Catalog</a>
+        <a href="../index.html#install" data-i18n="nav.install">Install</a>
+        <a href="../docs.html" data-i18n="nav.docs">Docs</a>
+        <a href="../feed.xml" type="application/rss+xml">RSS</a>
+      </nav>
+      <nav class="footer-col" aria-label="Project links" data-i18n-attr="aria-label:footer.projectNav">
+        <h3 data-i18n="footer.project">Project</h3>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">License (GPL-2.0)</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/issues" target="_blank" rel="noopener noreferrer" data-i18n="footer.issues">Issues</a>
+        <a href="https://github.com/OpenSoftware-World/AI-SDS/pulls" target="_blank" rel="noopener noreferrer" data-i18n="footer.prs">Pull requests</a>
+      </nav>
+      <div class="footer-col">
+        <h3 data-i18n="footer.about">About</h3>
+        <p class="footer-note" data-i18n="blog.footerNote">This blog shares notes on the AI-SDS kitchen, design decisions and AI-assisted development.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> AI-SDS · OpenSoftware-World</span>
+      <span data-i18n="footer.built">This site was built using the AI-SDS system.</span>
+    </div>
+  </footer>
+
+
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
