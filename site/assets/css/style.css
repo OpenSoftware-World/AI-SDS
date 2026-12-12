@@ -425,7 +425,8 @@ code, pre { font-family: var(--font-mono); }
   flex-direction: column;
   /* Keeps the rounded hover/selected surfaces from merging into one block. */
   gap: 4px;
-  min-width: 196px;
+  /* Wide enough for the longest label ("Português (Brasil)") beside its flag. */
+  min-width: 244px;
   max-height: min(70vh, 480px);
   overflow-y: auto;
   padding: 6px;
@@ -486,6 +487,28 @@ code, pre { font-family: var(--font-mono); }
 .lang-option:focus-visible { background: var(--bg-soft); }
 .lang-option:focus-visible { outline-offset: -2px; }
 .lang-option[aria-checked="true"] { background: var(--bg-soft); font-weight: 600; }
+.lang-option-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.lang-option-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Flags are fixed 4:3 thumbnails; the hairline keeps white flags visible. */
+.lang-option-flag {
+  display: inline-flex;
+  flex: none;
+  width: 20px;
+  height: 15px;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14);
+}
+.lang-option-flag svg { display: block; width: 100%; height: 100%; }
 .lang-option-meta { display: inline-flex; align-items: center; gap: 8px; }
 .lang-option-code {
   font-family: var(--font-mono);
@@ -493,13 +516,14 @@ code, pre { font-family: var(--font-mono); }
   letter-spacing: 0.08em;
   color: var(--muted);
 }
-.lang-option svg {
+/* Only the checkmark reacts to selection; flags keep their own colours. */
+.lang-option-meta svg {
   color: var(--ink);
   opacity: 0;
   transform: scale(0.6);
   transition: opacity 0.18s ease, transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-.lang-option[aria-checked="true"] svg { opacity: 1; transform: none; }
+.lang-option[aria-checked="true"] .lang-option-meta svg { opacity: 1; transform: none; }
 
 /* Theme icons stack in one cell and swap like day turning into night. */
 .theme-btn svg {

@@ -349,11 +349,15 @@
       option.setAttribute('data-lang', item.code);
       option.setAttribute('data-name', item.name);
       option.innerHTML =
-        '<span class="lang-option-name"></span>' +
+        '<span class="lang-option-label">' +
+        '<span class="lang-option-flag" aria-hidden="true"></span>' +
+        '<span class="lang-option-name"></span></span>' +
         '<span class="lang-option-meta"><span class="lang-option-code"></span>' +
         '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" ' +
         'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
         '<path d="m5 12 5 5L20 7"/></svg></span>';
+      // The flag is trusted inline SVG from the registry, not user input.
+      if (item.flag) option.querySelector('.lang-option-flag').innerHTML = item.flag;
       option.querySelector('.lang-option-name').textContent = item.name;
       option.querySelector('.lang-option-code').textContent = item.short;
       option.addEventListener('click', function () {
