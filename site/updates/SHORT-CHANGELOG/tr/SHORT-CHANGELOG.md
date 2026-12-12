@@ -2,6 +2,12 @@
 
 AI-SDS talimatları için veya AI-SDS web sitesi için yapılan geliştirmeleri kısaca anlatır.
 
+## 2026-12-12 — Dil menüsüne ülke bayrakları eklendi
+
+- Dil seçim menüsünde artık her dil adının önünde o ülkenin bayrağı görünüyor; örneğin “Türkçe”nin önünde Türk bayrağı yer alıyor.
+- Bayraklar emoji yerine satır içi vektör grafik olarak çiziliyor, böylece her işletim sistemi ve tarayıcıda aynı görünüyor.
+- Uzun dil adları kesilmesin diye menü biraz genişletildi; “Português (Brasil)” gibi adlar artık tam görünüyor.
+
 ## 2026-12-12 — AI-SDS GitHub reposu daha minimal bir hale getirildi, Güncellemeler bölümü eklendi
 
 - AI-SDS GitHub reposu talimatlar ve web sitesini ayıracak şekilde 2 klasör altına alındı. (instructions/ ve site/) Bu sayede AI-SDS üzerinde çalışmak daha rahat bir hale geldi.

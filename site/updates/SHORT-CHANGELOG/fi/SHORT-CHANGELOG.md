@@ -2,6 +2,12 @@
 
 Kuvaa lyhyesti AI-SDS-ohjeisiin tai AI-SDS-verkkosivustoon tehdyt parannukset.
 
+## 2026-12-12 — Maiden liput lisätty kielivalikkoon
+
+- Kielivalintavalikossa näkyy nyt maan lippu ennen jokaista kielen nimeä, esimerkiksi Turkin lippu ennen nimeä ”Türkçe”.
+- Liput piirretään upotettuna vektorigrafiikkana emojin sijaan, joten ne näyttävät samalta kaikissa käyttöjärjestelmissä ja selaimissa.
+- Valikkoa levennettiin hieman, jotta pitkät nimet kuten ”Português (Brasil)” eivät enää katkea.
+
 ## 2026-12-12 — AI-SDS:n GitHub-varasto muutettiin minimalistisemmaksi, päivitysosio lisättiin
 
 - AI-SDS:n GitHub-varasto jaettiin kahteen kansioon, jotta ohjeet ja verkkosivusto ovat erillään. (instructions/ ja site/) Näin AI-SDS:n parissa työskentely on mukavampaa.

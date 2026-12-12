@@ -2,6 +2,12 @@
 
 Beschrijft kort de verbeteringen aan de AI-SDS-instructies of aan de AI-SDS-website.
 
+## 2026-12-12 — Landsvlaggen toegevoegd aan het taalkeuzemenu
+
+- In het taalkeuzemenu staat nu de vlag van het land vóór elke taalnaam, bijvoorbeeld de Turkse vlag vóór ‘Türkçe’.
+- De vlaggen worden getekend als inline vectorgrafiek in plaats van emoji, zodat ze er op elk besturingssysteem en in elke browser hetzelfde uitzien.
+- Het menu is iets breder gemaakt zodat lange namen zoals ‘Português (Brasil)’ niet meer worden afgekapt.
+
 ## 2026-12-12 — AI-SDS GitHub-repository minimaler gemaakt, updates-sectie toegevoegd
 
 - De AI-SDS GitHub-repository is opgesplitst in 2 mappen zodat de instructies en de website gescheiden blijven. (instructions/ en site/) Hierdoor is het prettiger werken aan AI-SDS.

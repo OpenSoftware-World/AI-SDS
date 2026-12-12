@@ -5,6 +5,11 @@ window.AI_SDS_UPDATES = window.AI_SDS_UPDATES || {};
 window.AI_SDS_UPDATES["en"] = [
   {
     "date": "2026-12-12",
+    "title": "Country flags added to the language menu",
+    "html": "<ul><li>The country flag is now shown before each language name in the language selection menu; the Turkish flag sits before “Türkçe”, for example.</li><li>Flags are drawn as inline vector graphics instead of emoji, so they look the same on every operating system and browser.</li><li>The menu was widened slightly so that long names such as “Português (Brasil)” are no longer truncated.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "AI-SDS GitHub repository made more minimal, Updates section added",
     "html": "<ul><li>The AI-SDS GitHub repository was split into 2 folders so that the instructions and the website are kept apart. (instructions/ and site/) This makes working on AI-SDS more comfortable.</li><li>An Updates section was added to the AI-SDS website, making it easier to follow the improvements made to both the AI-SDS instructions and the website.</li><li>Fixed the visual errors that appeared on the AI-SDS website when choosing a language other than English, and the navbar size changing when scrolling down.</li></ul>"
   },
@@ -41,6 +46,11 @@ window.AI_SDS_UPDATES["en"] = [
 ];
 
 window.AI_SDS_UPDATES["da"] = [
+  {
+    "date": "2026-12-12",
+    "title": "Landets flag tilføjet til sprogmenuen",
+    "html": "<ul><li>I sprogvalgmenuen vises nu landets flag foran hvert sprognavn, for eksempel det tyrkiske flag foran “Türkçe”.</li><li>Flagene tegnes som indlejret vektorgrafik i stedet for emoji, så de ser ens ud på alle styresystemer og browsere.</li><li>Menuen er gjort lidt bredere, så lange navne som “Português (Brasil)” ikke længere bliver afkortet.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "AI-SDS GitHub-repositoriet er gjort mere minimalistisk, og en opdateringssektion er tilføjet",
@@ -81,6 +91,11 @@ window.AI_SDS_UPDATES["da"] = [
 window.AI_SDS_UPDATES["de"] = [
   {
     "date": "2026-12-12",
+    "title": "Länderflaggen im Sprachmenü hinzugefügt",
+    "html": "<ul><li>Im Sprachauswahlmenü steht jetzt vor jedem Sprachnamen die Flagge des jeweiligen Landes; vor „Türkçe“ etwa die türkische Flagge.</li><li>Die Flaggen werden als eingebettete Vektorgrafik statt als Emoji gezeichnet, sodass sie auf jedem Betriebssystem und in jedem Browser gleich aussehen.</li><li>Das Menü wurde etwas verbreitert, damit lange Namen wie „Português (Brasil)“ nicht mehr abgeschnitten werden.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "AI-SDS-GitHub-Repository minimaler gestaltet, Updates-Bereich hinzugefügt",
     "html": "<ul><li>Das AI-SDS-GitHub-Repository wurde in 2 Ordner aufgeteilt, sodass die Anweisungen und die Website getrennt sind. (instructions/ und site/) Dadurch lässt sich bequemer an AI-SDS arbeiten.</li><li>Der AI-SDS-Website wurde ein Updates-Bereich hinzugefügt, sodass sich die Verbesserungen an den AI-SDS-Anweisungen und an der Website leichter verfolgen lassen.</li><li>Die visuellen Fehler, die auf der AI-SDS-Website beim Wählen einer anderen Sprache als Englisch auftraten, sowie das Ändern der Navbar-Größe beim Herunterscrollen wurden behoben.</li></ul>"
   },
@@ -117,6 +132,11 @@ window.AI_SDS_UPDATES["de"] = [
 ];
 
 window.AI_SDS_UPDATES["es"] = [
+  {
+    "date": "2026-12-12",
+    "title": "Banderas de países añadidas al menú de idiomas",
+    "html": "<ul><li>El menú de selección de idioma ahora muestra la bandera del país delante de cada nombre de idioma; por ejemplo, la bandera turca delante de «Türkçe».</li><li>Las banderas se dibujan como gráficos vectoriales incrustados en lugar de emoji, por lo que se ven igual en todos los sistemas operativos y navegadores.</li><li>El menú se ha ampliado ligeramente para que los nombres largos como «Português (Brasil)» ya no se corten.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "El repositorio de GitHub de AI-SDS es ahora más minimalista y se añadió una sección de actualizaciones",
@@ -157,6 +177,11 @@ window.AI_SDS_UPDATES["es"] = [
 window.AI_SDS_UPDATES["fi"] = [
   {
     "date": "2026-12-12",
+    "title": "Maiden liput lisätty kielivalikkoon",
+    "html": "<ul><li>Kielivalintavalikossa näkyy nyt maan lippu ennen jokaista kielen nimeä, esimerkiksi Turkin lippu ennen nimeä ”Türkçe”.</li><li>Liput piirretään upotettuna vektorigrafiikkana emojin sijaan, joten ne näyttävät samalta kaikissa käyttöjärjestelmissä ja selaimissa.</li><li>Valikkoa levennettiin hieman, jotta pitkät nimet kuten ”Português (Brasil)” eivät enää katkea.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "AI-SDS:n GitHub-varasto muutettiin minimalistisemmaksi, päivitysosio lisättiin",
     "html": "<ul><li>AI-SDS:n GitHub-varasto jaettiin kahteen kansioon, jotta ohjeet ja verkkosivusto ovat erillään. (instructions/ ja site/) Näin AI-SDS:n parissa työskentely on mukavampaa.</li><li>AI-SDS-verkkosivustolle lisättiin päivitysosio, joten sekä AI-SDS-ohjeisiin että verkkosivustoon tehtyjä parannuksia on nyt helpompi seurata.</li><li>Korjattiin AI-SDS-verkkosivustolla ilmenneet visuaaliset virheet, kun valittiin muu kieli kuin englanti, sekä ongelma, jossa navigaatiopalkin koko muuttui alaspäin vieritettäessä.</li></ul>"
   },
@@ -193,6 +218,11 @@ window.AI_SDS_UPDATES["fi"] = [
 ];
 
 window.AI_SDS_UPDATES["fr"] = [
+  {
+    "date": "2026-12-12",
+    "title": "Drapeaux des pays ajoutés au menu des langues",
+    "html": "<ul><li>Le menu de sélection de la langue affiche désormais le drapeau du pays devant chaque nom de langue ; par exemple le drapeau turc devant « Türkçe ».</li><li>Les drapeaux sont dessinés en graphiques vectoriels intégrés plutôt qu’en emoji, afin d’apparaître de la même façon sur tous les systèmes d’exploitation et navigateurs.</li><li>Le menu a été légèrement élargi pour que les noms longs comme « Português (Brasil) » ne soient plus tronqués.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Le dépôt GitHub d'AI-SDS est désormais plus minimaliste, une section Mises à jour a été ajoutée",
@@ -233,6 +263,11 @@ window.AI_SDS_UPDATES["fr"] = [
 window.AI_SDS_UPDATES["ga"] = [
   {
     "date": "2026-12-12",
+    "title": "Cuireadh bratacha tíortha leis an roghchlár teanga",
+    "html": "<ul><li>Taispeántar bratach na tíre anois roimh gach ainm teanga sa roghchlár roghnúcháin teanga; mar shampla, bratach na Tuirce roimh “Türkçe”.</li><li>Tarraingítear na bratacha mar ghrafaic veicteoireach inlíne in ionad emoji, ionas go bhfeicfear mar an gcéanna iad ar gach córas oibriúcháin agus brabhsálaí.</li><li>Leathnaíodh an roghchlár beagán ionas nach ndéantar ainmneacha fada ar nós “Português (Brasil)” a ghearradh as a chéile a thuilleadh.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "Rinneadh stór GitHub AI-SDS níos míniúla, cuireadh rannóg Nuashonruithe leis",
     "html": "<ul><li>Roinneadh stór GitHub AI-SDS ina 2 fhillteán chun na treoracha agus an láithreán gréasáin a choinneáil ar leithligh. (instructions/ agus site/) Mar sin bíonn sé níos compordaí obair ar AI-SDS.</li><li>Cuireadh rannóg Nuashonruithe leis an láithreán gréasáin AI-SDS, rud a fhágann gur fusa na feabhsuithe a rinneadh ar threoracha AI-SDS agus ar an láithreán gréasáin a leanúint.</li><li>Ceartaíodh na hearráidí amhairc a tháinig chun solais ar láithreán gréasáin AI-SDS agus teanga seachas Béarla á roghnú, agus an fhadhb go n-athraíodh méid an bharra nascleanúna agus tú ag scrollú síos.</li></ul>"
   },
@@ -269,6 +304,11 @@ window.AI_SDS_UPDATES["ga"] = [
 ];
 
 window.AI_SDS_UPDATES["it"] = [
+  {
+    "date": "2026-12-12",
+    "title": "Aggiunte le bandiere dei paesi al menu delle lingue",
+    "html": "<ul><li>Il menu di selezione della lingua ora mostra la bandiera del paese prima di ogni nome di lingua; per esempio la bandiera turca prima di «Türkçe».</li><li>Le bandiere sono disegnate come grafica vettoriale incorporata invece che come emoji, così appaiono identiche su ogni sistema operativo e browser.</li><li>Il menu è stato leggermente allargato affinché i nomi lunghi come «Português (Brasil)» non vengano più troncati.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Il repository GitHub di AI-SDS è ora più minimale, aggiunta una sezione Aggiornamenti",
@@ -309,6 +349,11 @@ window.AI_SDS_UPDATES["it"] = [
 window.AI_SDS_UPDATES["ja"] = [
   {
     "date": "2026-12-12",
+    "title": "言語メニューに国旗を追加",
+    "html": "<ul><li>言語選択メニューで、各言語名の前にその国の旗が表示されるようになりました。たとえば「Türkçe」の前にはトルコの旗が付きます。</li><li>旗は絵文字ではなくインラインのベクター画像として描画されるため、どの OS やブラウザでも同じ見た目になります。</li><li>「Português (Brasil)」のような長い名前が切れないよう、メニューの幅を少し広げました。</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "AI-SDS の GitHub リポジトリをよりミニマルにし、アップデートセクションを追加",
     "html": "<ul><li>AI-SDS の GitHub リポジトリは、指示とウェブサイトを分けるために 2 つのフォルダーに分割されました。(instructions/ と site/) これにより AI-SDS での作業がより快適になりました。</li><li>AI-SDS のウェブサイトにアップデートセクションが追加され、AI-SDS の指示とウェブサイトの両方に対する改善をより簡単に追えるようになりました。</li><li>AI-SDS のウェブサイトで英語以外の言語を選んだときに発生する表示崩れと、下にスクロールするとナビゲーションバーのサイズが変わる問題を修正しました。</li></ul>"
   },
@@ -345,6 +390,11 @@ window.AI_SDS_UPDATES["ja"] = [
 ];
 
 window.AI_SDS_UPDATES["ko"] = [
+  {
+    "date": "2026-12-12",
+    "title": "언어 메뉴에 국가 국기 추가",
+    "html": "<ul><li>언어 선택 메뉴에서 이제 각 언어 이름 앞에 해당 국가의 국기가 표시됩니다. 예를 들어 “Türkçe” 앞에는 터키 국기가 나옵니다.</li><li>국기는 이모지 대신 인라인 벡터 그래픽으로 그려져 모든 운영 체제와 브라우저에서 동일하게 보입니다.</li><li>“Português (Brasil)”처럼 긴 이름이 잘리지 않도록 메뉴 너비를 조금 넓혔습니다.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "AI-SDS GitHub 저장소를 더 미니멀하게 정리하고 업데이트 섹션 추가",
@@ -385,6 +435,11 @@ window.AI_SDS_UPDATES["ko"] = [
 window.AI_SDS_UPDATES["nb"] = [
   {
     "date": "2026-12-12",
+    "title": "Nasjonalflagg lagt til i språkmenyen",
+    "html": "<ul><li>I språkvelgermenyen vises nå landets flagg foran hvert språknavn, for eksempel det tyrkiske flagget foran «Türkçe».</li><li>Flaggene tegnes som innebygd vektorgrafikk i stedet for emoji, slik at de ser like ut på alle operativsystemer og nettlesere.</li><li>Menyen ble gjort litt bredere slik at lange navn som «Português (Brasil)» ikke lenger blir kuttet.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "AI-SDS GitHub-repositoriet er gjort mer minimalistisk, og en oppdateringsseksjon er lagt til",
     "html": "<ul><li>AI-SDS GitHub-repositoriet ble delt inn i 2 mapper slik at instruksjonene og nettstedet holdes atskilt. (instructions/ og site/) Dette gjør det mer behagelig å jobbe med AI-SDS.</li><li>Det ble lagt til en oppdateringsseksjon på AI-SDS-nettstedet, slik at det er lettere å følge forbedringene som gjøres både i AI-SDS-instruksjonene og på nettstedet.</li><li>De visuelle feilene som oppstod på AI-SDS-nettstedet når man valgte et annet språk enn engelsk, og problemet med at navigasjonslinjen endret størrelse når man rullet ned, er rettet.</li></ul>"
   },
@@ -421,6 +476,11 @@ window.AI_SDS_UPDATES["nb"] = [
 ];
 
 window.AI_SDS_UPDATES["nl"] = [
+  {
+    "date": "2026-12-12",
+    "title": "Landsvlaggen toegevoegd aan het taalkeuzemenu",
+    "html": "<ul><li>In het taalkeuzemenu staat nu de vlag van het land vóór elke taalnaam, bijvoorbeeld de Turkse vlag vóór ‘Türkçe’.</li><li>De vlaggen worden getekend als inline vectorgrafiek in plaats van emoji, zodat ze er op elk besturingssysteem en in elke browser hetzelfde uitzien.</li><li>Het menu is iets breder gemaakt zodat lange namen zoals ‘Português (Brasil)’ niet meer worden afgekapt.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "AI-SDS GitHub-repository minimaler gemaakt, updates-sectie toegevoegd",
@@ -461,6 +521,11 @@ window.AI_SDS_UPDATES["nl"] = [
 window.AI_SDS_UPDATES["pt"] = [
   {
     "date": "2026-12-12",
+    "title": "Bandeiras dos países adicionadas ao menu de idiomas",
+    "html": "<ul><li>O menu de seleção de idioma mostra agora a bandeira do país antes de cada nome de idioma; por exemplo, a bandeira turca antes de «Türkçe».</li><li>As bandeiras são desenhadas como gráficos vetoriais incorporados em vez de emoji, para que fiquem iguais em todos os sistemas operativos e navegadores.</li><li>O menu foi ligeiramente alargado para que nomes longos como «Português (Brasil)» deixem de ser cortados.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "O repositório GitHub do AI-SDS ficou mais minimalista e foi adicionada uma secção de atualizações",
     "html": "<ul><li>O repositório GitHub do AI-SDS foi dividido em 2 pastas para separar as instruções e o site. (instructions/ e site/) Assim, trabalhar no AI-SDS torna-se mais confortável.</li><li>Foi adicionada uma secção de atualizações ao site do AI-SDS, pelo que agora é mais fácil acompanhar as melhorias feitas tanto nas instruções do AI-SDS como no site.</li><li>Foram corrigidos os erros visuais que surgiam no site do AI-SDS ao escolher um idioma diferente do inglês e o problema de o tamanho da barra de navegação mudar ao deslocar a página para baixo.</li></ul>"
   },
@@ -497,6 +562,11 @@ window.AI_SDS_UPDATES["pt"] = [
 ];
 
 window.AI_SDS_UPDATES["pt-BR"] = [
+  {
+    "date": "2026-12-12",
+    "title": "Bandeiras dos países adicionadas ao menu de idiomas",
+    "html": "<ul><li>O menu de seleção de idioma agora mostra a bandeira do país antes de cada nome de idioma, por exemplo, a bandeira turca antes de “Türkçe”.</li><li>As bandeiras são desenhadas como gráficos vetoriais incorporados em vez de emoji, para que fiquem iguais em todos os sistemas operacionais e navegadores.</li><li>O menu foi ligeiramente alargado para que nomes longos como “Português (Brasil)” não sejam mais cortados.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "O repositório GitHub do AI-SDS ficou mais minimalista e foi adicionada uma seção de atualizações",
@@ -537,6 +607,11 @@ window.AI_SDS_UPDATES["pt-BR"] = [
 window.AI_SDS_UPDATES["sv"] = [
   {
     "date": "2026-12-12",
+    "title": "Landsflaggor har lagts till i språkmenyn",
+    "html": "<ul><li>I språkvalsmenyn visas nu landets flagga före varje språknamn, till exempel den turkiska flaggan före ”Türkçe”.</li><li>Flaggorna ritas som inbäddad vektorgrafik i stället för emoji, så att de ser likadana ut på alla operativsystem och webbläsare.</li><li>Menyn gjordes något bredare så att långa namn som ”Português (Brasil)” inte längre klipps av.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "AI-SDS GitHub-förråd gjordes mer minimalistiskt och en uppdateringssektion lades till",
     "html": "<ul><li>AI-SDS GitHub-förrådet delades upp i 2 mappar så att instruktionerna och webbplatsen hålls åtskilda. (instructions/ och site/) Det gör det bekvämare att arbeta med AI-SDS.</li><li>En uppdateringssektion lades till på AI-SDS-webbplatsen, så det är nu lättare att följa förbättringarna som görs både i AI-SDS-instruktionerna och på webbplatsen.</li><li>De visuella fel som uppstod på AI-SDS-webbplatsen när man valde ett annat språk än engelska, och problemet med att navigeringsfältets storlek ändrades när man scrollade ned, har åtgärdats.</li></ul>"
   },
@@ -575,6 +650,11 @@ window.AI_SDS_UPDATES["sv"] = [
 window.AI_SDS_UPDATES["tr"] = [
   {
     "date": "2026-12-12",
+    "title": "Dil menüsüne ülke bayrakları eklendi",
+    "html": "<ul><li>Dil seçim menüsünde artık her dil adının önünde o ülkenin bayrağı görünüyor; örneğin “Türkçe”nin önünde Türk bayrağı yer alıyor.</li><li>Bayraklar emoji yerine satır içi vektör grafik olarak çiziliyor, böylece her işletim sistemi ve tarayıcıda aynı görünüyor.</li><li>Uzun dil adları kesilmesin diye menü biraz genişletildi; “Português (Brasil)” gibi adlar artık tam görünüyor.</li></ul>"
+  },
+  {
+    "date": "2026-12-12",
     "title": "AI-SDS GitHub reposu daha minimal bir hale getirildi, Güncellemeler bölümü eklendi",
     "html": "<ul><li>AI-SDS GitHub reposu talimatlar ve web sitesini ayıracak şekilde 2 klasör altına alındı. (instructions/ ve site/) Bu sayede AI-SDS üzerinde çalışmak daha rahat bir hale geldi.</li><li>AI-SDS Web sitesi için güncellemeler bölümü eklendi bu sayede AI-SDS talimatları ve web sitesi için yapılan geliştirmeleri takip etmek daha kolay bir hale geldi.</li><li>AI-SDS Web sitesinde ingilizce dışında farklı bir dil seçince meydana gelen görsel hatalar ve aşağıya doğru kaydırınca navbar boyutunun değişmesi sorunu düzeltildi.</li></ul>"
   },
@@ -611,6 +691,11 @@ window.AI_SDS_UPDATES["tr"] = [
 ];
 
 window.AI_SDS_UPDATES["zh-CN"] = [
+  {
+    "date": "2026-12-12",
+    "title": "语言菜单新增国家旗帜",
+    "html": "<ul><li>语言选择菜单中，每个语言名称前现在会显示对应国家的国旗，例如「Türkçe」前显示土耳其国旗。</li><li>旗帜以嵌入式矢量图形绘制而非 emoji，因此在所有操作系统和浏览器中外观一致。</li><li>菜单略微加宽，使「Português (Brasil)」等较长的名称不再被截断。</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "AI-SDS GitHub 仓库更加精简，新增更新板块",

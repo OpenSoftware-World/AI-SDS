@@ -2,6 +2,12 @@
 
 Beskriver kort förbättringarna som görs i AI-SDS-instruktionerna eller på AI-SDS-webbplatsen.
 
+## 2026-12-12 — Landsflaggor har lagts till i språkmenyn
+
+- I språkvalsmenyn visas nu landets flagga före varje språknamn, till exempel den turkiska flaggan före ”Türkçe”.
+- Flaggorna ritas som inbäddad vektorgrafik i stället för emoji, så att de ser likadana ut på alla operativsystem och webbläsare.
+- Menyn gjordes något bredare så att långa namn som ”Português (Brasil)” inte längre klipps av.
+
 ## 2026-12-12 — AI-SDS GitHub-förråd gjordes mer minimalistiskt och en uppdateringssektion lades till
 
 - AI-SDS GitHub-förrådet delades upp i 2 mappar så att instruktionerna och webbplatsen hålls åtskilda. (instructions/ och site/) Det gör det bekvämare att arbeta med AI-SDS.

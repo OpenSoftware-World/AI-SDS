@@ -2,6 +2,12 @@
 
 Tugann sé cur síos gearr ar na feabhsuithe a rinneadh ar threoracha AI-SDS nó ar láithreán gréasáin AI-SDS.
 
+## 2026-12-12 — Cuireadh bratacha tíortha leis an roghchlár teanga
+
+- Taispeántar bratach na tíre anois roimh gach ainm teanga sa roghchlár roghnúcháin teanga; mar shampla, bratach na Tuirce roimh “Türkçe”.
+- Tarraingítear na bratacha mar ghrafaic veicteoireach inlíne in ionad emoji, ionas go bhfeicfear mar an gcéanna iad ar gach córas oibriúcháin agus brabhsálaí.
+- Leathnaíodh an roghchlár beagán ionas nach ndéantar ainmneacha fada ar nós “Português (Brasil)” a ghearradh as a chéile a thuilleadh.
+
 ## 2026-12-12 — Rinneadh stór GitHub AI-SDS níos míniúla, cuireadh rannóg Nuashonruithe leis
 
 - Roinneadh stór GitHub AI-SDS ina 2 fhillteán chun na treoracha agus an láithreán gréasáin a choinneáil ar leithligh. (instructions/ agus site/) Mar sin bíonn sé níos compordaí obair ar AI-SDS.

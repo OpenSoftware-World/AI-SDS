@@ -2,6 +2,12 @@
 
 Describe brevemente las mejoras realizadas en las instrucciones de AI-SDS o en el sitio web de AI-SDS.
 
+## 2026-12-12 — Banderas de países añadidas al menú de idiomas
+
+- El menú de selección de idioma ahora muestra la bandera del país delante de cada nombre de idioma; por ejemplo, la bandera turca delante de «Türkçe».
+- Las banderas se dibujan como gráficos vectoriales incrustados en lugar de emoji, por lo que se ven igual en todos los sistemas operativos y navegadores.
+- El menú se ha ampliado ligeramente para que los nombres largos como «Português (Brasil)» ya no se corten.
+
 ## 2026-12-12 — El repositorio de GitHub de AI-SDS es ahora más minimalista y se añadió una sección de actualizaciones
 
 - El repositorio de GitHub de AI-SDS se dividió en 2 carpetas para separar las instrucciones y el sitio web. (instructions/ y site/) Así resulta más cómodo trabajar en AI-SDS.

@@ -2,6 +2,12 @@
 
 Briefly describes the improvements made to the AI-SDS instructions or to the AI-SDS website.
 
+## 2026-12-12 — Country flags added to the language menu
+
+- The country flag is now shown before each language name in the language selection menu; the Turkish flag sits before “Türkçe”, for example.
+- Flags are drawn as inline vector graphics instead of emoji, so they look the same on every operating system and browser.
+- The menu was widened slightly so that long names such as “Português (Brasil)” are no longer truncated.
+
 ## 2026-12-12 — AI-SDS GitHub repository made more minimal, Updates section added
 
 - The AI-SDS GitHub repository was split into 2 folders so that the instructions and the website are kept apart. (instructions/ and site/) This makes working on AI-SDS more comfortable.

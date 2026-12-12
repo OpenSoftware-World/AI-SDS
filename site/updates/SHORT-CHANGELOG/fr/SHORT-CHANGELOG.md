@@ -2,6 +2,12 @@
 
 Décrit brièvement les améliorations apportées aux instructions d'AI-SDS ou au site web d'AI-SDS.
 
+## 2026-12-12 — Drapeaux des pays ajoutés au menu des langues
+
+- Le menu de sélection de la langue affiche désormais le drapeau du pays devant chaque nom de langue ; par exemple le drapeau turc devant « Türkçe ».
+- Les drapeaux sont dessinés en graphiques vectoriels intégrés plutôt qu’en emoji, afin d’apparaître de la même façon sur tous les systèmes d’exploitation et navigateurs.
+- Le menu a été légèrement élargi pour que les noms longs comme « Português (Brasil) » ne soient plus tronqués.
+
 ## 2026-12-12 — Le dépôt GitHub d'AI-SDS est désormais plus minimaliste, une section Mises à jour a été ajoutée
 
 - Le dépôt GitHub d'AI-SDS a été réparti en 2 dossiers afin de séparer les instructions et le site web. (instructions/ et site/) Travailler sur AI-SDS en devient plus confortable.

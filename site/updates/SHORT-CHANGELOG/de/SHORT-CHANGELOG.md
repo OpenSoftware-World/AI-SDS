@@ -2,6 +2,12 @@
 
 Beschreibt kurz die Verbesserungen an den AI-SDS-Anweisungen oder an der AI-SDS-Website.
 
+## 2026-12-12 — Länderflaggen im Sprachmenü hinzugefügt
+
+- Im Sprachauswahlmenü steht jetzt vor jedem Sprachnamen die Flagge des jeweiligen Landes; vor „Türkçe“ etwa die türkische Flagge.
+- Die Flaggen werden als eingebettete Vektorgrafik statt als Emoji gezeichnet, sodass sie auf jedem Betriebssystem und in jedem Browser gleich aussehen.
+- Das Menü wurde etwas verbreitert, damit lange Namen wie „Português (Brasil)“ nicht mehr abgeschnitten werden.
+
 ## 2026-12-12 — AI-SDS-GitHub-Repository minimaler gestaltet, Updates-Bereich hinzugefügt
 
 - Das AI-SDS-GitHub-Repository wurde in 2 Ordner aufgeteilt, sodass die Anweisungen und die Website getrennt sind. (instructions/ und site/) Dadurch lässt sich bequemer an AI-SDS arbeiten.
