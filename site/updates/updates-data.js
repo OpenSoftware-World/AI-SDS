@@ -4,6 +4,11 @@ window.AI_SDS_UPDATES = window.AI_SDS_UPDATES || {};
 
 window.AI_SDS_UPDATES["en"] = [
   {
+    "date": "2026-12-13",
+    "title": "Nine specialist subagents and an orchestrator",
+    "html": "<ul><li>The agent set grew from one to eleven: an <code>orchestrator</code> that plans work and delegates, the read-only <code>ask</code> agent, and nine specialists.</li><li>New subagents: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> and <code>tester</code>.</li><li>The English instruction set now carries the same agents as the Turkish one, so both languages ship eleven agent files.</li><li>The website catalog and documentation list every agent with its mode and job.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Country flags added to the language menu",
     "html": "<ul><li>The country flag is now shown before each language name in the language selection menu; the Turkish flag sits before “Türkçe”, for example.</li><li>Flags are drawn as inline vector graphics instead of emoji, so they look the same on every operating system and browser.</li><li>The menu was widened slightly so that long names such as “Português (Brasil)” are no longer truncated.</li></ul>"
@@ -46,6 +51,11 @@ window.AI_SDS_UPDATES["en"] = [
 ];
 
 window.AI_SDS_UPDATES["da"] = [
+  {
+    "date": "2026-12-13",
+    "title": "Ni specialiserede underagenter og en orchestrator",
+    "html": "<ul><li>Agentsættet voksede fra én til elleve: en <code>orchestrator</code>, der planlægger arbejdet og delegerer, den skrivebeskyttede <code>ask</code>-agent og ni specialister.</li><li>Nye underagenter: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> og <code>tester</code>.</li><li>Det engelske instruktionssæt indeholder nu de samme agenter som det tyrkiske, så begge sprog leverer elleve agentfiler.</li><li>Webstedets katalog og dokumentation viser hver agent med dens tilstand og opgave.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Landets flag tilføjet til sprogmenuen",
@@ -90,6 +100,11 @@ window.AI_SDS_UPDATES["da"] = [
 
 window.AI_SDS_UPDATES["de"] = [
   {
+    "date": "2026-12-13",
+    "title": "Neun spezialisierte Subagenten und ein orchestrator",
+    "html": "<ul><li>Das Agentenset wuchs von einem auf elf: ein <code>orchestrator</code>, der Arbeit plant und delegiert, der Nur-Lese-Agent <code>ask</code> und neun Spezialisten.</li><li>Neue Subagenten: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> und <code>tester</code>.</li><li>Das englische Anweisungsset enthält jetzt dieselben Agenten wie das türkische, sodass beide Sprachen elf Agentendateien ausliefern.</li><li>Der Website-Katalog und die Dokumentation führen jeden Agenten mit Modus und Aufgabe auf.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Länderflaggen im Sprachmenü hinzugefügt",
     "html": "<ul><li>Im Sprachauswahlmenü steht jetzt vor jedem Sprachnamen die Flagge des jeweiligen Landes; vor „Türkçe“ etwa die türkische Flagge.</li><li>Die Flaggen werden als eingebettete Vektorgrafik statt als Emoji gezeichnet, sodass sie auf jedem Betriebssystem und in jedem Browser gleich aussehen.</li><li>Das Menü wurde etwas verbreitert, damit lange Namen wie „Português (Brasil)“ nicht mehr abgeschnitten werden.</li></ul>"
@@ -132,6 +147,11 @@ window.AI_SDS_UPDATES["de"] = [
 ];
 
 window.AI_SDS_UPDATES["es"] = [
+  {
+    "date": "2026-12-13",
+    "title": "Nueve subagentes especializados y un orchestrator",
+    "html": "<ul><li>El conjunto de agentes creció de uno a once: un <code>orchestrator</code> que planifica el trabajo y delega, el agente <code>ask</code> de solo lectura y nueve especialistas.</li><li>Nuevos subagentes: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> y <code>tester</code>.</li><li>El conjunto de instrucciones en inglés ahora incluye los mismos agentes que el turco, de modo que ambos idiomas se distribuyen con once archivos de agente.</li><li>El catálogo y la documentación del sitio web enumeran cada agente con su modo y su tarea.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Banderas de países añadidas al menú de idiomas",
@@ -176,6 +196,11 @@ window.AI_SDS_UPDATES["es"] = [
 
 window.AI_SDS_UPDATES["fi"] = [
   {
+    "date": "2026-12-13",
+    "title": "Yhdeksän erikoistunutta alaagenttia ja orchestrator",
+    "html": "<ul><li>Agenttijoukko kasvoi yhdestä yhteentoista: <code>orchestrator</code>, joka suunnittelee työn ja delegoi, vain luku -<code>ask</code>-agentti ja yhdeksän asiantuntijaa.</li><li>Uudet alaagentit: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> ja <code>tester</code>.</li><li>Englanninkielinen ohjekokoelma sisältää nyt samat agentit kuin turkinkielinen, joten molemmat kielet toimittavat yksitoista agenttitiedostoa.</li><li>Verkkosivuston luettelo ja dokumentaatio listaavat jokaisen agentin tilan ja tehtävän.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Maiden liput lisätty kielivalikkoon",
     "html": "<ul><li>Kielivalintavalikossa näkyy nyt maan lippu ennen jokaista kielen nimeä, esimerkiksi Turkin lippu ennen nimeä ”Türkçe”.</li><li>Liput piirretään upotettuna vektorigrafiikkana emojin sijaan, joten ne näyttävät samalta kaikissa käyttöjärjestelmissä ja selaimissa.</li><li>Valikkoa levennettiin hieman, jotta pitkät nimet kuten ”Português (Brasil)” eivät enää katkea.</li></ul>"
@@ -218,6 +243,11 @@ window.AI_SDS_UPDATES["fi"] = [
 ];
 
 window.AI_SDS_UPDATES["fr"] = [
+  {
+    "date": "2026-12-13",
+    "title": "Neuf sous-agents spécialisés et un orchestrator",
+    "html": "<ul><li>L&#x27;ensemble d&#x27;agents est passé d&#x27;un à onze : un <code>orchestrator</code> qui planifie le travail et délègue, l&#x27;agent <code>ask</code> en lecture seule et neuf spécialistes.</li><li>Nouveaux sous-agents : <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> et <code>tester</code>.</li><li>L&#x27;ensemble d&#x27;instructions en anglais contient désormais les mêmes agents que le turc ; les deux langues livrent donc onze fichiers d&#x27;agent.</li><li>Le catalogue et la documentation du site web listent chaque agent avec son mode et sa tâche.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Drapeaux des pays ajoutés au menu des langues",
@@ -262,6 +292,11 @@ window.AI_SDS_UPDATES["fr"] = [
 
 window.AI_SDS_UPDATES["ga"] = [
   {
+    "date": "2026-12-13",
+    "title": "Naoi bhfo-ghníomhaire speisialaithe agus orchestrator",
+    "html": "<ul><li>D&#x27;fhás an tsraith ghníomhairí ó aon cheann amháin go dtí aon cheann déag: <code>orchestrator</code> a phleanálann an obair agus a tharmligeann, an gníomhaire <code>ask</code> inléite amháin agus naoi speisialtóir.</li><li>Fo-ghníomhairí nua: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> agus <code>tester</code>.</li><li>Tá na gníomhairí céanna anois sa tsraith treoracha Béarla agus atá sa tsraith Tuircise, mar sin seoltar aon chomhad gníomhaire dhéag sa dá theanga.</li><li>Liostaíonn catalóg agus doiciméadú an láithreáin gach gníomhaire lena mhód agus lena thasc.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Cuireadh bratacha tíortha leis an roghchlár teanga",
     "html": "<ul><li>Taispeántar bratach na tíre anois roimh gach ainm teanga sa roghchlár roghnúcháin teanga; mar shampla, bratach na Tuirce roimh “Türkçe”.</li><li>Tarraingítear na bratacha mar ghrafaic veicteoireach inlíne in ionad emoji, ionas go bhfeicfear mar an gcéanna iad ar gach córas oibriúcháin agus brabhsálaí.</li><li>Leathnaíodh an roghchlár beagán ionas nach ndéantar ainmneacha fada ar nós “Português (Brasil)” a ghearradh as a chéile a thuilleadh.</li></ul>"
@@ -304,6 +339,11 @@ window.AI_SDS_UPDATES["ga"] = [
 ];
 
 window.AI_SDS_UPDATES["it"] = [
+  {
+    "date": "2026-12-13",
+    "title": "Nove subagenti specializzati e un orchestrator",
+    "html": "<ul><li>L&#x27;insieme degli agenti è passato da uno a undici: un <code>orchestrator</code> che pianifica il lavoro e delega, l&#x27;agente <code>ask</code> in sola lettura e nove specialisti.</li><li>Nuovi subagenti: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> e <code>tester</code>.</li><li>Il set di istruzioni inglese ora contiene gli stessi agenti di quello turco, quindi entrambe le lingue distribuiscono undici file di agente.</li><li>Il catalogo del sito e la documentazione elencano ogni agente con la sua modalità e il suo compito.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Aggiunte le bandiere dei paesi al menu delle lingue",
@@ -348,6 +388,11 @@ window.AI_SDS_UPDATES["it"] = [
 
 window.AI_SDS_UPDATES["ja"] = [
   {
+    "date": "2026-12-13",
+    "title": "9つの専門サブエージェントとオーケストレーター",
+    "html": "<ul><li>エージェント構成は1つから11に増えました。作業を計画して委任する <code>orchestrator</code>、読み取り専用の <code>ask</code> エージェント、そして9つの専門家です。</li><li>新しいサブエージェント：<code>debugger</code>、<code>designer</code>、<code>developer</code>、<code>documenter</code>、<code>release-engineer</code>、<code>researcher</code>、<code>reviewer</code>、<code>security-auditor</code>、<code>tester</code>。</li><li>英語の指示セットもトルコ語と同じエージェントを備えたため、両言語で11のエージェントファイルが提供されます。</li><li>ウェブサイトのカタログとドキュメントに、各エージェントのモードと役割が掲載されました。</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "言語メニューに国旗を追加",
     "html": "<ul><li>言語選択メニューで、各言語名の前にその国の旗が表示されるようになりました。たとえば「Türkçe」の前にはトルコの旗が付きます。</li><li>旗は絵文字ではなくインラインのベクター画像として描画されるため、どの OS やブラウザでも同じ見た目になります。</li><li>「Português (Brasil)」のような長い名前が切れないよう、メニューの幅を少し広げました。</li></ul>"
@@ -390,6 +435,11 @@ window.AI_SDS_UPDATES["ja"] = [
 ];
 
 window.AI_SDS_UPDATES["ko"] = [
+  {
+    "date": "2026-12-13",
+    "title": "아홉 개의 전문 서브에이전트와 오케스트레이터",
+    "html": "<ul><li>에이전트 구성이 하나에서 열하나로 늘었습니다. 작업을 계획하고 위임하는 <code>orchestrator</code>, 읽기 전용 <code>ask</code> 에이전트, 그리고 아홉 명의 전문가입니다.</li><li>새로운 서브에이전트: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code>, <code>tester</code>.</li><li>영어 지침 세트도 이제 터키어와 동일한 에이전트를 갖추어 두 언어 모두 열한 개의 에이전트 파일을 제공합니다.</li><li>웹사이트 카탈로그와 문서에 모든 에이전트의 모드와 역할이 나열됩니다.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "언어 메뉴에 국가 국기 추가",
@@ -434,6 +484,11 @@ window.AI_SDS_UPDATES["ko"] = [
 
 window.AI_SDS_UPDATES["nb"] = [
   {
+    "date": "2026-12-13",
+    "title": "Ni spesialiserte subagenter og en orchestrator",
+    "html": "<ul><li>Agentsettet vokste fra én til elleve: en <code>orchestrator</code> som planlegger arbeid og delegerer, den skrivebeskyttede <code>ask</code>-agenten og ni spesialister.</li><li>Nye subagenter: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> og <code>tester</code>.</li><li>Det engelske instruksjonssettet har nå de samme agentene som det tyrkiske, slik at begge språk leverer elleve agentfiler.</li><li>Nettstedets katalog og dokumentasjon viser hver agent med modus og oppgave.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Nasjonalflagg lagt til i språkmenyen",
     "html": "<ul><li>I språkvelgermenyen vises nå landets flagg foran hvert språknavn, for eksempel det tyrkiske flagget foran «Türkçe».</li><li>Flaggene tegnes som innebygd vektorgrafikk i stedet for emoji, slik at de ser like ut på alle operativsystemer og nettlesere.</li><li>Menyen ble gjort litt bredere slik at lange navn som «Português (Brasil)» ikke lenger blir kuttet.</li></ul>"
@@ -476,6 +531,11 @@ window.AI_SDS_UPDATES["nb"] = [
 ];
 
 window.AI_SDS_UPDATES["nl"] = [
+  {
+    "date": "2026-12-13",
+    "title": "Negen gespecialiseerde subagents en een orchestrator",
+    "html": "<ul><li>De agentset groeide van één naar elf: een <code>orchestrator</code> die het werk plant en delegeert, de alleen-lezen <code>ask</code>-agent en negen specialisten.</li><li>Nieuwe subagents: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> en <code>tester</code>.</li><li>De Engelse instructieset bevat nu dezelfde agents als de Turkse, dus beide talen leveren elf agentbestanden.</li><li>De catalogus van de website en de documentatie vermelden elke agent met zijn modus en taak.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Landsvlaggen toegevoegd aan het taalkeuzemenu",
@@ -520,6 +580,11 @@ window.AI_SDS_UPDATES["nl"] = [
 
 window.AI_SDS_UPDATES["pt"] = [
   {
+    "date": "2026-12-13",
+    "title": "Nove subagentes especializados e um orchestrator",
+    "html": "<ul><li>O conjunto de agentes cresceu de um para onze: um <code>orchestrator</code> que planeia o trabalho e delega, o agente <code>ask</code> só de leitura e nove especialistas.</li><li>Novos subagentes: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> e <code>tester</code>.</li><li>O conjunto de instruções em inglês tem agora os mesmos agentes que o turco, pelo que ambos os idiomas incluem onze ficheiros de agente.</li><li>O catálogo e a documentação do site listam cada agente com o seu modo e função.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Bandeiras dos países adicionadas ao menu de idiomas",
     "html": "<ul><li>O menu de seleção de idioma mostra agora a bandeira do país antes de cada nome de idioma; por exemplo, a bandeira turca antes de «Türkçe».</li><li>As bandeiras são desenhadas como gráficos vetoriais incorporados em vez de emoji, para que fiquem iguais em todos os sistemas operativos e navegadores.</li><li>O menu foi ligeiramente alargado para que nomes longos como «Português (Brasil)» deixem de ser cortados.</li></ul>"
@@ -562,6 +627,11 @@ window.AI_SDS_UPDATES["pt"] = [
 ];
 
 window.AI_SDS_UPDATES["pt-BR"] = [
+  {
+    "date": "2026-12-13",
+    "title": "Nove subagentes especializados e um orchestrator",
+    "html": "<ul><li>O conjunto de agentes cresceu de um para onze: um <code>orchestrator</code> que planeja o trabalho e delega, o agente <code>ask</code> somente leitura e nove especialistas.</li><li>Novos subagentes: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> e <code>tester</code>.</li><li>O conjunto de instruções em inglês agora tem os mesmos agentes que o turco, então os dois idiomas incluem onze arquivos de agente.</li><li>O catálogo e a documentação do site listam cada agente com seu modo e função.</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "Bandeiras dos países adicionadas ao menu de idiomas",
@@ -606,6 +676,11 @@ window.AI_SDS_UPDATES["pt-BR"] = [
 
 window.AI_SDS_UPDATES["sv"] = [
   {
+    "date": "2026-12-13",
+    "title": "Nio specialiserade subagenter och en orchestrator",
+    "html": "<ul><li>Agentuppsättningen växte från en till elva: en <code>orchestrator</code> som planerar arbetet och delegerar, den skrivskyddade agenten <code>ask</code> och nio specialister.</li><li>Nya subagenter: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> och <code>tester</code>.</li><li>Den engelska instruktionsuppsättningen innehåller nu samma agenter som den turkiska, så båda språken levererar elva agentfiler.</li><li>Webbplatsens katalog och dokumentationen listar varje agent med dess läge och uppgift.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Landsflaggor har lagts till i språkmenyn",
     "html": "<ul><li>I språkvalsmenyn visas nu landets flagga före varje språknamn, till exempel den turkiska flaggan före ”Türkçe”.</li><li>Flaggorna ritas som inbäddad vektorgrafik i stället för emoji, så att de ser likadana ut på alla operativsystem och webbläsare.</li><li>Menyn gjordes något bredare så att långa namn som ”Português (Brasil)” inte längre klipps av.</li></ul>"
@@ -649,6 +724,11 @@ window.AI_SDS_UPDATES["sv"] = [
 
 window.AI_SDS_UPDATES["tr"] = [
   {
+    "date": "2026-12-13",
+    "title": "Dokuz uzman alt ajan ve bir orkestratör",
+    "html": "<ul><li>Ajan seti birden ona çıktı: işi planlayıp dağıtan <code>orchestrator</code>, salt-okunur <code>ask</code> ajanı ve dokuz uzman.</li><li>Yeni alt ajanlar: <code>debugger</code>, <code>designer</code>, <code>developer</code>, <code>documenter</code>, <code>release-engineer</code>, <code>researcher</code>, <code>reviewer</code>, <code>security-auditor</code> ve <code>tester</code>.</li><li>İngilizce talimat seti artık Türkçeyle aynı ajanları taşıyor; iki dilde de on bir ajan dosyası yer alıyor.</li><li>Web sitesi kataloğu ve dokümantasyonu her ajanı modu ve göreviyle listeliyor.</li></ul>"
+  },
+  {
     "date": "2026-12-12",
     "title": "Dil menüsüne ülke bayrakları eklendi",
     "html": "<ul><li>Dil seçim menüsünde artık her dil adının önünde o ülkenin bayrağı görünüyor; örneğin “Türkçe”nin önünde Türk bayrağı yer alıyor.</li><li>Bayraklar emoji yerine satır içi vektör grafik olarak çiziliyor, böylece her işletim sistemi ve tarayıcıda aynı görünüyor.</li><li>Uzun dil adları kesilmesin diye menü biraz genişletildi; “Português (Brasil)” gibi adlar artık tam görünüyor.</li></ul>"
@@ -691,6 +771,11 @@ window.AI_SDS_UPDATES["tr"] = [
 ];
 
 window.AI_SDS_UPDATES["zh-CN"] = [
+  {
+    "date": "2026-12-13",
+    "title": "九个专业子智能体与一个 orchestrator",
+    "html": "<ul><li>智能体数量从一增加到十一个：负责规划并委派工作的 <code>orchestrator</code>、只读的 <code>ask</code> 智能体，以及九位专家。</li><li>新增子智能体：<code>debugger</code>、<code>designer</code>、<code>developer</code>、<code>documenter</code>、<code>release-engineer</code>、<code>researcher</code>、<code>reviewer</code>、<code>security-auditor</code> 和 <code>tester</code>。</li><li>英文说明集现在与土耳其语拥有相同的智能体，因此两种语言都提供十一个智能体文件。</li><li>网站目录和文档列出了每个智能体的模式与职责。</li></ul>"
+  },
   {
     "date": "2026-12-12",
     "title": "语言菜单新增国家旗帜",

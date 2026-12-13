@@ -2,6 +2,13 @@
 
 Beschrijft kort de verbeteringen aan de AI-SDS-instructies of aan de AI-SDS-website.
 
+## 2026-12-13 — Negen gespecialiseerde subagents en een orchestrator
+
+- De agentset groeide van één naar elf: een `orchestrator` die het werk plant en delegeert, de alleen-lezen `ask`-agent en negen specialisten.
+- Nieuwe subagents: `debugger`, `designer`, `developer`, `documenter`, `release-engineer`, `researcher`, `reviewer`, `security-auditor` en `tester`.
+- De Engelse instructieset bevat nu dezelfde agents als de Turkse, dus beide talen leveren elf agentbestanden.
+- De catalogus van de website en de documentatie vermelden elke agent met zijn modus en taak.
+
 ## 2026-12-12 — Landsvlaggen toegevoegd aan het taalkeuzemenu
 
 - In het taalkeuzemenu staat nu de vlag van het land vóór elke taalnaam, bijvoorbeeld de Turkse vlag vóór ‘Türkçe’.

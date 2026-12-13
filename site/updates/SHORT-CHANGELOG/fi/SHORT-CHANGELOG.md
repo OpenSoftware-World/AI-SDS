@@ -2,6 +2,13 @@
 
 Kuvaa lyhyesti AI-SDS-ohjeisiin tai AI-SDS-verkkosivustoon tehdyt parannukset.
 
+## 2026-12-13 — Yhdeksän erikoistunutta alaagenttia ja orchestrator
+
+- Agenttijoukko kasvoi yhdestä yhteentoista: `orchestrator`, joka suunnittelee työn ja delegoi, vain luku -`ask`-agentti ja yhdeksän asiantuntijaa.
+- Uudet alaagentit: `debugger`, `designer`, `developer`, `documenter`, `release-engineer`, `researcher`, `reviewer`, `security-auditor` ja `tester`.
+- Englanninkielinen ohjekokoelma sisältää nyt samat agentit kuin turkinkielinen, joten molemmat kielet toimittavat yksitoista agenttitiedostoa.
+- Verkkosivuston luettelo ja dokumentaatio listaavat jokaisen agentin tilan ja tehtävän.
+
 ## 2026-12-12 — Maiden liput lisätty kielivalikkoon
 
 - Kielivalintavalikossa näkyy nyt maan lippu ennen jokaista kielen nimeä, esimerkiksi Turkin lippu ennen nimeä ”Türkçe”.

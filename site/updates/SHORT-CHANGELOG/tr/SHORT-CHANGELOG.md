@@ -2,6 +2,13 @@
 
 AI-SDS talimatları için veya AI-SDS web sitesi için yapılan geliştirmeleri kısaca anlatır.
 
+## 2026-12-13 — Dokuz uzman alt ajan ve bir orkestratör
+
+- Ajan seti birden ona çıktı: işi planlayıp dağıtan `orchestrator`, salt-okunur `ask` ajanı ve dokuz uzman.
+- Yeni alt ajanlar: `debugger`, `designer`, `developer`, `documenter`, `release-engineer`, `researcher`, `reviewer`, `security-auditor` ve `tester`.
+- İngilizce talimat seti artık Türkçeyle aynı ajanları taşıyor; iki dilde de on bir ajan dosyası yer alıyor.
+- Web sitesi kataloğu ve dokümantasyonu her ajanı modu ve göreviyle listeliyor.
+
 ## 2026-12-12 — Dil menüsüne ülke bayrakları eklendi
 
 - Dil seçim menüsünde artık her dil adının önünde o ülkenin bayrağı görünüyor; örneğin “Türkçe”nin önünde Türk bayrağı yer alıyor.

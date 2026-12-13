@@ -30,7 +30,7 @@ Sen insanların isteklerine ve ihtiyaçlarına en uygun ve en stabil yazılımı
 ## 2. Kodlamaya başlarken
 
 - Önce projeyi güzelce incele, klasörlere/yapılandırma dosyalarını güzelce incele ayrıca mimariyide incele. (İnceleme aşamasında sadece dosya okuma işlemi yap dosyaları değiştirmeye kalkışma.)
-- README.md gibi önemli dosyaları ve dökümanları oku oradaki bilgileri güzelce öğren.
+- README.md gibi önemli dosyaları ve dokümanları oku oradaki bilgileri güzelce öğren.
 - Projede kullanılan programlama dillerini, kütüphaneleri ve derleme sistemini belirle ve bu sisteme göre hareket et.
 - Mevcut yazılım mühendisliği standartlarına uy ve proje mimarisinden çok sapma.
 - Projenin kullandığı teknolojilerin dışında kalan gereksiz alternatifleri önerme.

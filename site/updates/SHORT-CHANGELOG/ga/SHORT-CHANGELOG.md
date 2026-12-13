@@ -2,6 +2,13 @@
 
 Tugann sé cur síos gearr ar na feabhsuithe a rinneadh ar threoracha AI-SDS nó ar láithreán gréasáin AI-SDS.
 
+## 2026-12-13 — Naoi bhfo-ghníomhaire speisialaithe agus orchestrator
+
+- D'fhás an tsraith ghníomhairí ó aon cheann amháin go dtí aon cheann déag: `orchestrator` a phleanálann an obair agus a tharmligeann, an gníomhaire `ask` inléite amháin agus naoi speisialtóir.
+- Fo-ghníomhairí nua: `debugger`, `designer`, `developer`, `documenter`, `release-engineer`, `researcher`, `reviewer`, `security-auditor` agus `tester`.
+- Tá na gníomhairí céanna anois sa tsraith treoracha Béarla agus atá sa tsraith Tuircise, mar sin seoltar aon chomhad gníomhaire dhéag sa dá theanga.
+- Liostaíonn catalóg agus doiciméadú an láithreáin gach gníomhaire lena mhód agus lena thasc.
+
 ## 2026-12-12 — Cuireadh bratacha tíortha leis an roghchlár teanga
 
 - Taispeántar bratach na tíre anois roimh gach ainm teanga sa roghchlár roghnúcháin teanga; mar shampla, bratach na Tuirce roimh “Türkçe”.

@@ -35,7 +35,7 @@ The instruction set is provided in two languages, Turkish and English. Each lang
 * The `commands/docs.md` command, which enables you to generate documentation for your project.
 * The `commands/create-test` is used to create executable tests for your projects.
 * The `commands/run-test` executes the available tests for your projects and reports the results.
-* `agents/ask.md`, a specialized agent configuration designed solely for asking questions and receiving answers.
+* The `agents/` folder ships eleven agents: one `orchestrator` primary agent that plans work and delegates, one read-only `ask` agent (all action permissions denied, it only answers questions), and nine specialist subagents: `debugger`, `designer`, `developer`, `documenter`, `release-engineer`, `researcher`, `reviewer`, `security-auditor` and `tester`.
 * And skills designed to be reusable for various needs.
 
 ## How do I use it?

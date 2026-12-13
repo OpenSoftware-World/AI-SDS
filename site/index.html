@@ -148,8 +148,8 @@
             <dd>12</dd>
           </div>
           <div class="stat">
-            <dt data-i18n="hero.stat4.label">Read-only agent</dt>
-            <dd>1</dd>
+            <dt data-i18n="hero.stat4.label">Specialized agents</dt>
+            <dd>11</dd>
           </div>
         </dl>
       </div>
@@ -299,11 +299,24 @@
 
           <article class="card span-4 reveal">
             <div class="card-top">
-              <span class="tag" data-i18n="content.agent.tag">04 · Agent</span>
-              <span class="card-meta">ask</span>
+              <span class="tag" data-i18n="content.team.tag">04 · Agents</span>
+              <span class="card-meta">11</span>
             </div>
-            <h3 data-i18n="content.agent.title">Read-only Q&amp;A</h3>
-            <p data-i18n="content.agent.text">An agent designed only for asking questions and getting answers. All action permissions are disabled; it writes no files and runs no commands.</p>
+            <h3 data-i18n="content.team.title">Eleven agents, one workflow</h3>
+            <p data-i18n="content.team.text">An orchestrator plans the work and hands each task to the right specialist; ask answers questions without touching anything.</p>
+            <ul class="pill-list">
+              <li>orchestrator</li>
+              <li>ask</li>
+              <li>debugger</li>
+              <li>designer</li>
+              <li>developer</li>
+              <li>documenter</li>
+              <li>release-engineer</li>
+              <li>researcher</li>
+              <li>reviewer</li>
+              <li>security-auditor</li>
+              <li>tester</li>
+            </ul>
           </article>
 
           <article class="card span-4 card-lang reveal">
@@ -394,7 +407,7 @@
           <div class="tablist" role="tablist" aria-label="Catalog categories" data-i18n-attr="aria-label:catalog.tabsLabel">
             <button class="tab is-active" id="tab-commands" role="tab" aria-selected="true" aria-controls="panel-commands" type="button" data-i18n="catalog.tab.commands">Commands</button>
             <button class="tab" id="tab-skills" role="tab" aria-selected="false" aria-controls="panel-skills" type="button" tabindex="-1" data-i18n="catalog.tab.skills">Skills</button>
-            <button class="tab" id="tab-agent" role="tab" aria-selected="false" aria-controls="panel-agent" type="button" tabindex="-1" data-i18n="catalog.tab.agent">Agent</button>
+            <button class="tab" id="tab-agent" role="tab" aria-selected="false" aria-controls="panel-agent" type="button" tabindex="-1" data-i18n="catalog.tab.agent">Agents</button>
           </div>
 
           <div class="tabpanel is-active" id="panel-commands" role="tabpanel" aria-labelledby="tab-commands">
@@ -472,17 +485,28 @@
           </div>
 
           <div class="tabpanel" id="panel-agent" role="tabpanel" aria-labelledby="tab-agent" hidden>
-            <div class="agent-panel">
-              <div class="agent-icon" aria-hidden="true">?</div>
-              <div>
-                <h3><code>ask</code> — <span data-i18n="catalog.agent.title">read-only Q&amp;A agent</span></h3>
-                <p data-i18n="catalog.agent.text">Used only when you want to ask a question and get an answer. All action permissions are denied; it cannot invoke skills or custom commands, modify files or run commands. It takes care not to give definitive information on sensitive topics such as health.</p>
-                <ul class="chips">
-                  <li data-i18n="catalog.agent.c1">File writing disabled</li>
-                  <li data-i18n="catalog.agent.c2">Command execution disabled</li>
-                  <li data-i18n="catalog.agent.c3">Question → answer only</li>
-                </ul>
-              </div>
+            <p class="agent-group-label"><span data-i18n="catalog.agents.primary">Primary agents</span></p>
+            <div class="catalog-grid">
+              <article class="catalog-card">
+                <div class="catalog-head"><code>orchestrator</code></div>
+                <p data-i18n="catalog.agents.orchestrator">Plans the task, chooses the right subagent and reviews every result.</p>
+              </article>
+              <article class="catalog-card">
+                <div class="catalog-head"><code>ask</code></div>
+                <p data-i18n="catalog.agents.ask">Read-only Q&amp;A; all action permissions are denied, so it cannot write files or run commands.</p>
+              </article>
+            </div>
+            <p class="agent-group-label"><span data-i18n="catalog.agents.sub">Subagents</span></p>
+            <div class="catalog-grid catalog-grid-3">
+              <article class="catalog-card"><div class="catalog-head"><code>debugger</code></div><p data-i18n="catalog.agents.debugger">Reproduces the bug, checks syntax and fixes only the failing part.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>designer</code></div><p data-i18n="catalog.agents.designer">Prepares a usable UI/UX prototype before development starts.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>developer</code></div><p data-i18n="catalog.agents.developer">Writes the code, follows AGENTS.md and reports what changed.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>documenter</code></div><p data-i18n="catalog.agents.documenter">Inspects the project and writes documentation users can follow.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>release-engineer</code></div><p data-i18n="catalog.agents.releaseEngineer">Packages the finished project and prepares it for end users.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>researcher</code></div><p data-i18n="catalog.agents.researcher">Collects technical research before the project starts and saves it to RESEARCH-RESULT.md.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>reviewer</code></div><p data-i18n="catalog.agents.reviewer">Reviews the finished project with the check-management and review-docs skills.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>security-auditor</code></div><p data-i18n="catalog.agents.securityAuditor">Audits for vulnerabilities, proves them without harming the system and fixes them.</p></article>
+              <article class="catalog-card"><div class="catalog-head"><code>tester</code></div><p data-i18n="catalog.agents.tester">Tests the parts that matter and reports the real results.</p></article>
             </div>
           </div>
         </div>
@@ -558,7 +582,7 @@ ls ~/.config/opencode/</code></pre>
             <ul class="path-list">
               <li><code>AGENTS.md</code><span data-i18n="install.where.agents">Global rules</span></li>
               <li><code>commands/</code><span data-i18n="install.where.commands">/review, /docs, /create-test, /run-test</span></li>
-              <li><code>agents/</code><span data-i18n="install.where.agentsDir">the ask agent</span></li>
+              <li><code>agents/</code><span data-i18n="install.where.agentsDir">orchestrator, ask and 9 subagents</span></li>
               <li><code>skills/</code><span data-i18n="install.where.skills">12 reusable skills</span></li>
               <li><code>instructions/tr/ · instructions/en/</code><span data-i18n="install.where.langs">Language folders</span></li>
             </ul>
@@ -626,7 +650,7 @@ ls ~/.config/opencode/</code></pre>
           </details>
           <details class="faq">
             <summary><span data-i18n="faq.q2">Which tools does it work with?</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <p data-i18n="faq.a2">The repository contains an AGENTS.md, commands, an agent and a skill structure prepared for opencode. It has currently been tested only on opencode. To use it with other tools you must adapt the file structure.</p>
+            <p data-i18n="faq.a2">The repository contains an AGENTS.md, commands, eleven agents and a skill structure prepared for opencode. It has currently been tested only on opencode. To use it with other tools you must adapt the file structure.</p>
           </details>
           <details class="faq">
             <summary><span data-i18n="faq.q3">Is it free?</span><span class="faq-icon" aria-hidden="true"></span></summary>

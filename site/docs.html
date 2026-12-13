@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Documentation — AI-SDS</title>
-  <meta name="description" content="AI-SDS installation, AGENTS.md rules, the ask agent, custom commands, skills and usage examples.">
+  <meta name="description" content="AI-SDS installation, AGENTS.md rules, the eleven agents, custom commands, skills and usage examples.">
   <meta name="theme-color" content="#f6f6f4">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://opensoftware-world.com/AI-SDS/docs.html">
@@ -13,12 +13,12 @@
   <meta property="og:site_name" content="AI-SDS">
   <meta property="og:url" content="https://opensoftware-world.com/AI-SDS/docs.html">
   <meta property="og:title" content="Documentation — AI-SDS">
-  <meta property="og:description" content="AI-SDS installation, AGENTS.md rules, the ask agent, custom commands, skills and usage examples.">
+  <meta property="og:description" content="AI-SDS installation, AGENTS.md rules, the eleven agents, custom commands, skills and usage examples.">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Documentation — AI-SDS">
-  <meta name="twitter:description" content="AI-SDS installation, AGENTS.md rules, the ask agent, custom commands, skills and usage examples.">
+  <meta name="twitter:description" content="AI-SDS installation, AGENTS.md rules, the eleven agents, custom commands, skills and usage examples.">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"TechArticle","headline":"AI-SDS Documentation","description":"AI-SDS installation, AGENTS.md rules, the ask agent, custom commands, skills and usage examples.","url":"https://opensoftware-world.com/AI-SDS/docs.html","inLanguage":"tr","author":{"@type":"Organization","name":"OpenSoftware-World"},"publisher":{"@type":"Organization","name":"AI-SDS","url":"https://opensoftware-world.com/AI-SDS/"}}
+  {"@context":"https://schema.org","@type":"TechArticle","headline":"AI-SDS Documentation","description":"AI-SDS installation, AGENTS.md rules, the eleven agents, custom commands, skills and usage examples.","url":"https://opensoftware-world.com/AI-SDS/docs.html","inLanguage":"tr","author":{"@type":"Organization","name":"OpenSoftware-World"},"publisher":{"@type":"Organization","name":"AI-SDS","url":"https://opensoftware-world.com/AI-SDS/"}}
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f6f4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -103,8 +103,8 @@
           <a href="#genel-bakis" data-i18n="docs.toc.overview">Overview</a>
           <a href="#gereksinimler" data-i18n="docs.toc.requirements">Requirements</a>
           <a href="#kurulum" data-i18n="docs.toc.install">Installation</a>
-          <a href="#agents-md" data-i18n="docs.toc.agents">AGENTS.md</a>
-          <a href="#agent-ask" data-i18n="docs.toc.ask">ask agent</a>
+          <a href="#agents-md" data-i18n="docs.toc.agentsMd">AGENTS.md</a>
+          <a href="#ajanlar" data-i18n="docs.toc.agents">Agents</a>
           <a href="#komutlar" data-i18n="docs.toc.commands">Commands</a>
           <a href="#skills" data-i18n="docs.toc.skills">Skills</a>
           <a href="#kullanim" data-i18n="docs.toc.usage">Usage examples</a>
@@ -127,7 +127,7 @@
           <ul>
             <li data-i18n-html="docs.overview.part1"><code>AGENTS.md</code> — an 11-section systematic rule set for coding agents.</li>
             <li data-i18n-html="docs.overview.part2"><code>commands/</code> — four custom commands that reduce repeated work to a single call.</li>
-            <li data-i18n-html="docs.overview.part3"><code>agents/</code> — a read-only <code>ask</code> agent designed only for Q&A.</li>
+            <li data-i18n-html="docs.overview.part3"><code>agents/</code> — an orchestrator, a read-only <code>ask</code> agent and nine specialist subagents.</li>
             <li data-i18n-html="docs.overview.part4"><code>skills/</code> — twelve reusable skills invoked when needed.</li>
           </ul>
         </section>
@@ -203,16 +203,31 @@ ls ~/.config/opencode/skills/</code></pre>
           </div>
         </section>
 
-        <section id="agent-ask">
-          <p class="section-index"><span>05</span> <span data-i18n="docs.ask.eyebrow">Agent</span></p>
-          <h2 data-i18n="docs.ask.title">ask — read-only Q&amp;A</h2>
-          <p data-i18n="docs.ask.p1">A primary agent used only when you want to ask a question and get an answer. All action permissions are denied in its configuration, so it does not modify files or run commands.</p>
-          <ul>
-            <li data-i18n="docs.ask.l1">It cannot use skills or custom commands.</li>
-            <li data-i18n="docs.ask.l2">It avoids uncomfortable topics.</li>
-            <li data-i18n="docs.ask.l3">It does not give definitive information on health topics.</li>
-          </ul>
-          <p data-i18n="docs.ask.p2">Choosing this agent when you only want to understand a topic, rather than make changes to code, prevents accidental file modifications.</p>
+        <section id="ajanlar">
+          <p class="section-index"><span>05</span> <span data-i18n="docs.agentsSection.eyebrow">Agents</span></p>
+          <h2 data-i18n="docs.agentsSection.title">Eleven agents, each with one job</h2>
+          <p data-i18n="docs.agentsSection.p1">Primary agents are the ones you talk to; subagents are specialists the orchestrator calls. Every agent file declares its own permissions.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th data-i18n="docs.agentsSection.th1">Agent</th><th data-i18n="docs.agentsSection.th2">Mode</th><th data-i18n="docs.agentsSection.th3">What does it do?</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>orchestrator</code></td><td>primary</td><td data-i18n="docs.agentsSection.orchestrator">Plans the task, picks the right subagent, checks every result and reports back honestly.</td></tr>
+                <tr><td><code>ask</code></td><td>primary</td><td data-i18n="docs.agentsSection.ask">Question → answer only; every action permission is denied.</td></tr>
+                <tr><td><code>debugger</code></td><td>subagent</td><td data-i18n="docs.agentsSection.debugger">Reproduces the error, checks syntax and fixes only the failing part.</td></tr>
+                <tr><td><code>designer</code></td><td>subagent</td><td data-i18n="docs.agentsSection.designer">Prepares a usable UI/UX prototype before development starts.</td></tr>
+                <tr><td><code>developer</code></td><td>subagent</td><td data-i18n="docs.agentsSection.developer">Writes the code, follows AGENTS.md and reports what changed.</td></tr>
+                <tr><td><code>documenter</code></td><td>subagent</td><td data-i18n="docs.agentsSection.documenter">Inspects the project and writes documentation users can follow.</td></tr>
+                <tr><td><code>release-engineer</code></td><td>subagent</td><td data-i18n="docs.agentsSection.releaseEngineer">Builds and packages the finished project for end users.</td></tr>
+                <tr><td><code>researcher</code></td><td>subagent</td><td data-i18n="docs.agentsSection.researcher">Collects technical research beforehand and saves it to RESEARCH-RESULT.md.</td></tr>
+                <tr><td><code>reviewer</code></td><td>subagent</td><td data-i18n="docs.agentsSection.reviewer">Reviews the finished project with the check-management and review-docs skills.</td></tr>
+                <tr><td><code>security-auditor</code></td><td>subagent</td><td data-i18n="docs.agentsSection.securityAuditor">Audits for vulnerabilities, proves them without harming the system and fixes them.</td></tr>
+                <tr><td><code>tester</code></td><td>subagent</td><td data-i18n="docs.agentsSection.tester">Tests the parts that matter and reports the real results.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p data-i18n="docs.agentsSection.p2">Agents are markdown files in the agents/ folder. Copy the ones you need into ~/.config/opencode/agents/; the orchestrator may delegate to subagents but cannot edit files or run shell commands.</p>
         </section>
 
         <section id="komutlar">

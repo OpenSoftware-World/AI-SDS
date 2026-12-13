@@ -2,6 +2,13 @@
 
 Briefly describes the improvements made to the AI-SDS instructions or to the AI-SDS website.
 
+## 2026-12-13 — Nine specialist subagents and an orchestrator
+
+- The agent set grew from one to eleven: an `orchestrator` that plans work and delegates, the read-only `ask` agent, and nine specialists.
+- New subagents: `debugger`, `designer`, `developer`, `documenter`, `release-engineer`, `researcher`, `reviewer`, `security-auditor` and `tester`.
+- The English instruction set now carries the same agents as the Turkish one, so both languages ship eleven agent files.
+- The website catalog and documentation list every agent with its mode and job.
+
 ## 2026-12-12 — Country flags added to the language menu
 
 - The country flag is now shown before each language name in the language selection menu; the Turkish flag sits before “Türkçe”, for example.

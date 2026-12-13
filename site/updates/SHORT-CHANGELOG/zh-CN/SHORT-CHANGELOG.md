@@ -2,6 +2,13 @@
 
 简要说明对 AI-SDS 说明或 AI-SDS 网站所做的改进。
 
+## 2026-12-13 — 九个专业子智能体与一个 orchestrator
+
+- 智能体数量从一增加到十一个：负责规划并委派工作的 `orchestrator`、只读的 `ask` 智能体，以及九位专家。
+- 新增子智能体：`debugger`、`designer`、`developer`、`documenter`、`release-engineer`、`researcher`、`reviewer`、`security-auditor` 和 `tester`。
+- 英文说明集现在与土耳其语拥有相同的智能体，因此两种语言都提供十一个智能体文件。
+- 网站目录和文档列出了每个智能体的模式与职责。
+
 ## 2026-12-12 — 语言菜单新增国家旗帜
 
 - 语言选择菜单中，每个语言名称前现在会显示对应国家的国旗，例如「Türkçe」前显示土耳其国旗。
