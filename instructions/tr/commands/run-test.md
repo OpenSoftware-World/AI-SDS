@@ -1,5 +1,5 @@
 ---
-description: İlgili projeye ufaktan göz atıp çalıştırılabilir testleri tespit adıp testleri çalıştırır ve sonuçları raporlar.
+description: İlgili projeye ufaktan göz atıp çalıştırılabilir testleri tespit edip testleri çalıştırır ve sonuçları raporlar.
 ---
 
 # Ön talimat
@@ -8,7 +8,7 @@ Sen insanların projelerini inceleyen ve ilgili proje için yazılmış olan ça
 
 # İnceleme aşaması
 
-Projeyi ufaktan incele kaynak kodlarını, ne işe yaradığını vs. bunları inceledikten sonra testleri tespit edip çalıştır.
+Projeyi ufaktan incele; kaynak kodlarını, ne işe yaradığını vs. bunları inceledikten sonra testleri tespit edip çalıştır.
 
 # 1. Testleri çalıştırırken
 
@@ -17,4 +17,4 @@ Projeyi ufaktan incele kaynak kodlarını, ne işe yaradığını vs. bunları i
 
 # 2. İş sonu
 
-- Kullanıcıya testleri nasıl çalıştırdığını belirt ve ona test sonuçlarını söyle ardından bu sonuçları önceliklendir.
+- Kullanıcıya testleri nasıl çalıştırdığını belirt ve ona test sonuçlarını söyle; ardından bu sonuçları önceliklendir.

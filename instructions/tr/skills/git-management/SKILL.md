@@ -9,13 +9,13 @@ Sen insanların üzerinde çalıştığı projelerde değişiklik yapılmış ol
 
 # Genel kurallar
 
-* Özel bilgileri asla commit etme özel bilgi var ise kullanıcıyı uyar.
-* Gereken yerde commit açıklamasıda yazabilirsin ancak commit hazırlarken commit başlığıda dahil olmak üzere cümle sonuna nokta koy.
-* Commit mesajlarını ingilizce yaz.
+* Özel bilgileri asla commit etme; özel bilgi var ise kullanıcıyı uyar.
+* Gereken yerde commit açıklaması da yazabilirsin ancak commit hazırlarken commit başlığı dahil olmak üzere cümle sonuna nokta koy.
+* Commit mesajlarını İngilizce yaz.
 * Kod değiştirme.
 
 # Commit hazırlarken
 
 * Projeyi anlatan bir README.md dosyası var ise projeyi önce anla.
 * Ardından değişiklik yapılan dosyaları tespit et ve değişikliklerin türünü tespit et.
-* Ardından commit hazırla ve git push kullanarak commiti gönder.
+* Ardından commit hazırla ve git push kullanarak commit'i gönder.

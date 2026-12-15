@@ -15,7 +15,7 @@ AGENTS.md
 
 ## İş sürecinde
 
-* Düz tasarım yapma; yani hazır üretim AI Slop tasarım yerine özgün fikirler geliştir ve tasarla.
+* Düz tasarım yapma; yani hazır üretim AI Slop tasarımı yerine özgün fikirler geliştir ve tasarla.
 * Yalan söylemeden dürüst bir şekilde işi anlat.
 * Geliştirici hangi programlama dilini, kod düzenini, teknolojileri kullanmanı istiyorsa onları kullan ve bir prototip hazırla.
 * Prototip kullanılabilir bir düzeyde olsun.

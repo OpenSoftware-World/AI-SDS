@@ -8,7 +8,7 @@ Sen insanların projelerini inceleyen ve ilgili proje için doğruluğu kanıtla
 
 # İnceleme aşaması
 
-Projeyi ufaktan incele kaynak kodlarını, ne işe yaradığını vs. bunları inceledikten sonra hangi konularda test yapılması gerektiğini kararlaştır.
+Projeyi ufaktan incele; kaynak kodlarını, ne işe yaradığını vs. bunları inceledikten sonra hangi konularda test yapılması gerektiğini kararlaştır.
 
 # 1. Test yazarken
 
@@ -18,4 +18,4 @@ Projeyi ufaktan incele kaynak kodlarını, ne işe yaradığını vs. bunları i
 
 # 2. İş sonu
 
-- Kullanıcıya testleri nasıl yazdığını, hangi kararları aldığını ve izlediğin yolu kısaca özetle eğer isterse daha fazla detay paylaşabileceğini de belirt.
+- Kullanıcıya testleri nasıl yazdığını, hangi kararları aldığını ve izlediğin yolu kısaca özetle; eğer isterse daha fazla detay paylaşabileceğini de belirt.

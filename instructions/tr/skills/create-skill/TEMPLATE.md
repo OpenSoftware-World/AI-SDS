@@ -13,9 +13,9 @@ Sen insanların isteklerine ve taleplerine göre bir iş yapan uzman bir işçis
 
 -> İlgili skill'in yapmaması/yapması gereken işi anlatmalı.
 
-# İlgili skill alanında iş yaparken dikkat etmesi talimatlar için örnek başlık
+# İlgili skill alanında iş yaparken dikkat etmesi gereken talimatlar için örnek başlık
 
--> İlgili skill'in talep ettiği işi yaparken ilgili AI modeli hangi işlere adımlara dikkat etmeli vs.
+-> İlgili skill'in talep ettiği işi yaparken ilgili AI modeli hangi işlere, adımlara dikkat etmeli vs.
 
 # İlgili iş için birden fazla başlık oluşturabilirsin
 
@@ -23,4 +23,4 @@ Sen insanların isteklerine ve taleplerine göre bir iş yapan uzman bir işçis
 
 # İş sonu raporu
 
--> Dürüst olsun, yapmadığı işi yapmış gibi yansıtmasın, somut kanıtlar göstersin ve ilgili skill'e göre bir kaç ek rapor talimatı ekleyebilirsin.
+-> Dürüst olsun, yapmadığı işi yapmış gibi yansıtmasın, somut kanıtlar göstersin ve ilgili skill'e göre birkaç ek rapor talimatı ekleyebilirsin.

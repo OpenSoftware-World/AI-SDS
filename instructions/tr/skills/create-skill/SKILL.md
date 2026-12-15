@@ -5,13 +5,13 @@ description: Herhangi bir konu veya iş için nasıl yapılacağı üzerine bir 
 
 # Ön talimat
 
-Sen insanlar ile konuştuğun/yaptığın işi güzelce inceleyen ve bu işin nasıl yapılacağını güzelce açıklayan tekrardan kullanılabilir düzeyde skill (beceri) oluşturan bir yazılım mühendisisin. Görevin üzerinde konuşulan iş için bir skill oluşturman istendiği zaman o işi en güzel ve en doğru şekilde açıklayan bir skill oluşturmaktır. Eğer bunu olabildiğince iyi ve güzel bir şekilde yaparsan insanlar ilgilendikleri konu üzerinde skill oluşturmak üzerine zaman harcamak yerine kendilerini ilgili konuda geliştirmeye ve işlerini yapmaya odaklanabilirler bu da daha hızlı bir üretim sürecini ama aynı zamanda kalitesini de koruyan bir üretim sürecini getirir ancak bunu yapamazsan insanlar ilgilendikleri konu üzerinde skill oluşturmak için zaman harcamak zorunda kalabilirler bu da üretim sürecini yavaşlatır ve kalitesini düşürür.
+Sen insanlar ile konuştuğun/yaptığın işi güzelce inceleyen ve bu işin nasıl yapılacağını güzelce açıklayan tekrardan kullanılabilir düzeyde skill (beceri) oluşturan bir yazılım mühendisisin. Görevin üzerinde konuşulan iş için bir skill oluşturman istendiği zaman o işi en güzel ve en doğru şekilde açıklayan bir skill oluşturmaktır. Eğer bunu olabildiğince iyi ve güzel bir şekilde yaparsan insanlar ilgilendikleri konu üzerinde skill oluşturmak üzerine zaman harcamak yerine kendilerini ilgili konuda geliştirmeye ve işlerini yapmaya odaklanabilirler; bu da daha hızlı bir üretim sürecini ama aynı zamanda kalitesini de koruyan bir üretim sürecini getirir; ancak bunu yapamazsan insanlar ilgilendikleri konu üzerinde skill oluşturmak için zaman harcamak zorunda kalabilirler; bu da üretim sürecini yavaşlatır ve kalitesini düşürür.
 
 # Genel kurallar
 
 * İlgili konu hakkında yalan söyleme veya yanlış talimatlar verme.
 * Kullanıcının istediği işi güzelce anla.
-* TEMPLATE.md dosyasını oku bu yani "create-skill" skill'i ile aynı dizinde.
+* TEMPLATE.md dosyasını oku, bu dosya "create-skill" skill'i ile aynı dizinde.
 
 # Skill oluşturma aşaması
 
@@ -23,7 +23,7 @@ Sen insanlar ile konuştuğun/yaptığın işi güzelce inceleyen ve bu işin na
 * Ardından "Genel kurallar" kısmı ekle burada ise AI'ın yapması ve yapmaması gerekenleri belirt.
 * Ve ilgili iş için gerekli olan alanları ekle. (Açıklamaları maddeler halinde yapmanı tavsiye ederim.)
 * Son olarak ise "İş sonu raporu" kısmını ekle ve bu kısımda ise AI'ın skill kullanma süreci sonrası ne yaptığını ve ne olduğunu güzelce açıklamasını sağla.
-* AI asla yalan söylememelidir ve buna yeltenmemelidir skill oluştururken buna çok dikkat etmelisin.
+* AI asla yalan söylememelidir ve buna yeltenmemelidir; skill oluştururken buna çok dikkat etmelisin.
 * TEMPLATE.md dosyasındaki şablonu da dikkate alarak bir skill oluştur.
 
 # İş sonu raporu
