@@ -147,7 +147,6 @@ window.AI_SDS_I18N['fi'] = {
   "catalog.skills.question": "Luo selkeitä kysymyksiä ja vaihtoehtoja epävarmuuden vallitessa; se välttää tarpeetonta yksityiskohtaisuutta.",
   "catalog.skills.translation": "Kääntää tiedostot ja dokumentit pyydetylle kielelle merkitystä menettämättä.",
   "catalog.skills.grammar": "Korjaa kirjoitusten ja dokumenttien kielioppivirheet muuttamatta merkitystä tai sävyä.",
-  "catalog.note": "Tämä luettelo vastaa repositorion nykyisiä tiedostoja. Sitä on päivitettävä, kun uusia komentoja ja taitoja lisätään.",
   "install.eyebrow": "Asennus",
   "install.title": "Asenna ja aloita<br>kolmessa vaiheessa.",
   "install.lede": "Asennus ei vaadi paketinhallintaa. Tiedostojen kopioiminen opencoden asetushakemistoon riittää.",

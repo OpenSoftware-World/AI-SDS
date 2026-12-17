@@ -154,7 +154,6 @@ window.AI_SDS_I18N['sv'] = {
   "catalog.skills.question": "Skapar tydliga frågor och alternativ vid oklarhet; undviker onödiga detaljer.",
   "catalog.skills.translation": "Översätter filer och dokument till önskat språk utan att förlora innebörd.",
   "catalog.skills.grammar": "Rättar grammatiska fel i texter och dokument utan att ändra innebörd eller ton.",
-  "catalog.note": "Den här listan speglar de aktuella filerna i arkivet. Den måste uppdateras när nya kommandon och färdigheter läggs till.",
 
   "install.eyebrow": "Installation",
   "install.title": "Installera och börja<br>i tre steg.",

@@ -147,7 +147,6 @@ window.AI_SDS_I18N['ga'] = {
   "catalog.skills.question": "Cruthaíonn sé ceisteanna agus roghanna soiléire faoi neamhchinnteacht; seachnaíonn sé mionsonraí gan ghá.",
   "catalog.skills.translation": "Aistríonn sé comhaid agus doiciméid go dtí an teanga iarrtha gan an chiall a chailleadh.",
   "catalog.skills.grammar": "Ceartaíonn sé earráidí gramadaí i scríbhinní agus i ndoiciméid gan an chiall ná an ton a athrú.",
-  "catalog.note": "Léiríonn an liosta seo comhaid reatha an stóir. Caithfear é a nuashonrú de réir mar a chuirtear orduithe agus scileanna nua leis.",
   "install.eyebrow": "Suiteáil",
   "install.title": "Suiteáil agus tosaigh<br>i dtrí chéim.",
   "install.lede": "Ní gá bainisteoir pacáiste don tsuiteáil. Is leor na comhaid a chóipeáil isteach i bhfillteán cumraíochta opencode.",

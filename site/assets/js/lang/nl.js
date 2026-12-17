@@ -147,7 +147,6 @@ window.AI_SDS_I18N['nl'] = {
   "catalog.skills.question": "Maakt duidelijke vragen en opties bij onzekerheid; het vermijdt onnodige details.",
   "catalog.skills.translation": "Vertaalt bestanden en documenten naar de gevraagde taal zonder de betekenis te verliezen.",
   "catalog.skills.grammar": "Corrigeert grammaticafouten in teksten en documenten zonder de betekenis of toon te wijzigen.",
-  "catalog.note": "Deze lijst weerspiegelt de huidige bestanden in de repository. Hij moet worden bijgewerkt wanneer nieuwe commando's en skills worden toegevoegd.",
   "install.eyebrow": "Installatie",
   "install.title": "Installeren en starten<br>in drie stappen.",
   "install.lede": "Installatie vereist geen pakketbeheerder. De bestanden kopiëren naar de configuratiemap van opencode is voldoende.",

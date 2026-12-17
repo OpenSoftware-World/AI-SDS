@@ -147,7 +147,6 @@ window.AI_SDS_I18N['nb'] = {
   "catalog.skills.question": "Lager tydelige spørsmål og valgmuligheter under usikkerhet; den unngår unødvendig detalj.",
   "catalog.skills.translation": "Oversetter filer og dokumenter til det ønskede språket uten å miste mening.",
   "catalog.skills.grammar": "Retter grammatiske feil i tekster og dokumenter uten å endre mening eller tone.",
-  "catalog.note": "Denne listen gjenspeiler de gjeldende filene i repositoriet. Den må oppdateres når nye kommandoer og ferdigheter legges til.",
   "install.eyebrow": "Installasjon",
   "install.title": "Installer og start<br>i tre steg.",
   "install.lede": "Installasjonen krever ingen pakkebehandler. Det er nok å kopiere filene til opencodes konfigurasjonsmappe.",

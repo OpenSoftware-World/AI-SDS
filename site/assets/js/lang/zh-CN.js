@@ -147,7 +147,6 @@ window.AI_SDS_I18N['zh-CN'] = {
   "catalog.skills.question": "在不确定时创建清晰的问题和选项；避免不必要的细节。",
   "catalog.skills.translation": "在不丢失含义的情况下将文件和文档翻译成所需语言。",
   "catalog.skills.grammar": "在不改变含义和语气的情况下纠正文字和文档中的语法错误。",
-  "catalog.note": "此列表反映了仓库中的当前文件。添加新命令和技能时需要更新。",
   "install.eyebrow": "安装",
   "install.title": "三步安装<br>并开始。",
   "install.lede": "安装不需要包管理器。将文件复制到 opencode 的配置目录即可。",

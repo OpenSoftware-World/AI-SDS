@@ -154,7 +154,6 @@ window.AI_SDS_I18N['en'] = {
   "catalog.skills.question": "Creates clear questions and options under uncertainty; it avoids unnecessary detail.",
   "catalog.skills.translation": "Translates files and documents into the requested language without losing meaning.",
   "catalog.skills.grammar": "Corrects grammar errors in writing and documents without changing the meaning or tone.",
-  "catalog.note": "This list reflects the current files in the repository. It must be updated as new commands and skills are added.",
 
   "install.eyebrow": "Install",
   "install.title": "Install and start<br>in three steps.",

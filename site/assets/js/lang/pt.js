@@ -147,7 +147,6 @@ window.AI_SDS_I18N['pt'] = {
   "catalog.skills.question": "Cria perguntas e opções claras em situações de incerteza; evita detalhes desnecessários.",
   "catalog.skills.translation": "Traduz ficheiros e documentos para o idioma pedido sem perder o sentido.",
   "catalog.skills.grammar": "Corrige erros gramaticais em textos e documentos sem alterar o sentido ou o tom.",
-  "catalog.note": "Esta lista reflete os ficheiros atuais do repositório. Tem de ser atualizada à medida que forem adicionados novos comandos e competências.",
   "install.eyebrow": "Instalar",
   "install.title": "Instale e comece<br>em três passos.",
   "install.lede": "A instalação não requer nenhum gestor de pacotes. Basta copiar os ficheiros para o diretório de configuração do opencode.",

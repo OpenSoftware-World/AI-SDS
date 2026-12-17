@@ -1108,13 +1108,6 @@ code, pre { font-family: var(--font-mono); }
 }
 .agent-group-label:not(:first-child) { margin-top: 26px; }
 
-.catalog-note {
-  margin: 22px 0 0;
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  color: var(--muted);
-}
-
 /* ---------- Install / code ---------- */
 .install-grid {
   display: grid;

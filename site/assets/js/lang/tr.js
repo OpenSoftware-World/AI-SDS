@@ -154,7 +154,6 @@ window.AI_SDS_I18N['tr'] = {
   "catalog.skills.question": "Belirsizlikte net sorular ve seçenekler oluşturur; gereksiz detaya girmez.",
   "catalog.skills.translation": "Dosya ve dokümanları, anlam kaybı olmadan istenen dile çevirir.",
   "catalog.skills.grammar": "Yazı ve dokümanlardaki dil bilgisi hatalarını, anlamı ve üslubu bozmadan düzeltir.",
-  "catalog.note": "Bu liste depodaki mevcut dosyaları yansıtır. Yeni komut ve skill'ler eklendikçe güncellenmesi gerekir.",
 
   "install.eyebrow": "Kurulum",
   "install.title": "Üç adımda<br>kur ve başla.",

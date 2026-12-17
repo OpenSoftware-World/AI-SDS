@@ -147,7 +147,6 @@ window.AI_SDS_I18N['ko'] = {
   "catalog.skills.question": "불확실한 상황에서 명확한 질문과 선택지를 만듭니다. 불필요한 세부 사항은 피합니다.",
   "catalog.skills.translation": "의미를 잃지 않고 파일과 문서를 요청된 언어로 번역합니다.",
   "catalog.skills.grammar": "의미와 어조를 해치지 않고 글과 문서의 문법 오류를 수정합니다.",
-  "catalog.note": "이 목록은 저장소의 현재 파일을 반영합니다. 새로운 명령과 스킬이 추가될 때마다 업데이트해야 합니다.",
   "install.eyebrow": "설치",
   "install.title": "세 단계로<br>설치하고 시작하세요.",
   "install.lede": "설치에 패키지 관리자가 필요하지 않습니다. 파일을 opencode의 구성 디렉터리에 복사하는 것으로 충분합니다.",

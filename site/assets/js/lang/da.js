@@ -147,7 +147,6 @@ window.AI_SDS_I18N['da'] = {
   "catalog.skills.question": "Opretter klare spørgsmål og valgmuligheder under usikkerhed; den undgår unødvendige detaljer.",
   "catalog.skills.translation": "Oversætter filer og dokumenter til det ønskede sprog uden at miste betydning.",
   "catalog.skills.grammar": "Retter grammatiske fejl i tekster og dokumenter uden at ændre betydningen eller tonen.",
-  "catalog.note": "Denne liste afspejler de aktuelle filer i repositoriet. Den skal opdateres, efterhånden som nye kommandoer og skills tilføjes.",
   "install.eyebrow": "Installation",
   "install.title": "Installér og kom i gang<br>i tre trin.",
   "install.lede": "Installationen kræver ingen pakkehåndtering. Det er nok at kopiere filerne ind i opencodes konfigurationsmappe.",
