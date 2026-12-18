@@ -81,8 +81,8 @@ window.AI_SDS_I18N['it'] = {
   "problem.answer.c3": "Verifica basata sulle prove",
 
   "content.eyebrow": "Contenuto",
-  "content.title": "Cosa c'è nel repository?",
-  "content.lede": "AI-SDS non è un'applicazione; è una raccolta di istruzioni composta da file markdown. Quattro parti si completano: regole, comandi, agenti e competenze.",
+  "content.title": "Cosa include AI-SDS?",
+  "content.lede": "AI-SDS non è un'applicazione scaricabile né un modello di IA. AI-SDS è un insieme di istruzioni volto a guidare l'IA nel miglior modo possibile affinché sviluppi software migliori e conformi all'ingegneria del software quando lavori con strumenti di sviluppo assistito dall'IA.",
   "content.agents.tag": "01 · Nucleo",
   "content.agents.title": "11 sezioni di regole per gli agenti di programmazione",
   "content.agents.text": "Definisce l'intero modo di lavorare, dall'esame del progetto al commit. Principi generali, sicurezza, debug, test e resoconto finale in un unico file.",

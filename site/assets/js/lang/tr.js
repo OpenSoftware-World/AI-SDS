@@ -81,8 +81,8 @@ window.AI_SDS_I18N['tr'] = {
   "problem.answer.c3": "Kanıta dayalı doğrulama",
 
   "content.eyebrow": "İçerik",
-  "content.title": "Depoda ne var?",
-  "content.lede": "AI-SDS bir uygulama değil; markdown dosyalarından oluşan bir talimat koleksiyonu. Dört parça birbirini tamamlar: kurallar, komutlar, agent'lar ve skill'ler.",
+  "content.title": "AI-SDS neleri içeriyor?",
+  "content.lede": "AI-SDS indirilebilir bir uygulama veya bir AI modeli değildir. AI-SDS, AI destekli geliştirme araçları ile beraber çalışırken daha iyi ve yazılım mühendisliğine uygun yazılımlar geliştirmeniz için AI'yı olabildiğince iyi bir şekilde yönlendirmeyi amaçlayan bir talimat setidir.",
   "content.agents.tag": "01 · Çekirdek",
   "content.agents.title": "Kodlama agent'ları için 11 bölüm kural",
   "content.agents.text": "Projeyi incelemekten commit atmaya kadar tüm çalışma biçimini tanımlar. Genel ilkeler, güvenlik, hata ayıklama, test ve iş sonu raporlaması tek dosyada.",

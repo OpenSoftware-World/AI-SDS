@@ -81,8 +81,8 @@ window.AI_SDS_I18N['sv'] = {
   "problem.answer.c3": "Bevisbaserad verifiering",
 
   "content.eyebrow": "Innehåll",
-  "content.title": "Vad finns i arkivet?",
-  "content.lede": "AI-SDS är inte en applikation; det är en samling instruktioner gjord av markdown-filer. Fyra delar kompletterar varandra: regler, kommandon, agenter och färdigheter.",
+  "content.title": "Vad innehåller AI-SDS?",
+  "content.lede": "AI-SDS är varken en nedladdningsbar applikation eller en AI-modell. AI-SDS är en uppsättning instruktioner som syftar till att vägleda AI:n så bra som möjligt så att du utvecklar bättre och programvarutekniskt korrekt programvara när du arbetar med AI-assisterade utvecklingsverktyg.",
   "content.agents.tag": "01 · Kärna",
   "content.agents.title": "11 regelavsnitt för kodagenter",
   "content.agents.text": "Definierar hela arbetssättet, från att granska projektet till att göra en commit. Allmänna principer, säkerhet, felsökning, tester och slutrapport i en enda fil.",

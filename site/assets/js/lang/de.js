@@ -81,8 +81,8 @@ window.AI_SDS_I18N['de'] = {
   "problem.answer.c3": "Belegbasierte Verifikation",
 
   "content.eyebrow": "Inhalt",
-  "content.title": "Was steckt im Repository?",
-  "content.lede": "AI-SDS ist keine Anwendung, sondern eine Sammlung von Anweisungen aus Markdown-Dateien. Vier Teile ergänzen sich: Regeln, Befehle, Agenten und Skills.",
+  "content.title": "Was umfasst AI-SDS?",
+  "content.lede": "AI-SDS ist weder eine herunterladbare Anwendung noch ein KI-Modell. AI-SDS ist ein Anweisungssatz, der darauf abzielt, die KI so gut wie möglich anzuleiten, damit du bei der Arbeit mit KI-gestützten Entwicklungswerkzeugen bessere und softwaretechnisch saubere Software entwickelst.",
   "content.agents.tag": "01 · Kern",
   "content.agents.title": "11 Regelkapitel für Coding-Agenten",
   "content.agents.text": "Definiert die gesamte Arbeitsweise, vom Prüfen des Projekts bis zum Commit. Allgemeine Grundsätze, Sicherheit, Fehlersuche, Tests und Abschlussbericht in einer Datei.",
