@@ -1,6 +1,15 @@
 ---
 name: create-docs
-description: Käytä tätä, jos haluat työn lopuksi missä tahansa projektissa valmistaa käyttäjille oppaana toimivia dokumentteja.
+description: >-
+  Sinun tulee käyttää tätä skilliä, kun käyttäjä/kehittäjä missä tahansa projektissa – työn lopussa
+  tai missä tahansa vaiheessa – pyytää sinua laatimaan koko projektista tai sen jostakin komponentista
+  käyttäjille/kehittäjille hyödyllisiä, ohjaavia dokumentteja. Esimerkiksi jos käyttäjä/kehittäjä
+  pyytää sinua ilmauksilla kuten ”Luo dokumentaatio ExampleApp-projektilleni.”, ”Voisitko laatia
+  dokumentaation ExampleApp-projektini ExampleComponent-komponentille?” laatimaan dokumentaation tai
+  luomaan dokumentin, sinun tulee lukea tämän skillin ohjeet askel askeleelta ja soveltaa niitä
+  laatiaksesi laadukasta dokumentaatiota käyttäjille/kehittäjille. (Luo dokumentaatio tämän skillin
+  pohjalta, mutta jos jokin osa mietityttää, voit kysyä käyttäjältä/kehittäjältä (älä kysy kaikkea,
+  vaan kysy vain tarvittaessa.)
 ---
 
 # Johdanto-ohje

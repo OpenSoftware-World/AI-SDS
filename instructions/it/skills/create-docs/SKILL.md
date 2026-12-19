@@ -1,6 +1,15 @@
 ---
 name: create-docs
-description: Usalo se in qualsiasi progetto, alla fine del lavoro, vuoi preparare documenti di orientamento per gli utenti.
+description: >-
+  Devi usare questa skill quando l'utente/sviluppatore ti chiede, in qualsiasi progetto, al termine
+  del lavoro o in qualsiasi fase, di preparare documenti di tipo guida utili agli utenti/sviluppatori
+  per l'intero progetto o per qualsiasi componente del progetto. Ad esempio, se l'utente/sviluppatore
+  ti chiede con frasi come "Crea la documentazione per il mio progetto ExampleApp.", "Prepara la
+  documentazione per il componente ExampleComponent del mio progetto ExampleApp." di preparare
+  documentazione o creare un documento, devi leggere passo dopo passo le istruzioni contenute in
+  questa skill e applicarle per creare documentazione di qualità per utenti/sviluppatori. (Crea la
+  documentazione basandoti su questa skill, ma se hai dubbi su alcune parti puoi chiedere
+  all'utente/sviluppatore; chiedi solo quando necessario, invece di chiedere tutto.)
 ---
 
 # Istruzioni preliminari

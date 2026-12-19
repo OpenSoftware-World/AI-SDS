@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Gebruik dit als je voor een taak een website moet maken.
+description: >-
+  Gebruik deze skill als de gebruiker/ontwikkelaar je vraagt om voor een willekeurige taak een website
+  te maken, een promotiesite te maken of een gedetailleerde/normale website voor zijn eigen project te
+  maken. Bijvoorbeeld, als de ontwikkelaar je dingen vraagt als "Ontwerp voor mij een Landing Page
+  voor dit project van mij." of "Maak voor mij een gedetailleerde website voor dit project van mij.":
+  lees de instructies in deze skill stap voor stap en ontwerp voor hem/haar een degelijke website die
+  geen AI Slop is; kortom, neem serieus wat de ontwikkelaar zegt en wees origineel.
 ---
 
 # Voorafgaande instructie

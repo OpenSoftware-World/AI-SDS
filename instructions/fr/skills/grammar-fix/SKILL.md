@@ -1,6 +1,13 @@
 ---
 name: grammar-fix
-description: Utilisez-le si, à la fin d'un travail, l'on vous demande d'effectuer une correction grammaticale sur un texte ou un document.
+description: >-
+  Utilise cette compétence lorsque l'utilisateur/le développeur te demande, pendant le développement
+  d'un projet ou à la fin du travail, d'auditer et d'examiner les documents préparés pour l'ensemble
+  du projet ou pour une partie, et de faire des corrections grammaticales là où tu le juges
+  nécessaire. Par exemple, si le développeur te donne des instructions comme « Examine les documents
+  du dossier Docs et corrige les erreurs de grammaire. », « Corrige les fautes d'orthographe dans le
+  dossier Docs. », lis les instructions de cette compétence étape par étape et utilise-la à condition
+  de ne faire des corrections que là où tu es sûr.
 ---
 
 # Instruction préalable

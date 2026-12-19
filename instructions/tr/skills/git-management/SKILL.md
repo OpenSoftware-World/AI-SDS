@@ -1,6 +1,7 @@
 ---
 name: git-management
-description: Herhangi bir projede iş sonu olarak projeyi git kullanarak commit etmen veya git ile başka bir şey yapman isteniyorsa bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici senden bir projede veya iş sonu olarak projeyi veya ilgili projedeki bir kısmı git kullanarak commit etmeni veya git ile push işlemini yapmak istediği zaman veya git ile başka bir şey yapmanı istiyorsa kullan. Örneğin kullanıcı/geliştirici sana "Commitle.", "Pushla.", "Kontrol et ve githuba gönder." tarzı şeyler söylüyorsa bu becerideki talimatları adım adım okuyarak kullanıcının istediği işlemi yap eğer kullanıcı çok belirsiz bir şekilde anlatmışsa ona soru sorabilirsin.
 ---
 
 # Ön talimat

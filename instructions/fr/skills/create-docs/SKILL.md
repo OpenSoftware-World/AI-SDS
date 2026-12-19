@@ -1,6 +1,17 @@
 ---
 name: create-docs
-description: Utilisez-le si, à la fin du travail sur un projet, vous souhaitez préparer des documents servant de guide aux utilisateurs.
+description: >-
+  Tu dois utiliser cette compétence lorsque l'utilisateur/le développeur te demande, dans n'importe
+  quel projet, à la fin du travail ou à n'importe quelle étape du projet, de préparer pour l'ensemble
+  du projet ou pour n'importe quel composant du projet des documents à caractère de guide, utiles aux
+  utilisateurs/développeurs. Par exemple, si l'utilisateur/le développeur te demande de préparer une
+  documentation ou de créer un document avec des formulations telles que « Crée une documentation pour
+  mon projet ExampleApp. », « Tu peux préparer une documentation pour le composant ExampleComponent de
+  mon projet ExampleApp. », lis et applique les instructions de cette compétence étape par étape afin
+  de créer des documents de qualité pour les utilisateurs/les développeurs. (Crée le travail de
+  documentation sur la base de cette compétence, mais si certaines parties t'intriguent, tu peux
+  demander à l'utilisateur/au développeur (au lieu de tout demander, demande seulement quand c'est
+  nécessaire.))
 ---
 
 # Instruction préalable

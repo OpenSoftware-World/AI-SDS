@@ -1,6 +1,15 @@
 ---
 name: create-docs
-description: Använd detta om du i slutet av arbetet i ett projekt vill förbereda dokument som fungerar som vägledning för användarna.
+description: >-
+  Du bör använda den här skillen när användaren/utvecklaren i ett projekt – vid slutet av arbetet
+  eller i något skede – ber dig ta fram vägledande dokument för hela projektet eller för en komponent
+  i projektet som är till nytta för användarna/utvecklarna. Om användaren/utvecklaren till exempel med
+  formuleringar som ”Skapa dokumentation för mitt ExampleApp-projekt.”, ”Kan du ta fram dokumentation
+  för ExampleComponent-komponenten i mitt ExampleApp-projekt?” ber dig ta fram dokumentation eller
+  skapa ett dokument, ska du läsa instruktionerna i den här skillen steg för steg och tillämpa dem för
+  att skapa kvalificerad dokumentation för användarna/utvecklarna. (Utför dokumentframtagningen
+  utifrån den här skillen, men om det finns delar du undrar över kan du fråga användaren/utvecklaren
+  (fråga inte om allt, fråga bara när det behövs.)
 ---
 
 # Förhandsinstruktion

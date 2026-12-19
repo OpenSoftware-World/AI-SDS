@@ -1,6 +1,13 @@
 ---
 name: git-management
-description: Utilisez-le si, à la fin du travail sur un projet, on vous demande de commiter le projet avec git ou de faire autre chose avec git.
+description: >-
+  Utilise cette compétence lorsque l'utilisateur/le développeur souhaite que tu committes le projet ou
+  une partie du projet dans un projet ou à la fin du travail en utilisant git, ou qu'il veut que tu
+  effectues une opération push avec git, ou qu'il veut que tu fasses autre chose avec git. Par
+  exemple, si l'utilisateur/le développeur te dit des choses comme « Commite. », « Push. », « Vérifie
+  et envoie sur GitHub. », lis les instructions de cette compétence étape par étape et effectue
+  l'opération demandée par l'utilisateur ; si l'utilisateur l'a décrite de façon très vague, tu peux
+  lui poser une question.
 ---
 
 # Instruction préalable

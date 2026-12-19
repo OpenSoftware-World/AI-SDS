@@ -1,6 +1,13 @@
 ---
 name: create-skill
-description: Utilize se quiseres criar uma skill (competência) sobre como fazer algo para qualquer tema ou trabalho.
+description: >-
+  Utiliza esta skill se o utilizador/desenvolvedor quiser criar uma skill (competência) sobre como
+  fazer qualquer assunto ou trabalho e apresentá-la como documento de orientação para agentes de IA.
+  Por exemplo, se o utilizador/desenvolvedor te pedir trabalhos como "Cria uma skill para tomar
+  notas.", "Cria uma skill para notas.", "Cria uma skill para inspeção de projetos.", lê e aplica
+  passo a passo as instruções desta skill, cria uma skill de acordo com as necessidades do
+  utilizador/desenvolvedor e instala-a no seu computador, ou seja, no formato plug & play, para que o
+  utilizador/desenvolvedor possa utilizar facilmente essa skill.
 ---
 
 # Instrução prévia

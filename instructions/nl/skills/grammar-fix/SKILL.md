@@ -1,6 +1,13 @@
 ---
 name: grammar-fix
-description: Gebruik dit als je aan het einde van een taak wordt gevraagd een tekst of document op grammatica te corrigeren.
+description: >-
+  Gebruik deze skill als de gebruiker/ontwikkelaar je vraagt om tijdens de ontwikkeling van een
+  project of aan het einde van het werk de documenten die voor het hele project of voor een deel ervan
+  zijn opgesteld te controleren en te onderzoeken, en om waar je dat nodig acht de grammatica te
+  corrigeren. Bijvoorbeeld, als de ontwikkelaar je instructies geeft als "Onderzoek de documenten in
+  de map Docs en corrigeer de grammaticafouten.", "Corrigeer de spelfouten in de map Docs.": lees de
+  instructies in deze skill stap voor stap en gebruik deze onder de voorwaarde dat je alleen
+  corrigeert op plaatsen waarvan je zeker bent.
 ---
 
 # Voorafgaande instructie

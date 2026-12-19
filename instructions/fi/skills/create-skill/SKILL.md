@@ -1,6 +1,13 @@
 ---
 name: create-skill
-description: Käytä tätä, jos mihin tahansa aiheeseen tai työhön halutaan luoda skill (taito) siitä, miten se tehdään.
+description: >-
+  Käytä tätä skilliä, jos käyttäjä/kehittäjä haluaa luoda skillin (taidon) siitä, miten jokin asia
+  tehdään missä tahansa aiheessa tai työssä, ja tarjota sen AI-agenteille ohjaavana dokumenttina.
+  Esimerkiksi jos käyttäjä/kehittäjä pyytää sinulta töitä tyyliin ”Tee taito muistiinpanojen
+  tekemiseen.”, ”Luo skill muistiinpanoja varten.”, ”Luo taito projektin tarkastamiseen.”, lue ja
+  toteuta tämän skillin ohjeet askel askeleelta ja luo skill käyttäjän/kehittäjän tarpeiden mukaan
+  sekä asenna se hänen tietokoneelleen, eli niin että käyttäjä/kehittäjä voi helposti käyttää sitä
+  skilliä – plug & play -tyyliin.
 ---
 
 # Johdanto-ohje

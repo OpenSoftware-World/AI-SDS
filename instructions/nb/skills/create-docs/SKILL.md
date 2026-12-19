@@ -1,6 +1,15 @@
 ---
 name: create-docs
-description: Bruk denne hvis du i et hvilket som helst prosjekt, som avslutning på arbeidet, vil lage veiledende dokumenter for brukerne.
+description: >-
+  Du bør bruke denne skillen når brukeren/utvikleren i et prosjekt – ved slutten av arbeidet eller i
+  en hvilken som helst fase – ber deg utarbeide veiledende dokumenter for hele prosjektet eller for en
+  hvilken som helst komponent i prosjektet, som er nyttige for brukerne/utviklerne. Hvis
+  brukeren/utvikleren for eksempel med formuleringer som «Lag dokumentasjon for ExampleApp-prosjektet
+  mitt.», «Kan du lage dokumentasjon for ExampleComponent-komponenten i ExampleApp-prosjektet mitt?»
+  ber deg lage dokumentasjon eller opprette et dokument, bør du lese instruksjonene i denne skillen
+  steg for steg og anvende dem for å lage kvalifisert dokumentasjon for brukerne/utviklerne. (Utfør
+  dokumentopprettelsen basert på denne skillen, men hvis det er deler du lurer på, kan du spørre
+  brukeren/utvikleren (ikke spør om alt, spør bare når det er nødvendig.)
 ---
 
 # Forhåndsinstruks

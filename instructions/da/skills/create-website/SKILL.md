@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Brug dette, hvis du bliver bedt om at oprette et websted til en given opgave.
+description: >-
+  Brug denne skill, hvis brugeren/udvikleren til et hvilket som helst arbejde vil have dig til at
+  oprette en hjemmeside, lave en præsentationsside eller lave en detaljeret/normal hjemmeside til sit
+  projekt. Hvis udvikleren f.eks. beder dig om noget i stil med »Design en Landing Page til mig til
+  mit projekt.« eller »Lav en detaljeret hjemmeside til mig til mit projekt.«, skal du læse
+  instruktionerne i denne skill trin for trin og designe en ordentlig hjemmeside til vedkommende, som
+  ikke er AI Slop – kort sagt, tag udviklerens ord for pålydende og vær original.
 ---
 
 # Forhåndsinstruktion

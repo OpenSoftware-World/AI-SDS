@@ -1,6 +1,11 @@
 ---
 name: translation-specialist
-description: Úsalo cuando el usuario te pida traducir un archivo/documento, etc.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador te pida que traduzcas por completo un
+  archivo/documento, etc., al idioma correspondiente (el usuario debe indicarlo). Por ejemplo, si el
+  usuario/desarrollador te dice "Traduce README.md al francés.", "Traduce los documentos al chino.",
+  lee las instrucciones de esta habilidad paso a paso y haz una traducción como la que pide el
+  usuario.
 ---
 
 # Instrucción previa

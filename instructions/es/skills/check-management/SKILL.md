@@ -1,6 +1,17 @@
 ---
 name: check-management
-description: Úsalo si al final de un trabajo en cualquier proyecto se te pide comprobar el proyecto o los cambios realizados en el proyecto.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador te pida, en cualquier etapa de cualquier proyecto
+  o al finalizar el trabajo, que compruebes el proyecto o un componente específico del proyecto, o que
+  compruebes los cambios realizados en ese proyecto/componente, y cuando, según las peticiones del
+  usuario/desarrollador, quiera que compruebes, audites, ejecutes las pruebas y te asegures de que el
+  proyecto/componente funciona correctamente, revises errores y vigiles posibles riesgos. Por ejemplo,
+  cuando el usuario/desarrollador te dé instrucciones como "Comprueba los cambios que he/hicimos en mi
+  proyecto ExampleApp.", "Echa un vistazo a los cambios que he/hicimos en mi proyecto ExampleApp." o
+  "Audita este componente de mi proyecto ExampleApp.", o cuando haga una explicación más detallada y
+  te pida que actúes en esa dirección, lee esta habilidad y aplica las instrucciones paso a paso, y
+  luego presenta el informe al usuario/desarrollador. (Debes realizar la comprobación/auditoría según
+  las instrucciones dadas aquí.)
 ---
 
 # Instrucción previa

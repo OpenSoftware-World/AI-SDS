@@ -1,6 +1,15 @@
 ---
 name: create-webapp
-description: Brug dette, hvis du skal oprette en Webapplikation til at løse et problem for en given opgave.
+description: >-
+  Brug denne skill, hvis brugeren/udvikleren til et hvilket som helst arbejde vil have dig til at løse
+  et problem, eller hvis der er en projektidé, som du skal designe / som vedkommende vil have dig til
+  at designe som en webapplikation. Hvis udvikleren f.eks. giver dig en instruktion som »Lav en
+  noteapp til mig med BS5, Flask.«, »Lav et økonomistyringsværktøj til mig med BS5, det skal være som
+  en webapplikation.«, skal du læse instruktionerne i denne skill og gå frem trin for trin og designe
+  den webapplikation, der passer bedst til brugerens/udviklerens behov. (Og lav venligst ikke AI Slop,
+  altså de der billige designs med lys/neon-effekter; hvis udvikleren ikke udtrykkeligt har bedt om
+  noget sådant, så gå ikke bare lige ud af landevejen og lav en App, men vær lidt mere kreativ og
+  original og følg tidens standarder.)
 ---
 
 # Forhåndsinstruktion

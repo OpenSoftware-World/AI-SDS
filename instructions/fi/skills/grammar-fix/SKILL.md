@@ -1,6 +1,12 @@
 ---
 name: grammar-fix
-description: Käytä tätä, jos sinua pyydetään jonkin työn lopuksi tekemään kieliopillisia korjauksia tekstiin tai dokumenttiin.
+description: >-
+  Käytä tätä skilliä, jos käyttäjä/kehittäjä pyytää sinua projektin kehittämisen aikana tai työn
+  lopussa valvomaan ja tarkistamaan koko projektille tai sen osalle laadittuja dokumentteja sekä
+  tekemään kielioppikorjauksia silloin, kun katsot sen tarpeelliseksi. Esimerkiksi jos kehittäjä antaa
+  sinulle ohjeen tyyliin ”Tarkista Docs-kansion dokumentit ja korjaa kielioppivirheet.”, ”Korjaa
+  Docs-kansion kirjoitusvirheet.”, lue tämän skillin ohjeet askel askeleelta ja käytä niitä sillä
+  edellytyksellä, että teet korjauksia vain niissä kohdissa, joista olet varma.
 ---
 
 # Johdanto-ohje

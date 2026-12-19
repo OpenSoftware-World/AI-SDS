@@ -1,6 +1,12 @@
 ---
 name: git-management
-description: Úsalo si al final de un trabajo en cualquier proyecto se te pide hacer commit del proyecto usando git o hacer otra cosa con git.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador quiera que hagas commit del proyecto o de una
+  parte del proyecto en un proyecto o al finalizar el trabajo usando git, o que realices una operación
+  push con git, o que hagas cualquier otra cosa con git. Por ejemplo, si el usuario/desarrollador te
+  dice cosas como "Commitea.", "Haz push.", "Comprueba y envía a GitHub.", lee las instrucciones de
+  esta habilidad paso a paso y realiza la operación que pide el usuario; si el usuario lo ha descrito
+  de forma muy vaga, puedes hacerle una pregunta.
 ---
 
 # Instrucción previa

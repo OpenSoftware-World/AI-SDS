@@ -1,6 +1,16 @@
 ---
 name: create-webapp
-description: Úsáid é seo má tá ort Feidhmchlár Gréasáin a chruthú chun fadhb a réiteach d'obair ar bith.
+description: >-
+  Úsáid an scil seo nuair a iarrann an t-úsáideoir/an forbróir ort, chun fadhb a réiteach d'obair ar
+  bith, nó má tá smaoineamh tionscadail ann, é a dhearadh mar fheidhmchlár gréasáin/más mian leo go
+  ndéanfá é a dhearadh mar fheidhmchlár gréasáin. Mar shampla, má thugann an forbróir treorceanna duit
+  mar "Déan feidhmchlár nótaí dom ag úsáid BS5, Flask.", "Déan uirlis bainistíochta airgeadais dom ag
+  úsáid BS5, sa riocht go mbeidh sí ina feidhmchlár gréasáin.", léigh treorceanna na scile seo agus
+  téigh ar aghaidh céim ar chéim agus dearadh an feidhmchlár gréasáin is oiriúnaí do riachtanais an
+  úsáideora/an fhorbróra. (Agus le do thoil ná déan AI Slop, is é sin na dearaí saora sin le
+  héifeachtaí glioscarnacha/neon, is é sin, mura bhfuil a leithéid d'éileamh déanta ag an bhforbróir
+  ort go sonrach, ná téigh ar aghaidh le loighic shimplí chun App a dhéanamh ach bí níos cruthaithí
+  agus níos uathúla agus cloí le caighdeáin na linne.)
 ---
 
 # Réamhthreoir

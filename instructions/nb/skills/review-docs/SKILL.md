@@ -1,6 +1,11 @@
 ---
 name: review-docs
-description: Bruk denne hvis du i et hvilket som helst prosjekt, som avslutning på arbeidet, vil undersøke og vurdere dokumenter.
+description: >-
+  Bruk denne skillen hvis brukeren/utvikleren i et hvilket som helst prosjekt ved slutten av arbeidet
+  eller i en hvilken som helst fase ber deg gjennomgå og vurdere dokumentene som er opprettet for
+  prosjektet. Hvis utvikleren for eksempel ber deg om ting i stil med «Gjennomgå disse dokumentene.»,
+  «Ta en titt på dokumentene.», skal du lese instruksjonene i denne skillen steg for steg og
+  presentere rapporten for brukeren.
 ---
 
 # Forhåndsinstruks

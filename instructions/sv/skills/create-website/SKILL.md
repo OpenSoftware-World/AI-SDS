@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Använd detta om du blir ombedd att skapa en webbplats för ett arbete.
+description: >-
+  Använd den här skillen om användaren/utvecklaren för ett arbete vill att du skapar en webbplats, gör
+  en presentationssida eller gör en detaljerad/normal webbplats till sitt projekt. Om utvecklaren till
+  exempel ber dig om saker i stil med ”Designa en Landing Page till mig för mitt projekt.” eller ”Gör
+  en detaljerad webbplats till mig för mitt projekt.”, läs instruktionerna i den här skillen steg för
+  steg och designa en ordentlig webbplats till hen som inte är AI Slop – kort sagt, ta utvecklarens
+  ord på allvar och var originell.
 ---
 
 # Förhandsinstruktion

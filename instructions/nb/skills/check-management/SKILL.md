@@ -1,6 +1,17 @@
 ---
 name: check-management
-description: Bruk denne hvis du i et hvilket som helst prosjekt, som avslutning på arbeidet, blir bedt om å kontrollere prosjektet eller endringene gjort i prosjektet.
+description: >-
+  Bruk denne skillen når brukeren/utvikleren ber deg – i en hvilken som helst fase av et prosjekt
+  eller ved slutten av et arbeid – om å kontrollere prosjektet eller en bestemt komponent i det
+  aktuelle prosjektet, eller å kontrollere endringene som er gjort på prosjektet/komponenten, og når
+  brukeren/utvikleren i samsvar med sine ønsker ber deg om å kontrollere, revidere, kjøre testene og
+  sørge for at prosjektet/komponenten fungerer riktig, feilsøke, holde øye med mulige risikoer, så
+  bruk denne skillen. Hvis brukeren/utvikleren for eksempel sier til deg «Kontroller endringene jeg/vi
+  har gjort på ExampleApp-prosjektet mitt.», «Ta en titt på endringene jeg/vi har gjort på
+  ExampleApp-prosjektet mitt.» eller «Revider denne komponenten i ExampleApp-prosjektet mitt.», eller
+  gir en mer detaljert forklaring og ber deg gjøre et arbeid i den retningen, så les denne skillen og
+  følg instruksjonene steg for steg og presenter deretter rapporten for brukeren/utvikleren. (Du skal
+  utføre kontroll-/revisjonsarbeidet i henhold til instruksjonene som står her.)
 ---
 
 # Forhåndsinstruks

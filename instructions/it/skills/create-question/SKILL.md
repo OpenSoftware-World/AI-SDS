@@ -1,6 +1,13 @@
 ---
 name: create-question
-description: Usalo quando in qualsiasi lavoro vuoi sentire l'opinione dell'utente o fare domande su parti che ti incuriosiscono.
+description: >-
+  Usa questa skill all'inizio di qualsiasi lavoro o mentre lavori su un lavoro, quando nei punti che
+  ti incuriosiscono vuoi chiedere l'opinione/sottoporre domande all'utente/sviluppatore e agire di
+  conseguenza. Ad esempio, se stai lavorando a un progetto e quella parte è molto importante per
+  essere corretta e quel lavoro è troppo importante per essere generalizzato, spiega quella parte
+  all'utente/sviluppatore nel modo migliore e ponila come domanda, poi agisci in base alla risposta
+  data dallo sviluppatore. (Puoi eseguire la creazione della domanda secondo le istruzioni contenute
+  in questa skill.)
 ---
 
 # Istruzioni preliminari

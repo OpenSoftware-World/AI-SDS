@@ -1,6 +1,12 @@
 ---
 name: python-requirements
-description: Úsalo si necesitas gestionar dependencias en proyectos de Python y crear el archivo requirements.txt.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador quiera que gestiones las dependencias en un
+  proyecto de Python o que las guardes en un archivo requirements.txt. Por ejemplo, si el
+  usuario/desarrollador te pide tareas como "Guarda las dependencias de este proyecto en el archivo
+  requirements.txt.", "Examina mi proyecto de Python y haz que las dependencias se puedan instalar por
+  el usuario.", lee las instrucciones de esta habilidad paso a paso y aplícalas de la mejor manera, y
+  coloca el archivo requirements.txt en la raíz del proyecto.
 ---
 
 # Cosas que debes saber para la gestión de dependencias en proyectos de Python

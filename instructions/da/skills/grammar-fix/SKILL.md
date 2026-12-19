@@ -1,6 +1,13 @@
 ---
 name: grammar-fix
-description: Brug dette, hvis du i slutningen af en given opgave bliver bedt om at foretage en grammatisk korrektur i en tekst eller et dokument.
+description: >-
+  Brug denne skill, hvis brugeren/udvikleren beder dig om at revidere og gennemgå de dokumenter, der
+  er udarbejdet for hele projektet eller for en del af det, mens projektet udvikles eller ved
+  afslutningen af arbejdet, og om at foretage grammatikkorrektioner, når du finder det nødvendigt.
+  Hvis udvikleren f.eks. giver dig en instruktion i stil med »Gennemgå dokumenterne i Docs-mappen og
+  ret grammatikfejlene.«, »Ret stavefejlene i Docs-mappen.«, skal du læse instruktionerne i denne
+  skill trin for trin og bruge dem under forudsætning af, at du kun foretager rettelser de steder,
+  hvor du er sikker.
 ---
 
 # Forhåndsinstruktion

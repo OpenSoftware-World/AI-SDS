@@ -1,6 +1,11 @@
 ---
 name: translation-specialist
-description: Utilisez-le lorsque l'utilisateur vous demande de traduire un fichier/un document, etc.
+description: >-
+  Utilise cette compétence lorsque l'utilisateur/le développeur te demande de traduire complètement un
+  fichier/un document, etc., dans la langue concernée (l'utilisateur doit la préciser). Par exemple,
+  si l'utilisateur/le développeur te dit « Traduis README.md en français. », « Traduis les documents
+  en chinois. », lis les instructions de cette compétence étape par étape et fais une traduction comme
+  le souhaite l'utilisateur.
 ---
 
 # Instruction préalable

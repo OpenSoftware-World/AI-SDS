@@ -1,6 +1,11 @@
 ---
 name: review-docs
-description: Verwenden Sie dies, wenn Sie in einem beliebigen Projekt am Ende der Arbeit die Dokumente untersuchen und bewerten möchten.
+description: >-
+  Verwende diesen Skill, wenn der Nutzer/Entwickler dich in einem beliebigen Projekt am Ende der
+  Arbeit oder in irgendeiner Phase des Projekts bittet, die für das Projekt erstellten Dokumente zu
+  untersuchen und zu bewerten. Wenn der Entwickler dich beispielsweise um Dinge wie "Untersuche diese
+  Dokumente.", "Wirf einen Blick auf die Dokumente." bittet, lies die Anweisungen dieses Skills
+  Schritt für Schritt und lege dem Nutzer einen Bericht vor.
 ---
 
 # Voranweisung

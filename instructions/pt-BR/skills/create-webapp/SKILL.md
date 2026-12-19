@@ -1,6 +1,15 @@
 ---
 name: create-webapp
-description: Se você precisar criar uma Aplicação Web para resolver um problema em qualquer trabalho, use isto.
+description: >-
+  Use esta skill se o usuário/desenvolvedor pedir que você projete uma ideia de projeto como
+  aplicativo web para resolver um problema de qualquer trabalho, ou quiser que você a projete. Por
+  exemplo, se o desenvolvedor te der instruções como "Faça pra mim um aplicativo de notas usando BS5,
+  Flask.", "Faça pra mim uma ferramenta de gestão financeira usando BS5, em formato de aplicativo
+  web.", leia as instruções desta skill e avance passo a passo para projetar o aplicativo web mais
+  adequado às necessidades do usuário/desenvolvedor. (E por favor não faça AI Slop, ou seja, aqueles
+  designs baratos com efeitos luminosos/neon; se o desenvolvedor não pedir especificamente algo assim,
+  por favor não avance de forma rasa, seja um pouco mais criativo e original e alinhe-se aos padrões
+  atuais em vez de apenas fazer um App.)
 ---
 
 # Instrução prévia

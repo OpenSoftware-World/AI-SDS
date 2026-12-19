@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Usalo se ti viene chiesto di creare un sito web per qualsiasi lavoro.
+description: >-
+  Usa questa skill se l'utente/sviluppatore ti chiede di creare un sito web per qualsiasi lavoro, di
+  realizzare un sito di presentazione o un sito web dettagliato/normale per il proprio progetto. Ad
+  esempio, se lo sviluppatore ti chiede cose come "Progettami una Landing Page per questo mio
+  progetto." o "Fammi un sito web dettagliato per questo mio progetto.", leggi passo dopo passo le
+  istruzioni in questa skill e progettagli un sito web serio che non sia AI Slop; in breve, prendi sul
+  serio quello che dice lo sviluppatore e sii originale.
 ---
 
 # Istruzioni preliminari

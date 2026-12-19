@@ -1,6 +1,18 @@
 ---
 name: check-management
-description: Utilisez-le si, à la fin du travail sur un projet, on vous demande de contrôler le projet ou les modifications effectuées sur le projet.
+description: >-
+  Utilise cette compétence lorsque l'utilisateur/le développeur te demande, à n'importe quelle étape
+  d'un projet ou à la fin du travail, de vérifier le projet ou un composant spécifique du projet, ou
+  de vérifier les modifications apportées à ce projet/ce composant, et lorsque, conformément aux
+  demandes de l'utilisateur/du développeur, il souhaite que tu vérifies, audites, exécutes les tests
+  et t'assures du bon fonctionnement du projet/du composant, que tu contrôles les erreurs et que tu
+  surveilles les risques potentiels. Par exemple, lorsque l'utilisateur/le développeur te donne des
+  instructions telles que « Vérifie les modifications que j'ai/nous avons apportées à mon projet
+  ExampleApp. », « Jette un œil aux modifications que j'ai/nous avons apportées à mon projet
+  ExampleApp. » ou « Audite ce composant de mon projet ExampleApp. », ou lorsqu'il donne une
+  explication plus détaillée et te demande d'agir dans ce sens, lis cette compétence et applique les
+  instructions étape par étape, puis présente le rapport à l'utilisateur/au développeur. (Tu dois
+  effectuer la vérification/l'audit selon les instructions données ici.)
 ---
 
 # Instruction préalable

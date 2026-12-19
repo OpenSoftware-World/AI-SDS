@@ -1,6 +1,10 @@
 ---
 name: review-docs
-description: Käytä tätä, jos haluat työn lopuksi missä tahansa projektissa tutkia ja arvioida dokumentteja.
+description: >-
+  Käytä tätä skilliä, jos käyttäjä/kehittäjä missä tahansa projektissa työn lopussa tai missä tahansa
+  vaiheessa pyytää sinua tarkistamaan ja arvioimaan projektille laadittuja dokumentteja. Esimerkiksi
+  jos kehittäjä pyytää sinulta asioita tyyliin ”Tarkista nämä dokumentit.”, ”Katso vähän
+  dokumentteja.”, lue tämän skillin ohjeet askel askeleelta ja esitä raportti käyttäjälle.
 ---
 
 # Johdanto-ohje

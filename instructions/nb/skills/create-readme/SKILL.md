@@ -1,6 +1,14 @@
 ---
 name: create-readme
-description: Bruk denne hvis du i et hvilket som helst prosjekt, som avslutning på arbeidet, vil utarbeide en "README.md"-fil.
+description: >-
+  Du bør bruke denne skillen når brukeren/utvikleren i en hvilken som helst fase av prosjektet som
+  vedkommende/dere jobber med, eller ved slutten av arbeidet, ber deg lage eller redigere en
+  kvalifisert «README.md»-fil som kan beskrive prosjektet så godt som mulig for brukerne/utviklerne.
+  Hvis brukeren/utvikleren for eksempel ber deg om noe som «Lag en README for ExampleApp-prosjektet
+  mitt.», «Lag en README for dette prosjektet», «Opprett README.», skal du lese instruksjonene i denne
+  skillen steg for steg og anvende dem med utgangspunkt i brukerens/utviklerens forklaringer.
+  (Undersøk prosjektet først, og lag deretter README, men hvis prosjektet er vanskelig å forstå, be
+  utvikleren om en forklaring.)
 ---
 
 # Forhåndsinstruks

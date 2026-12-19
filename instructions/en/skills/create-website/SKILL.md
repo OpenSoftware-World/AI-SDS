@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Use this when you are asked to create a website for any job.
+description: >-
+  Use this skill when the user/developer wants you to create a website for any task, make a
+  promotional site, or make a detailed/normal website for their own project. For example, if the
+  developer asks you for things like "Design me a Landing Page for this project." or "Make me a
+  detailed website for this project.", read the instructions in this skill step by step and design
+  them a proper website that isn't AI Slop; in short, take what the developer says seriously and be
+  original.
 ---
 
 # Preliminary instruction

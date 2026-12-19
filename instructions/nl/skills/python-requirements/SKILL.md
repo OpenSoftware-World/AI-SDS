@@ -1,6 +1,12 @@
 ---
 name: python-requirements
-description: Gebruik dit als je in Python-projecten afhankelijkheden moet beheren en het bestand requirements.txt moet maken.
+description: >-
+  Gebruik deze skill als de gebruiker/ontwikkelaar je vraagt om in een Python-project de
+  afhankelijkheden te beheren of ze in het bestand requirements.txt op te slaan. Bijvoorbeeld, als de
+  gebruiker/ontwikkelaar je taken vraagt als "Sla de afhankelijkheden in dit project op in het bestand
+  requirements.txt.", "Onderzoek dit Python-project van mij en maak de afhankelijkheden installeerbaar
+  door de gebruiker.": lees de instructies in deze skill stap voor stap en pas ze zo goed mogelijk
+  toe, en plaats het bestand requirements.txt in de hoofdmap van het project.
 ---
 
 # Wat je moet weten voor afhankelijkheidsbeheer in Python-projecten

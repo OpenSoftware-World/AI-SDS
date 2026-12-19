@@ -1,6 +1,7 @@
 ---
 name: python-requirements
-description: Python projelerinde bağımlılıkları yönetmen gerekiyorsa ve requirements.txt dosyası oluşturman gerekiyorsa bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici senden bir python projesinde bağımlılıkları yönetmeni istiyorsa veya bunları requirements.txt dosyasına kaydetmeni istiyorsa bunu kullan. Örneğin kullanıcı/geliştirici senden "Bu projedeki bağımlılıkları requirements.txt dosyasına kaydet.", "Bu python projemi incele ve bağımlılıkları kullanıcı tarafından yüklenebilecek bir hale getir." tarzı görevler istiyorsa bu becerideki talimatları adım adım okuyarak en iyi şekilde uygula ve proje köküne requirements.txt dosyasını yerleştir.
 ---
 
 # Python projelerinde bağımlılık yönetimi için bilmen gerekenler

@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Utilisez-le si l'on vous demande de créer un site web pour n'importe quelle tâche.
+description: >-
+  Utilise cette compétence lorsque l'utilisateur/le développeur te demande de créer un site web pour
+  n'importe quelle tâche, de faire un site promotionnel, ou de faire un site web détaillé/normal pour
+  son propre projet. Par exemple, si le développeur te demande des choses comme « Concevoir-moi une
+  Landing Page pour ce projet. » ou « Fais-moi un site web détaillé pour ce projet. », lis les
+  instructions de cette compétence étape par étape et conçois-lui un site web sérieux qui ne soit pas
+  du AI Slop ; en bref, prends au sérieux ce que dit le développeur et sois original.
 ---
 
 # Instruction préalable

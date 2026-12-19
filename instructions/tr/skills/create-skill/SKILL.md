@@ -1,6 +1,7 @@
 ---
 name: create-skill
-description: Herhangi bir konu veya iş için nasıl yapılacağı üzerine bir skill (beceri) oluşturmak isteniyorsan bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici herhangi bir konu veya iş için nasıl yapılacağı üzerine bir skill (beceri) oluşturmak ve bunu AI ajanlarına reherlik niteliğinde bir doküman olarak sunmak istiyorsa bu beceriyi kullan. Örneğin kullanıcı/geliştirici senden "Not alma için beceri yap.", "Not için skill oluştur.", "Proje denetlemesi için beceri oluştur." tarzında işler talep ediyorsa bu becerideki talimatları adım adım okuyarak uygula ve kullanıcının/geliştiricinin ihtiyaçlarına göre bir skill oluştur ve onun bilgisayarına yükle yani tak & çalıştır şeklinde kullanıcı/geliştirici o beceriyi rahatlıkla kullanabilsin.
 ---
 
 # Ön talimat

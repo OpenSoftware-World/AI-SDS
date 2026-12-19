@@ -1,6 +1,14 @@
 ---
 name: create-readme
-description: Käytä tätä, jos haluat työn lopuksi missä tahansa projektissa valmistaa "README.md"-tiedoston.
+description: >-
+  Sinun tulee käyttää tätä skilliä, kun käyttäjä/kehittäjä missä tahansa vaiheessa projektissa, jonka
+  parissa hän tekee työtä / teette työtä, tai työn lopussa pyytää sinua laatimaan tai muokkaamaan
+  laadukkaan "README.md"-tiedoston, joka kuvaisi projektin mahdollisimman hyvin
+  käyttäjille/kehittäjille. Esimerkiksi jos käyttäjä/kehittäjä pyytää sinulta pyyntöjä kuten ”Laadi
+  README ExampleApp-projektilleni.”, ”Laadi README tälle projektille”, ”Luo README.”, lue tämän
+  skillin ohjeet askel askeleelta ja sovella niitä käyttäjän/kehittäjän selitysten pohjalta. (Tutki
+  ensin projekti ja laadi vasta sitten README, mutta jos projekti on vaikea ymmärtää, pyydä
+  kehittäjältä selitystä.)
 ---
 
 # Johdanto-ohje

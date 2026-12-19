@@ -1,6 +1,13 @@
 ---
 name: create-question
-description: Gebruik dit wanneer je bij onderdelen die je je voor een taak afvraagt de mening van de gebruiker wilt vragen of een vraag wilt stellen.
+description: >-
+  Gebruik deze skill wanneer je bij de start van of tijdens het werken aan een taak op punten waarover
+  je nieuwsgierig bent de mening van de gebruiker/ontwikkelaar wilt vragen/een vraag wilt stellen en
+  daarop wilt handelen. Bijvoorbeeld, als je aan een project werkt en dat onderdeel erg belangrijk is
+  om correct te zijn en dat werk te belangrijk is om te generaliseren, leg dat onderdeel dan op de
+  beste manier uit aan de gebruiker/ontwikkelaar en stel het als vraag, en handel vervolgens op basis
+  van het antwoord van de ontwikkelaar. (Je kunt het maken van de vraag uitvoeren volgens de
+  instructies die in deze skill staan.)
 ---
 
 # Voorafgaande instructie

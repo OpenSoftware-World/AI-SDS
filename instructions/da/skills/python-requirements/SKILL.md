@@ -1,6 +1,12 @@
 ---
 name: python-requirements
-description: Brug dette, hvis du skal håndtere afhængigheder i Python-projekter, og hvis du skal oprette filen requirements.txt.
+description: >-
+  Brug denne skill, hvis brugeren/udvikleren vil have dig til at håndtere afhængigheder i et
+  Python-projekt eller vil have dig til at gemme dem i filen requirements.txt. Hvis
+  brugeren/udvikleren f.eks. beder dig om opgaver i stil med »Gem afhængighederne i dette projekt i
+  filen requirements.txt.«, »Gennemgå mit Python-projekt og gør afhængighederne sådan, at de kan
+  installeres af brugeren.«, skal du læse instruktionerne i denne skill trin for trin og anvende dem
+  på bedst mulig måde og placere filen requirements.txt i projektets rod.
 ---
 
 # Hvad du skal vide om afhængighedshåndtering i Python-projekter

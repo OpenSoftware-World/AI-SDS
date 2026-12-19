@@ -1,6 +1,14 @@
 ---
 name: create-readme
-description: Brug dette, hvis du som afslutning på arbejdet i et givet projekt vil udarbejde en "README.md"-fil.
+description: >-
+  Du bør bruge denne skill, når brugeren/udvikleren i en hvilken som helst fase af det projekt,
+  vedkommende/din gruppe arbejder på, eller ved afslutningen af arbejdet beder dig om at udarbejde
+  eller redigere en kvalificeret »README.md«-fil, der kan beskrive projektet så godt som muligt for
+  brugerne/udviklerne. Hvis brugeren/udvikleren f.eks. beder dig om noget som »Udarbejd en README til
+  mit ExampleApp-projekt.«, »Udarbejd en README til dette projekt«, »Opret README.«, skal du læse
+  instruktionerne i denne skill trin for trin og anvende dem med udgangspunkt i brugerens/udviklerens
+  forklaringer. (Undersøg først projektet, og opret derefter README, men hvis projektet er svært at
+  forstå, bed udvikleren om en forklaring.)
 ---
 
 # Forhåndsinstruktion

@@ -1,6 +1,13 @@
 ---
 name: create-question
-description: Verwenden Sie dies, wenn Sie in Teilen, bei denen Sie bei einer beliebigen Arbeit unsicher sind, die Meinung des Benutzers einholen oder eine Frage stellen möchten.
+description: >-
+  Verwende diesen Skill, wenn du eine Aufgabe beginnst oder an einer Aufgabe arbeitest, immer wenn du
+  zu Teilen, bei denen du unsicher bist, die Meinung des Nutzers/Entwicklers einholen/fragen möchtest
+  und entsprechend handeln willst. Wenn du zum Beispiel an einem Projekt arbeitest und es sehr wichtig
+  ist, dass dieser Teil korrekt ist, und die Aufgabe zu wichtig ist, um auf das Allgemeine reduziert
+  zu werden, erkläre diesen Teil dem Entwickler/Nutzer auf die bestmögliche Weise und stelle ihn als
+  Frage, und handle dann gemäß der Antwort, die der Entwickler gibt. (Du kannst den Prozess der
+  Fragenerstellung gemäß den Anweisungen in diesem Skill durchführen.)
 ---
 
 # Voranweisung

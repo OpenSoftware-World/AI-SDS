@@ -1,6 +1,13 @@
 ---
 name: python-requirements
-description: Verwenden Sie dies, wenn Sie in Python-Projekten Abhängigkeiten verwalten müssen und eine requirements.txt-Datei erstellen müssen.
+description: >-
+  Verwende diesen Skill, wenn der Nutzer/Entwickler möchte, dass du in einem Python-Projekt die
+  Abhängigkeiten verwaltest oder sie in einer requirements.txt-Datei speicherst. Wenn der
+  Nutzer/Entwickler dich beispielsweise um Aufgaben wie "Speichere die Abhängigkeiten in diesem
+  Projekt in der Datei requirements.txt.", "Untersuche mein Python-Projekt und mache die
+  Abhängigkeiten so, dass sie vom Nutzer installiert werden können." bittet, lies die Anweisungen
+  dieses Skills Schritt für Schritt und wende sie bestmöglich an, und lege die Datei requirements.txt
+  im Projektstamm ab.
 ---
 
 # Was du über die Abhängigkeitsverwaltung in Python-Projekten wissen musst

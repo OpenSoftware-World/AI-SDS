@@ -1,6 +1,7 @@
 ---
 name: translation-specialist
-description: Kullanıcı senden bir dosyayı/dokümanı vs. çevirmeni istediğinde bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici senden bir dosyayı/dokümanı vs. ilgili dile (kullanıcı belirtmeli) eksiksiz bir şekilde çevirmeni istediği zaman kullan. Örneğin kullanıcı/geliştirici sana "README.md yi fransızcaya çevir.", "Dokümanları çinceye çevir." diyorsa bu beceride yer alan talimatları adım adım okuyarak kullanıcının istediği gibi bir çeviri yap.
 ---
 
 # Ön talimat

@@ -1,6 +1,14 @@
 ---
 name: create-readme
-description: Utilisez-le si, à la fin du travail sur un projet, vous souhaitez préparer un fichier "README.md".
+description: >-
+  Tu dois utiliser cette compétence lorsque l'utilisateur/le développeur te demande, à n'importe
+  quelle étape du projet sur lequel il/tu travailles ou à la fin du travail, de préparer ou de
+  modifier un fichier "README.md" de qualité qui explique le projet le mieux possible aux
+  utilisateurs/aux développeurs. Par exemple, si l'utilisateur/le développeur t'adresse des demandes
+  telles que « Prépare un README pour mon projet ExampleApp. », « Prépare un README pour ce projet »,
+  « Crée un README. », lis les instructions de cette compétence étape par étape et utilise-les tout en
+  tenant compte des explications de l'utilisateur/du développeur. (Examine d'abord le projet puis crée
+  le README, mais si le projet est difficile à comprendre, demande au développeur de l'expliquer.)
 ---
 
 # Instruction préalable

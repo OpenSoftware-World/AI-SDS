@@ -1,6 +1,16 @@
 ---
 name: create-docs
-description: Verwenden Sie dies, wenn Sie in einem beliebigen Projekt am Ende der Arbeit Dokumente vorbereiten möchten, die den Benutzern als Leitfaden dienen.
+description: >-
+  Du solltest diesen Skill verwenden, wenn der Nutzer/Entwickler dich in einem beliebigen Projekt, am
+  Ende der Arbeit oder in einer beliebigen Phase des Projekts bittet, für das gesamte Projekt oder für
+  eine beliebige Komponente des Projekts auf eine für Nutzer/Entwickler nützliche Weise anleitende
+  Dokumentationen zu erstellen. Wenn der Nutzer/Entwickler dich beispielsweise mit Formulierungen wie
+  "Erstelle eine Dokumentation für mein ExampleApp-Projekt.", "Könntest du eine Dokumentation für die
+  Komponente ExampleComponent meines ExampleApp-Projekts vorbereiten." bittet, eine Dokumentation
+  vorzubereiten oder ein Dokument zu erstellen, lies die Anweisungen dieses Skills Schritt für Schritt
+  und wende sie an, um für Nutzer/Entwickler hochwertige Dokumentationen zu erstellen. (Erstelle die
+  Dokumentationsarbeit auf Grundlage dieses Skills, aber wenn es Teile gibt, bei denen du unsicher
+  bist, kannst du den Nutzer/Entwickler fragen (statt alles zu fragen, frage nur, wenn es nötig ist.))
 ---
 
 # Voranweisung

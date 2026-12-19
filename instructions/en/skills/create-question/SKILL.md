@@ -1,6 +1,12 @@
 ---
 name: create-question
-description: Use this when you want to get the user's opinion or ask a question about parts you are curious about for any job.
+description: >-
+  Use this skill when starting any task or while working on a task, whenever you want to get the
+  user's/developer's opinion/ask questions about parts you are curious about and act accordingly. For
+  example, if you are working on a project and it is very important that that part is correct and the
+  task is too important to be reduced to the general, explain that part to the developer/user in the
+  best way and ask it as a question, then act according to the answer the developer gives. (You can
+  carry out the question creation process according to the instructions in this skill.)
 ---
 
 # Preliminary instruction

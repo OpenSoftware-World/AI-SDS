@@ -1,6 +1,13 @@
 ---
 name: create-question
-description: Úsalo cuando quieras conocer la opinión del usuario o hacerle una pregunta sobre las partes que te generan curiosidad en cualquier trabajo.
+description: >-
+  Usa esta habilidad cuando empieces cualquier tarea o mientras trabajes en una tarea, siempre que
+  quieras consultar la opinión del usuario/desarrollador/hacer preguntas sobre partes que te intrigan
+  y actuar en consecuencia. Por ejemplo, si estás trabajando en un proyecto y es muy importante que
+  esa parte sea correcta y la tarea es demasiado importante para reducirse a lo general, explica esa
+  parte al desarrollador/usuario de la mejor manera posible y plantéala como pregunta, y luego actúa
+  según la respuesta que dé el desarrollador. (Puedes realizar el proceso de creación de preguntas
+  según las instrucciones de esta habilidad.)
 ---
 
 # Instrucción previa

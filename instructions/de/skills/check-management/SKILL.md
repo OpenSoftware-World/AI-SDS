@@ -1,6 +1,19 @@
 ---
 name: check-management
-description: Verwenden Sie dies, wenn in einem beliebigen Projekt am Ende der Arbeit verlangt wird, das Projekt oder die am Projekt vorgenommenen Änderungen zu kontrollieren.
+description: >-
+  Verwende diesen Skill, wenn der Nutzer/Entwickler dich in jeder Phase eines Projekts oder am Ende
+  der Arbeit bittet, das Projekt oder eine bestimmte Komponente des Projekts zu prüfen oder die an
+  diesem Projekt/dieser Komponente vorgenommenen Änderungen zu prüfen, und wenn der Nutzer/Entwickler
+  gemäß seinen Anforderungen möchte, dass du das jeweilige Projekt oder eine Komponente davon prüfst,
+  auditierst, die Tests ausführst und dich vergewisserst, dass das Projekt/die Komponente korrekt
+  funktioniert, auf Fehler prüfst und mögliche Risiken im Auge behältst. Zum Beispiel, wenn der
+  Nutzer/Entwickler dir Anweisungen wie "Prüfe die Änderungen, die ich/wir an meinem
+  ExampleApp-Projekt vorgenommen habe(n).", "Wirf einen Blick auf die Änderungen, die ich/wir an
+  meinem ExampleApp-Projekt vorgenommen habe(n)." oder "Auditiere diese Komponente in meinem
+  ExampleApp-Projekt." gibt oder eine detailliertere Erklärung abgibt und dich bittet, in diesem Sinne
+  zu arbeiten, lies diesen Skill und wende die Anweisungen Schritt für Schritt an und lege dann dem
+  Nutzer/Entwickler den Bericht vor. (Die Prüfung/Auditierung musst du gemäß den hier aufgeführten
+  Anweisungen durchführen.)
 ---
 
 # Voranweisung

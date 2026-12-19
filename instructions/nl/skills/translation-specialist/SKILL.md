@@ -1,6 +1,11 @@
 ---
 name: translation-specialist
-description: Gebruik dit als de gebruiker je vraagt een bestand/document enz. te vertalen.
+description: >-
+  Gebruik deze skill wanneer de gebruiker/ontwikkelaar je vraagt om een bestand/document enz. volledig
+  naar de betreffende taal te vertalen (de gebruiker moet die aangeven). Bijvoorbeeld, als de
+  gebruiker/ontwikkelaar tegen je zegt: "Vertaal README.md naar het Frans.", "Vertaal de documenten
+  naar het Chinees.": lees de instructies in deze skill stap voor stap en maak een vertaling zoals de
+  gebruiker wenst.
 ---
 
 # Voorafgaande instructie

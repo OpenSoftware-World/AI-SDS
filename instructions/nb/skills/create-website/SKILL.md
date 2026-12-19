@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Bruk denne hvis du blir bedt om å lage et nettsted for en hvilken som helst oppgave.
+description: >-
+  Bruk denne skillen hvis brukeren/utvikleren for et hvilket som helst arbeid vil at du skal opprette
+  en nettside, lage en presentasjonsside eller lage en detaljert/normal nettside til sitt prosjekt.
+  Hvis utvikleren for eksempel ber deg om noe i stil med «Design en Landing Page til meg for dette
+  prosjektet mitt.» eller «Lag en detaljert nettside til meg for dette prosjektet mitt.», skal du lese
+  instruksjonene i denne skillen steg for steg og designe en skikkelig nettside til vedkommende som
+  ikke er AI Slop – kort sagt, ta utviklerens ord på alvor og vær original.
 ---
 
 # Forhåndsinstruks

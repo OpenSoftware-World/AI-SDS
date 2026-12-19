@@ -1,6 +1,11 @@
 ---
 name: translation-specialist
-description: Utilize quando o utilizador te pedir para traduzir um ficheiro/documento, etc.
+description: >-
+  Utiliza esta skill quando o utilizador/desenvolvedor te pedir para traduzir completamente um
+  ficheiro/documento, etc., para a língua em questão (o utilizador deve indicá-la). Por exemplo, se o
+  utilizador/desenvolvedor te disser "Traduz o README.md para francês.", "Traduz os documentos para
+  chinês.", lê passo a passo as instruções contidas nesta skill e faz uma tradução como o utilizador
+  pediu.
 ---
 
 # Instrução prévia

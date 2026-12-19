@@ -1,6 +1,7 @@
 ---
 name: create-readme
-description: Herhangi bir projede iş sonu olarak "README.md" dosyası hazırlamak istiyorsan bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici senden üzerinde çalıştığı/veya çalıştığınız projenin herhangi bir aşamasında veya iş sonunda senden kullanıcılar/geliştiriciler için projeyi olabildiğince güzel açıklayabilecek nitelikli bir "README.md" dosyası hazırlamanı veya düzenlemeni istiyorsa kullanmalısın. Örneğin kullanıcı/geliştirici senden "ExampleApp projem için README hazırla.", "Bu proje için README hazırla", "README oluştur." gibi talepler istiyorsa bu beceride yer alan talimatları adım adım oku ve kullanıcının/geliştiricinin açıklamalarınıda baz alarak kullan. (Önce projeyi incele öyle README oluştur ancak proje anlaşılması zor ise geliştiriciden açıklama iste.)
 ---
 
 # Ön talimat

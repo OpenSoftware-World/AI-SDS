@@ -1,6 +1,12 @@
 ---
 name: grammar-fix
-description: Use this when, at the end of any job, you are asked to make grammar corrections on a piece of writing or a document.
+description: >-
+  Use this skill when the user/developer asks you to audit and examine the documents prepared for the
+  whole project or for a part of it during the development of a project or at the end of the work, and
+  to make grammar corrections where you deem necessary. For example, if the developer gives you
+  instructions like "Examine the documents in the Docs folder and fix the grammar errors.", "Fix the
+  spelling mistakes in the Docs folder.", read the instructions in this skill step by step and use it
+  on the condition that you only make corrections where you are certain.
 ---
 
 # Preliminary instruction

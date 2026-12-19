@@ -1,6 +1,17 @@
 ---
 name: check-management
-description: Använd detta om du i slutet av arbetet i ett projekt blir ombedd att kontrollera projektet eller de ändringar som gjorts i projektet.
+description: >-
+  Använd den här skillen när användaren/utvecklaren ber dig – i vilket skede som helst av ett projekt
+  eller vid slutet av ett arbete – att kontrollera projektet eller en viss komponent i projektet,
+  eller att kontrollera de ändringar som gjorts på projektet/komponenten, och när
+  användaren/utvecklaren enligt sina önskemål ber dig att kontrollera, granska, köra testerna och
+  säkerställa att projektet/komponenten fungerar korrekt, felsöka, hålla utkik efter möjliga risker,
+  så använd den här skillen. Om användaren/utvecklaren till exempel säger till dig ”Kontrollera
+  ändringarna jag/vi har gjort på mitt ExampleApp-projekt.”, ”Ta en titt på ändringarna jag/vi har
+  gjort på mitt ExampleApp-projekt.” eller ”Granska den här komponenten i mitt ExampleApp-projekt.”,
+  eller ger en mer detaljerad förklaring och ber dig utföra ett arbete i den riktningen, läs då den
+  här skillen och följ instruktionerna steg för steg och presentera sedan rapporten för
+  användaren/utvecklaren. (Du ska utföra kontroll-/granskningsarbetet enligt instruktionerna här.)
 ---
 
 # Förhandsinstruktion

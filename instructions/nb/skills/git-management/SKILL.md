@@ -1,6 +1,12 @@
 ---
 name: git-management
-description: Bruk denne hvis du i et hvilket som helst prosjekt, som avslutning på arbeidet, blir bedt om å committe prosjektet med git eller gjøre noe annet med git.
+description: >-
+  Bruk denne skillen når brukeren/utvikleren vil at du skal committe et prosjekt eller en del av det
+  aktuelle prosjektet med git i et prosjekt eller ved slutten av arbeidet, eller vil at du skal gjøre
+  en push med git, eller vil at du skal gjøre noe annet med git. Hvis brukeren/utvikleren for eksempel
+  sier ting i stil med «Commit det.», «Push det.», «Kontroller det og send det til GitHub.», skal du
+  lese instruksjonene i denne skillen steg for steg og utføre handlingen brukeren ønsker; hvis
+  brukeren har forklart det veldig uklart, kan du stille vedkommende et spørsmål.
 ---
 
 # Forhåndsinstruks

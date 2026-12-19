@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Se em qualquer trabalho for solicitado que você crie um site, use isto.
+description: >-
+  Use esta skill se o usuário/desenvolvedor pedir que você crie um site para qualquer trabalho, faça
+  um site de divulgação ou um site detalhado/normal para o próprio projeto. Por exemplo, se o
+  desenvolvedor pedir coisas como "Projete pra mim uma Landing Page para este meu projeto." ou "Faça
+  pra mim um site detalhado para este meu projeto.", leia passo a passo as instruções desta skill e
+  projete para ele um site de verdade que não seja AI Slop; em resumo, leve a sério o que o
+  desenvolvedor diz e seja original.
 ---
 
 # Instrução prévia

@@ -1,6 +1,12 @@
 ---
 name: grammar-fix
-description: Usalo se alla fine di qualsiasi lavoro ti viene chiesto di correggere la grammatica di un testo o di un documento.
+description: >-
+  Usa questa skill se l'utente/sviluppatore ti chiede di controllare ed esaminare, durante lo sviluppo
+  di un progetto o al termine del lavoro, i documenti preparati per l'intero progetto o per una sua
+  parte, e di correggere la grammatica nei casi in cui lo ritieni necessario. Ad esempio, se lo
+  sviluppatore ti dà istruzioni come "Esamina i documenti nella cartella Docs e correggi gli errori di
+  grammatica.", "Correggi gli errori di ortografia nella cartella Docs.", leggi passo dopo passo le
+  istruzioni in questa skill e usala a condizione di correggere solo i punti di cui sei sicuro.
 ---
 
 # Istruzioni preliminari

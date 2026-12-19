@@ -1,6 +1,13 @@
 ---
 name: create-question
-description: Úsáid é seo nuair is mian leat tuairim an úsáideora a fháil nó ceist a chur faoi na codanna a bhfuil tú fiosrach fúthu in obair ar bith.
+description: >-
+  Úsáid an scil seo nuair is mian leat, agus tú ag tosú ar obair ar bith nó ag obair ar obair éigin,
+  tuairim an úsáideora/an fhorbróra a fháil/ceist a chur faoi na pointí a bhfuil ceist agat fúthu agus
+  gníomhú dá réir. Mar shampla, más rud é go bhfuil tú ag obair ar thionscadal agus go bhfuil sé
+  an-tábhachtach go bhfuil an chuid sin ceart agus go bhfuil an obair sin chomh tábhachtach nach
+  féidir í a laghdú go ginearálta, mínigh an chuid sin don fhorbróir/don úsáideoir ar an mbealach is
+  fearr agus cuir ceist mar sin í, agus gníomhaigh de réir an fhreagra a thugann an forbróir.
+  (Féadfaidh tú an próiseas cruthaithe ceiste a dhéanamh de réir na dtreorceanna atá sa scil seo.)
 ---
 
 # Réamhthreoir

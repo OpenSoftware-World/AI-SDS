@@ -1,6 +1,13 @@
 ---
 name: create-skill
-description: Gebruik dit als je voor een onderwerp of taak een skill (vaardigheid) wilt maken over hoe iets gedaan moet worden.
+description: >-
+  Gebruik deze skill als de gebruiker/ontwikkelaar voor een willekeurig onderwerp of taak een skill
+  (vaardigheid) wil maken over hoe je iets doet en deze als richtlijndocument voor AI-agenten wil
+  aanbieden. Bijvoorbeeld, als de gebruiker/ontwikkelaar je taken vraagt als "Maak een skill voor het
+  maken van notities.", "Maak een skill voor notities.", "Maak een skill voor projectinspectie.": lees
+  de instructies in deze skill stap voor stap en pas ze toe, maak een skill volgens de behoeften van
+  de gebruiker/ontwikkelaar en installeer deze op zijn/haar computer, dus in plug & play-vorm, zodat
+  de gebruiker/ontwikkelaar die skill gemakkelijk kan gebruiken.
 ---
 
 # Voorafgaande instructie

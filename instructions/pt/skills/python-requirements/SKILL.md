@@ -1,6 +1,12 @@
 ---
 name: python-requirements
-description: Utilize se precisares de gerir as dependências em projetos Python e de criar o ficheiro requirements.txt.
+description: >-
+  Utiliza esta skill se o utilizador/desenvolvedor te pedir para gerir as dependências num projeto
+  Python ou para as guardar no ficheiro requirements.txt. Por exemplo, se o utilizador/desenvolvedor
+  te pedir tarefas como "Guarda as dependências deste projeto no ficheiro requirements.txt.", "Examina
+  este meu projeto Python e torna as dependências instaláveis pelo utilizador.", lê passo a passo as
+  instruções desta skill e aplica-as da melhor forma, e coloca o ficheiro requirements.txt na raiz do
+  projeto.
 ---
 
 # O que precisas de saber para a gestão de dependências em projetos Python

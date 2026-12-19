@@ -1,6 +1,11 @@
 ---
 name: translation-specialist
-description: Verwenden Sie dies, wenn der Benutzer von Ihnen verlangt, eine Datei/ein Dokument usw. zu übersetzen.
+description: >-
+  Verwende diesen Skill, wenn der Nutzer/Entwickler dich bittet, eine Datei/ein Dokument usw.
+  vollständig in die betreffende Sprache zu übersetzen (der Nutzer muss sie angeben). Wenn der
+  Nutzer/Entwickler dir beispielsweise sagt "Übersetze README.md ins Französische.", "Übersetze die
+  Dokumente ins Chinesische.", lies die Anweisungen dieses Skills Schritt für Schritt und erstelle
+  eine Übersetzung, wie der Nutzer sie möchte.
 ---
 
 # Voranweisung

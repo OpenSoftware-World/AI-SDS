@@ -1,6 +1,15 @@
 ---
 name: create-webapp
-description: Käytä tätä, jos sinun on luotava verkkosovellus ratkaistaksesi jonkin ongelman mitä tahansa työtä varten.
+description: >-
+  Käytä tätä skilliä, jos käyttäjä/kehittäjä haluaa sinun mihin tahansa työhön liittyen ratkaisevan
+  ongelman tai jos on olemassa projektiajatus, joka pitää suunnitella / jonka hän haluaa sinun
+  suunnittelevan verkkosovelluksena. Esimerkiksi jos kehittäjä antaa sinulle ohjeen kuten ”Tee minulle
+  muistiinpanosovellus käyttäen BS5:ttä ja Flaskia.”, ”Tee minulle taloushallintatyökalu käyttäen
+  BS5:ttä, sen pitää olla verkkosovellus.”, lue tämän skillin ohjeet ja etene askel askeleelta ja
+  suunnittele käyttäjän/kehittäjän tarpeisiin parhaiten sopiva verkkosovellus. (Ja ethän tee AI Slopia
+  eli niitä valaistu/neon-efekteillä varustettuja halpoja designeja; jos kehittäjällä ei ole
+  nimenomaista pyyntöä sellaisesta, älä siis mene suoraa tietä ja tee sovellusta, vaan ole hieman
+  luovempi ja omaperäisempi ja noudata aikakauden standardeja.)
 ---
 
 # Johdanto-ohje

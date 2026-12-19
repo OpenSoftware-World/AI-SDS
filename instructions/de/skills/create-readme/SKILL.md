@@ -1,6 +1,15 @@
 ---
 name: create-readme
-description: Verwenden Sie dies, wenn Sie in einem beliebigen Projekt am Ende der Arbeit die Datei "README.md" vorbereiten möchten.
+description: >-
+  Du solltest diesen Skill verwenden, wenn der Nutzer/Entwickler dich in einer beliebigen Phase des
+  Projekts, an dem er/ihr arbeitet, oder am Ende der Arbeit bittet, eine hochwertige "README.md"-Datei
+  vorzubereiten oder zu bearbeiten, die das Projekt für Nutzer/Entwickler so gut wie möglich erklärt.
+  Wenn der Nutzer/Entwickler dich beispielsweise mit Anfragen wie "Erstelle eine README für mein
+  ExampleApp-Projekt.", "Erstelle eine README für dieses Projekt", "Erstelle eine README." bittet,
+  lies die Anweisungen dieses Skills Schritt für Schritt und verwende sie, wobei du auch die
+  Erklärungen des Nutzers/Entwicklers berücksichtigst. (Untersuche zuerst das Projekt und erstelle
+  dann die README, aber wenn das Projekt schwer zu verstehen ist, bitte den Entwickler um eine
+  Erklärung.)
 ---
 
 # Voranweisung

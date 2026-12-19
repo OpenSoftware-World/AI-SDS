@@ -1,6 +1,11 @@
 ---
 name: review-docs
-description: Gebruik dit als je aan het einde van het werk in een project de documentatie wilt onderzoeken en evalueren.
+description: >-
+  Gebruik deze skill als de gebruiker/ontwikkelaar je aan het einde van het werk of in een
+  willekeurige fase van het project vraagt om de voor het project gemaakte documenten te onderzoeken
+  en te beoordelen. Bijvoorbeeld, als de ontwikkelaar je dingen vraagt als "Onderzoek deze
+  documenten.", "Bekijk de documenten eens.": lees de instructies in deze skill stap voor stap en
+  presenteer het rapport aan de gebruiker.
 ---
 
 # Voorafgaande instructie

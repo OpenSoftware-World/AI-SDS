@@ -1,6 +1,19 @@
 ---
 name: check-management
-description: Úsáid é seo má iarrtar ort mar obair dheiridh i dtionscadal ar bith an tionscadal nó na hathruithe a dhéantar ar an tionscadal a sheiceáil.
+description: >-
+  Úsáid an scil seo nuair a iarrann an t-úsáideoir/an forbróir ort, ag aon chéim de thionscadal ar
+  bith nó ag deireadh na hoibre, an tionscadal nó comhpháirt ar leith den tionscadal sin a sheiceáil,
+  nó na hathruithe a rinneadh ar an tionscadal/comhpháirt sin a sheiceáil; agus nuair a iarrann siad
+  ort, de réir éilimh an úsáideora/an fhorbróra, an tionscadal sin nó comhpháirt den tionscadal sin a
+  sheiceáil, a iniúchadh, tástálacha a rith agus a chinntiú go bhfuil an tionscadal/comhpháirt sin ag
+  obair i gceart, seiceáil earráidí a dhéanamh, agus féachaint ar rioscaí féideartha. Mar shampla,
+  nuair a thugann an t-úsáideoir/an forbróir treorceanna duit mar "Seiceáil na hathruithe a rinne
+  mé/rinneamar ar mo thionscadal ExampleApp.", "Bí ag féachaint ar na hathruithe a rinne mé/rinneamar
+  ar mo thionscadal ExampleApp." nó "Déan iniúchadh ar an gcomhpháirt seo ar mo thionscadal
+  ExampleApp.", nó nuair a thugann siad cur síos níos sonraí agus a lorgaíonn siad obair uait dá réir
+  sin, léigh an scil seo agus lean na treorceanna céim ar chéim, ansin cuir an tuairisc faoi bhráid an
+  úsáideora/an fhorbróra. (Ní mór duit an obair seiceála/iniúchta a dhéanamh de réir na dtreorceanna
+  atá luaite anseo.)
 ---
 
 # Réamhthreoir

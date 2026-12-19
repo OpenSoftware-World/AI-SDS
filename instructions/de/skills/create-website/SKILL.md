@@ -1,6 +1,13 @@
 ---
 name: create-website
-description: Verwenden Sie dies, wenn Sie für eine beliebige Arbeit eine Website erstellen sollen.
+description: >-
+  Verwende diesen Skill, wenn der Nutzer/Entwickler möchte, dass du für eine beliebige Aufgabe eine
+  Website erstellst, eine Präsentationsseite machst oder für sein eigenes Projekt eine
+  detaillierte/normale Website machst. Wenn der Entwickler dich beispielsweise um Dinge wie "Entwirf
+  mir für dieses Projekt eine Landing Page." oder "Mach mir für dieses Projekt eine detaillierte
+  Website." bittet, lies die Anweisungen dieses Skills Schritt für Schritt und entwirf ihm eine
+  anständige Website, die kein AI Slop ist; kurz gesagt, nimm ernst, was der Entwickler sagt, und sei
+  originell.
 ---
 
 # Voranweisung

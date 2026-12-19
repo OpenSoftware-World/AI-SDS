@@ -1,6 +1,16 @@
 ---
 name: check-management
-description: Use this when you are asked to check or review a project, or the changes made on a project, as the end-of-work step in any project.
+description: >-
+  Use this skill when the user/developer asks you, at any stage of any project or at the end of the
+  work, to check the project or a specific component of the project, or to check the changes made to
+  that project/component, and when, according to the user's/developer's requests, they want you to
+  check, audit, run the tests and make sure that the project/component works correctly, inspect for
+  errors, and watch for potential risks. For example, when the user/developer gives you instructions
+  such as "Check the changes I/we made on my ExampleApp project.", "Take a look at the changes I/we
+  made on my ExampleApp project." or "Audit this component on my ExampleApp project.", or gives a more
+  detailed explanation and asks you to do work in line with it, read this skill and apply the
+  instructions step by step, then present the report to the user/developer. (You must do the
+  checking/auditing according to the instructions given here.)
 ---
 
 # Preliminary instruction

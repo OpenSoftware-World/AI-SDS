@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Käytä tätä, jos sinua pyydetään luomaan verkkosivusto mitä tahansa työtä varten.
+description: >-
+  Käytä tätä skilliä, jos käyttäjä/kehittäjä haluaa sinun mihinkään työhön liittyen luovan
+  verkkosivuston, tekevän esittelysivuston tai tekevän yksityiskohtaisen/tavallisen verkkosivuston
+  omalle projektilleen. Esimerkiksi jos kehittäjä pyytää sinulta asioita tyyliin ”Suunnittele minulle
+  Landing Page tätä projektiani varten.” tai ”Tee minulle yksityiskohtainen verkkosivusto tätä
+  projektiani varten.”, lue tämän skillin ohjeet askel askeleelta ja suunnittele hänelle kunnollinen,
+  ei-AI Slop -verkkosivusto – lyhyesti sanottuna, ota kehittäjän sanat vakavasti ja ole omaperäinen.
 ---
 
 # Johdanto-ohje

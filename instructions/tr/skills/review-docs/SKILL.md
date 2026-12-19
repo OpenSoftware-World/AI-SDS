@@ -1,6 +1,7 @@
 ---
 name: review-docs
-description: Herhangi bir projede iş sonu olarak dokümanları incelemek ve değerlendirmek istiyorsan bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici senden herhangi bir projede iş sonu olarak veya projenin herhangi bir aşamasında senden proje için oluşturulmuş dokümanları incelemeni ve değerlendirmeni istiyorsa kullan. Örneğin geliştirici senden "Bu dokümanları incele.", "Dokümanlara bir göz at." tarzı şeyler talep ediyorsa bu beceride yer alan talimatları adım adım okuyarak kullanıcıya rapor sun.
 ---
 
 # Ön talimat

@@ -1,6 +1,10 @@
 ---
 name: review-docs
-description: Use this when, as the end-of-work step in any project, you want to inspect and evaluate the documentation.
+description: >-
+  Use this skill when the user/developer asks you, in any project at the end of the work or at any
+  stage of the project, to examine and evaluate the documents created for the project. For example, if
+  the developer asks you for things like "Examine these documents.", "Take a look at the documents.",
+  read the instructions in this skill step by step and present a report to the user.
 ---
 
 # Preliminary instruction

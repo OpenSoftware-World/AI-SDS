@@ -1,6 +1,12 @@
 ---
 name: git-management
-description: Usalo se in qualsiasi progetto, alla fine del lavoro, ti viene chiesto di eseguire il commit del progetto usando git o di fare qualcos'altro con git.
+description: >-
+  Usa questa skill quando l'utente/sviluppatore ti chiede, in un progetto o al termine del lavoro, di
+  fare il commit del progetto o di una parte del progetto usando git, o vuole eseguire il push con
+  git, o vuole che tu faccia qualcos'altro con git. Ad esempio, se l'utente/sviluppatore ti dice cose
+  come "Committa.", "Pusha.", "Controlla e manda su GitHub.", leggi passo dopo passo le istruzioni in
+  questa skill ed esegui l'operazione richiesta dall'utente; se l'utente ha spiegato in modo molto
+  vago, puoi fargli domande.
 ---
 
 # Istruzioni preliminari

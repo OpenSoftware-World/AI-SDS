@@ -1,6 +1,13 @@
 ---
 name: create-skill
-description: Verwenden Sie dies, wenn zu einem beliebigen Thema oder einer beliebigen Arbeit ein Skill (Fähigkeit) zur Vorgehensweise erstellt werden soll.
+description: >-
+  Verwende diesen Skill, wenn der Nutzer/Entwickler einen Skill zu einem beliebigen Thema oder einer
+  Aufgabenstellung erstellen und ihn als Anleitungsdokument für KI-Agenten präsentieren möchte. Wenn
+  der Nutzer/Entwickler dich beispielsweise um Dinge wie "Erstelle einen Skill zum Notizenmachen.",
+  "Erstelle einen Skill für Notizen.", "Erstelle einen Skill für die Projektprüfung." bittet, lies und
+  wende die Anweisungen dieses Skills Schritt für Schritt an, erstelle einen Skill gemäß den
+  Bedürfnissen des Nutzers/Entwicklers und installiere ihn auf seinem Computer, d. h. im
+  Plug-and-Play-Stil, sodass der Nutzer/Entwickler diesen Skill problemlos verwenden kann.
 ---
 
 # Voranweisung

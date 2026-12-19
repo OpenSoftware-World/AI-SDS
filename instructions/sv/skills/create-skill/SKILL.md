@@ -1,6 +1,13 @@
 ---
 name: create-skill
-description: Använd detta om du vill skapa en skill (färdighet) om hur man gör något för ett ämne eller arbete.
+description: >-
+  Använd den här skillen om användaren/utvecklaren vill skapa en skill (färdighet) om hur man gör
+  något för vilket ämne eller arbete som helst och presentera den som ett vägledande dokument för
+  AI-agenter. Om användaren/utvecklaren till exempel ber dig om arbete i stil med ”Gör en färdighet
+  för anteckningar.”, ”Skapa en skill för anteckningar.”, ”Skapa en färdighet för projektgranskning.”,
+  ska du läsa och följa instruktionerna i den här skillen steg för steg och skapa en skill utifrån
+  användarens/utvecklarens behov och installera den på hens dator, alltså så att
+  användaren/utvecklaren enkelt kan använda skillen – plug & play.
 ---
 
 # Förhandsinstruktion

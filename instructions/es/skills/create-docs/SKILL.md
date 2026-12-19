@@ -1,6 +1,16 @@
 ---
 name: create-docs
-description: Úsalo si al final de un trabajo en cualquier proyecto quieres preparar documentación de guía para los usuarios.
+description: >-
+  Debes usar esta habilidad cuando el usuario/desarrollador te pida, en cualquier proyecto, al
+  finalizar el trabajo o en cualquier etapa del proyecto, que prepares documentación a modo de guía
+  para todo el proyecto o para cualquier componente del proyecto, de forma que resulte útil a los
+  usuarios/desarrolladores. Por ejemplo, si el usuario/desarrollador te pide que prepares
+  documentación o crees un documento con expresiones como "Crea documentación para mi proyecto
+  ExampleApp.", "¿Podrías preparar documentación para el componente ExampleComponent de mi proyecto
+  ExampleApp.", lee y aplica las instrucciones de esta habilidad paso a paso para crear documentación
+  de calidad para los usuarios/desarrolladores. (Crea el trabajo de documentación basándote en esta
+  habilidad, pero si hay partes que te intrigan, puedes preguntar al usuario/desarrollador (en vez de
+  preguntarlo todo, pregunta solo cuando sea necesario.))
 ---
 
 # Instrucción previa

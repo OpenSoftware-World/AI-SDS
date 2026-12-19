@@ -1,6 +1,18 @@
 ---
 name: check-management
-description: Brug dette, hvis du bliver bedt om at kontrollere projektet eller ændringerne foretaget på projektet som afslutning på arbejdet i et givet projekt.
+description: >-
+  Brug denne skill, når brugeren/udvikleren beder dig om – på et hvilket som helst tidspunkt i et
+  projekt eller ved afslutningen af et arbejde – at kontrollere projektet eller en bestemt komponent i
+  det pågældende projekt, eller at kontrollere de ændringer, der er foretaget på
+  projektet/komponenten, og når brugeren/udvikleren ifølge sine ønsker beder dig om at kontrollere,
+  revidere, køre testene og sikre, at projektet/komponenten fungerer korrekt, tjekke for fejl og holde
+  øje med mulige risici, så brug denne skill. Hvis brugeren/udvikleren f.eks. siger til dig
+  »Kontroller de ændringer, jeg/vi har lavet på mit ExampleApp-projekt.«, »Tag et kig på de ændringer,
+  jeg/vi har lavet på mit ExampleApp-projekt.« eller »Revidér lige denne komponent i mit
+  ExampleApp-projekt.«, eller giver en mere detaljeret forklaring og beder dig om at udføre et arbejde
+  i den retning, så læs denne skill og følg instruktionerne trin for trin, og præsentér derefter
+  rapporten for brugeren/udvikleren. (Du skal udføre kontrol-/revisionsarbejdet i henhold til
+  instruktionerne her.)
 ---
 
 # Forhåndsinstruktion

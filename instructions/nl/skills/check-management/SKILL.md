@@ -1,6 +1,19 @@
 ---
 name: check-management
-description: Gebruik dit als je aan het einde van het werk in een project wordt gevraagd het project of de wijzigingen die op het project zijn aangebracht te controleren.
+description: >-
+  Gebruik deze skill wanneer de gebruiker/ontwikkelaar je vraagt om een project of een specifiek
+  onderdeel van het project in een willekeurige fase of aan het einde van het werk te controleren, of
+  om de wijzigingen die aan dat project/onderdeel zijn gemaakt te controleren, en wanneer hij/zij je
+  op basis van de wensen van de gebruiker/ontwikkelaar vraagt om het betreffende project of onderdeel
+  te controleren, te inspecteren, de tests uit te voeren en je ervan te vergewissen dat het
+  project/onderdeel correct werkt, fouten op te sporen en mogelijke risico's in het oog te houden.
+  Bijvoorbeeld wanneer de gebruiker/ontwikkelaar tegen je zegt: "Controleer de wijzigingen die ik heb
+  gemaakt/we hebben gemaakt in mijn project ExampleApp.", "Bekijk de wijzigingen die ik heb gemaakt/we
+  hebben gemaakt in mijn project ExampleApp eens." of "Inspecteer dit onderdeel in mijn project
+  ExampleApp.", of wanneer hij een uitgebreidere uitleg geeft en je vraagt om in die richting werk te
+  verrichten: lees deze skill, volg en pas de instructies stap voor stap toe en presenteer daarna het
+  rapport aan de gebruiker/ontwikkelaar. (Je moet het controle-/inspectiewerk uitvoeren volgens de
+  instructies die hier staan.)
 ---
 
 # Voorafgaande instructie

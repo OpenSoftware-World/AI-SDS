@@ -1,6 +1,11 @@
 ---
 name: review-docs
-description: Úsalo si al final de un trabajo en cualquier proyecto quieres examinar y evaluar la documentación.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador te pida, en cualquier proyecto al finalizar el
+  trabajo o en cualquier etapa del proyecto, que examines y evalúes los documentos creados para el
+  proyecto. Por ejemplo, si el desarrollador te pide cosas como "Examina estos documentos.", "Echa un
+  vistazo a los documentos.", lee las instrucciones de esta habilidad paso a paso y presenta un
+  informe al usuario.
 ---
 
 # Instrucción previa

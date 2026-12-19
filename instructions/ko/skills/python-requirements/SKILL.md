@@ -1,6 +1,9 @@
 ---
 name: python-requirements
-description: Python 프로젝트에서 의존성을 관리해야 하고 requirements.txt 파일을 만들어야 한다면 이것을 사용하세요.
+description: >-
+  이 스킬은 사용자/개발자가 Python 프로젝트에서 의존성을 관리해 달라고 요청하거나, 그것들을 requirements.txt 파일에 기록해 달라고 요청할 때 이것을 사용하세요.
+  예를 들어 사용자/개발자가 당신에게 "이 프로젝트의 의존성을 requirements.txt 파일에 기록해 줘.", "이 Python 프로젝트를 검토하고 의존성을 사용자가 설치할 수
+  있는 형태로 만들어 줘." 같은 작업을 요청한다면 이 스킬의 지시를 단계별로 읽어 최선의 방식으로 적용하고 프로젝트 루트에 requirements.txt 파일을 배치하세요.
 ---
 
 # Python 프로젝트에서 의존성 관리를 위해 알아야 할 것들

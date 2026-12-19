@@ -1,6 +1,13 @@
 ---
 name: grammar-fix
-description: Úsáid é seo má iarrtar ort ag deireadh oibre ar bith ceartú gramadaí a dhéanamh ar théacs nó ar dhoiciméad.
+description: >-
+  Úsáid an scil seo nuair a iarrann an t-úsáideoir/an forbróir ort, le linn fhorbairt tionscadail nó
+  ag deireadh na hoibre, na doiciméid atá ullmhaithe don tionscadal ar fad nó do chuid de a iniúchadh
+  agus a scrúdú, agus ceartú gramadaí a dhéanamh nuair is gá dar leat. Mar shampla, má thugann an
+  forbróir treorceanna duit mar "Scrúdaigh na doiciméid sa fillteán Docs agus ceartaigh na hearráidí
+  gramadaí.", "Ceartaigh na botúin litrithe sa fillteán Docs.", léigh treorceanna na scile seo céim ar
+  chéim agus úsáid í faoi choinníoll nach ndéanfaidh tú ceartú ach amháin in áiteanna a bhfuil tú
+  cinnte fúthu.
 ---
 
 # Réamhthreoir

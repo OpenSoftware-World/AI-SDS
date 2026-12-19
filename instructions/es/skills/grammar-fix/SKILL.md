@@ -1,6 +1,13 @@
 ---
 name: grammar-fix
-description: Úsalo si al final de cualquier trabajo se te pide corregir la gramática de un texto o documento.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador te pida, durante el desarrollo de un proyecto o
+  al finalizar el trabajo, auditar y examinar los documentos preparados para todo el proyecto o para
+  una parte de él, y hacer correcciones gramaticales donde lo consideres necesario. Por ejemplo, si el
+  desarrollador te da instrucciones como "Examina los documentos de la carpeta Docs y corrige los
+  errores de gramática.", "Corrige las faltas de ortografía de la carpeta Docs.", lee las
+  instrucciones de esta habilidad paso a paso y úsala con la condición de hacer correcciones solo
+  donde estés seguro.
 ---
 
 # Instrucción previa

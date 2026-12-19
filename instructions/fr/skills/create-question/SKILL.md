@@ -1,6 +1,13 @@
 ---
 name: create-question
-description: Utilisez-le lorsque vous voulez recueillir l'avis de l'utilisateur ou poser des questions sur des points qui vous intriguent dans n'importe quelle tâche.
+description: >-
+  Utilise cette compétence lorsque tu commences n'importe quelle tâche ou que tu travailles sur une
+  tâche, chaque fois que tu veux recueillir l'avis de l'utilisateur/du développeur/poser des questions
+  sur des parties qui t'intriguent et agir en conséquence. Par exemple, si tu travailles sur un projet
+  et qu'il est très important que cette partie soit correcte et que la tâche est trop importante pour
+  être réduite au général, explique cette partie au développeur/à l'utilisateur de la meilleure façon
+  possible et pose-la comme question, puis agis selon la réponse donnée par le développeur. (Tu peux
+  réaliser le processus de création de question selon les instructions de cette compétence.)
 ---
 
 # Instruction préalable

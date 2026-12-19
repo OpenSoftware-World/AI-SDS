@@ -1,6 +1,12 @@
 ---
 name: git-management
-description: Use this when, as the end-of-work step in any project, you are asked to commit the project using git or to do something else with git.
+description: >-
+  Use this skill when the user/developer wants you to commit the project or a part of the project in a
+  project or at the end of the work using git, or wants you to perform a push operation with git, or
+  wants you to do anything else with git. For example, if the user/developer says things to you like
+  "Commit.", "Push.", "Check and send to GitHub.", read the instructions in this skill step by step
+  and perform the operation the user wants; if the user has described it very vaguely, you may ask
+  them a question.
 ---
 
 # Preliminary instruction

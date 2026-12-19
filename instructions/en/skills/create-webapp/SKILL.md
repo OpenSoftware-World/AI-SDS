@@ -1,6 +1,15 @@
 ---
 name: create-webapp
-description: Use this when you need to create a web application to solve a problem for any job.
+description: >-
+  Use this skill when the user/developer wants you to design a web application for any task to solve a
+  problem, or if there is a project idea, to design it as a web application. For example, if the
+  developer gives you an instruction such as "Make me a notes app using BS5, Flask.", "Using BS5, make
+  me a financial management tool, in the form of a web application.", read the instructions in this
+  skill and proceed step by step to design the most suitable web application for the
+  user's/developer's needs. (And please don't make AI Slop, I mean those cheap designs with
+  flashy/neon effects; that is, unless the developer specifically asks you for such a thing, please
+  don't just follow plain logic to make an app, instead be a bit more creative and original and keep
+  up with the standards of the age.)
 ---
 
 # Preliminary instruction

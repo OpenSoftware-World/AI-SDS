@@ -1,6 +1,12 @@
 ---
 name: git-management
-description: Käytä tätä, jos missä tahansa projektissa pyydetään työn lopuksi commitoimaan projekti gitiä käyttäen tai tekemään gitillä jotain muuta.
+description: >-
+  Käytä tätä skilliä, kun käyttäjä/kehittäjä haluaa sinun commitoivan projektin tai kyseisen projektin
+  jonkin osan gitillä projektissa tai työn lopussa, tai haluaa sinun tekevän push-operaation gitillä,
+  tai haluaa sinun tekevän jotain muuta gitillä. Esimerkiksi jos käyttäjä/kehittäjä sanoo sinulle
+  asioita tyyliin ”Commii se.”, ”Pushaa se.”, ”Tarkista ja lähetä GitHubiin.”, lue tämän skillin
+  ohjeet askel askeleelta ja tee käyttäjän haluama toimenpide; jos käyttäjä on selittänyt sen hyvin
+  epämääräisesti, voit kysyä häneltä.
 ---
 
 # Johdanto-ohje

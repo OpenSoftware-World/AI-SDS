@@ -1,6 +1,12 @@
 ---
 name: create-skill
-description: Use this when you want to create a skill on how to do something for any subject or job.
+description: >-
+  Use this skill when the user/developer wants to create a skill for any topic or task about how to do
+  it and present it as a guidance document to AI agents. For example, if the user/developer requests
+  from you things like "Make a skill for note-taking.", "Create a skill for notes.", "Create a skill
+  for project auditing.", read and apply the instructions in this skill step by step, create a skill
+  according to the needs of the user/developer, and install it on their computer, i.e. in a plug &
+  play manner so that the user/developer can easily use that skill.
 ---
 
 # Preliminary instruction

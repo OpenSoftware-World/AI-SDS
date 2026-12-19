@@ -1,6 +1,17 @@
 ---
 name: check-management
-description: Käytä tätä, jos missä tahansa projektissa pyydetään työn lopuksi tarkistamaan projekti tai projektiin tehdyt muutokset.
+description: >-
+  Käytä tätä skilliä, kun käyttäjä/kehittäjä pyytää sinulta – missä tahansa projektin vaiheessa tai
+  työn lopussa – että tarkistat projektin tai kyseisen projektin tietyn komponentin taikka tarkistat
+  kyseiseen projektiin/komponenttiin tehdyt muutokset, ja kun käyttäjä/kehittäjä toiveidensa
+  mukaisesti pyytää sinua tarkistamaan, valvomaan/auditoimaan, ajamaan testit ja varmistamaan, että
+  projekti/komponentti toimii oikein, tarkastamaan virheitä ja seuraamaan mahdollisia riskejä, käytä
+  tätä skilliä. Esimerkiksi kun käyttäjä/kehittäjä sanoo sinulle: ”Tarkista muutokset, jotka olen
+  tehnyt / olemme tehneet ExampleApp-projektiini.”, ”Katso vähän muutoksia, jotka olen tehnyt / olemme
+  tehneet ExampleApp-projektiini.” tai ”Tarkasta tämä komponentti ExampleApp-projektissani.”, tai
+  antaa yksityiskohtaisemman selityksen ja pyytää sinua tekemään työtä tämän suuntaisesti, lue tämä
+  skilli ja seuraa ohjeita askel askeleelta ja esitä sen jälkeen raportti käyttäjälle/kehittäjälle.
+  (Tarkistus-/auditointityö on tehtävä tässä annettujen ohjeiden mukaisesti.)
 ---
 
 # Johdanto-ohje

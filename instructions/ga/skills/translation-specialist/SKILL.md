@@ -1,6 +1,10 @@
 ---
 name: translation-specialist
-description: Úsáid é seo nuair a iarrann an t-úsáideoir ort comhad/doiciméad srl. a aistriú.
+description: >-
+  Úsáid an scil seo nuair a iarrann an t-úsáideoir/an forbróir ort comhad/doiciméad etc. a aistriú go
+  hiomlán go dtí an teanga ábhartha (ní mór don úsáideoir a shonrú). Mar shampla, má deir an
+  t-úsáideoir/an forbróir leat "Aistrigh README.md go Fraincis.", "Aistrigh na doiciméid go Sínis.",
+  léigh treorceanna na scile seo céim ar chéim agus déan aistriú mar is mian leis an úsáideoir.
 ---
 
 # Réamhthreoir

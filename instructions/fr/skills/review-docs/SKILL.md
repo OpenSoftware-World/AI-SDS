@@ -1,6 +1,11 @@
 ---
 name: review-docs
-description: Utilisez-le si, à la fin du travail sur un projet, vous souhaitez examiner et évaluer les documents.
+description: >-
+  Utilise cette compétence lorsque l'utilisateur/le développeur te demande, dans n'importe quel projet
+  à la fin du travail ou à n'importe quelle étape du projet, d'examiner et d'évaluer les documents
+  créés pour le projet. Par exemple, si le développeur te demande des choses comme « Examine ces
+  documents. », « Jette un œil aux documents. », lis les instructions de cette compétence étape par
+  étape et présente un rapport à l'utilisateur.
 ---
 
 # Instruction préalable

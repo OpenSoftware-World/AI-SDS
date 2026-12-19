@@ -1,6 +1,14 @@
 ---
 name: create-readme
-description: Úsáid é seo más mian leat comhad "README.md" a ullmhú mar obair dheiridh i dtionscadal ar bith.
+description: >-
+  Ba chóir duit an scil seo a úsáid nuair a iarrann an t-úsáideoir/an forbróir ort, ag aon chéim den
+  tionscadal a bhfuil tú ag obair air/nó atá sibh ag obair air nó ag deireadh na hoibre, comhad
+  "README.md" ar ardchaighdeán a ullmhú nó a chur in eagar a mhíníonn an tionscadal chomh maith agus
+  is féidir don úsáideoir/do na forbróirí. Mar shampla, má iarrann an t-úsáideoir/an forbróir ort
+  "Ullmhaigh README do mo thionscadal ExampleApp.", "Ullmhaigh README don tionscadal seo", "Cruthaigh
+  README." mar iarratais, léigh treorceanna na scile seo céim ar chéim agus úsáid iad bunaithe freisin
+  ar mhínithe an úsáideora/an fhorbróra. (Féach ar an tionscadal ar dtús agus ansin cruthaigh an
+  README, ach má tá an tionscadal deacair le tuiscint, iarr míniú ar an bhforbróir.)
 ---
 
 # Réamhthreoir

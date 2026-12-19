@@ -1,6 +1,7 @@
 ---
 name: create-question
-description: Herhangi bir iş için merak ettiğin kısımlarda kullanıcının fikrini almak veya soru sormak istediğin zaman bunu kullan.
+description: >-
+  Bu beceriyi herhangi bir işe başlarken veya bir iş üzerinde çalışırken merak ettiğin kısımlarda kullanıcının/geliştiricinin fikrini almak/soru sormak ve ona göre hareket etmek istediğin zaman kullan. Örneğin bir proje üzerinde çalışıyorsan ve o kısmın doğru olması çok önemliyse ve o iş genele indirgenemeyecek kadar önem arz ediyorsa o kısmı geliştiriciye/kullanıcıya en güzel şekilde açıklayarak soru olarak sor ve geliştiricinin verdiği cevaba göre hareket et. (Bu beceride yer alan talimatlara göre soru oluşturma işlemini gerçekleştirebilirsin.)
 ---
 
 # Ön talimat

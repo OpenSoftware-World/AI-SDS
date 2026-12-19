@@ -1,6 +1,13 @@
 ---
 name: create-question
-description: Utilize quando, em qualquer trabalho, quiseres obter a opinião do utilizador ou fazer uma pergunta sobre partes que te despertam curiosidade.
+description: >-
+  Utiliza esta skill quando, ao começares qualquer trabalho ou enquanto trabalhas num trabalho, nos
+  pontos que te deixam curioso quiseres obter a opinião/fazer perguntas ao utilizador/desenvolvedor e
+  agir em conformidade. Por exemplo, se estiveres a trabalhar num projeto e essa parte for muito
+  importante para estar correta e esse trabalho for demasiado importante para ser generalizado,
+  explica essa parte da melhor forma ao utilizador/desenvolvedor e faz a pergunta, e depois age de
+  acordo com a resposta dada pelo desenvolvedor. (Podes realizar a criação da pergunta de acordo com
+  as instruções contidas nesta skill.)
 ---
 
 # Instrução prévia

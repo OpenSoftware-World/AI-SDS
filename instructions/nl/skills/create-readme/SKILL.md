@@ -1,6 +1,14 @@
 ---
 name: create-readme
-description: Gebruik dit als je aan het einde van het werk in een project het bestand "README.md" wilt opstellen.
+description: >-
+  Je moet deze skill gebruiken als de gebruiker/ontwikkelaar je, in een willekeurige fase van het
+  project waaraan hij/zij of jullie werken of aan het einde van het werk, vraagt om een kwalitatief
+  "README.md"-bestand op te stellen of te bewerken dat het project zo goed mogelijk kan beschrijven
+  voor gebruikers/ontwikkelaars. Bijvoorbeeld, als de gebruiker/ontwikkelaar je vraagt om "Stel een
+  README op voor mijn project ExampleApp.", "Stel een README op voor dit project", "Maak de README
+  aan.": lees de instructies in deze skill stap voor stap en gebruik ze ook op basis van de uitleg van
+  de gebruiker/ontwikkelaar. (Onderzoek eerst het project en maak dan pas de README, maar als het
+  project moeilijk te begrijpen is, vraag dan uitleg aan de ontwikkelaar.)
 ---
 
 # Voorafgaande instructie

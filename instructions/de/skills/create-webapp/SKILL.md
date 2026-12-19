@@ -1,6 +1,15 @@
 ---
 name: create-webapp
-description: Verwenden Sie dies, wenn Sie für eine beliebige Arbeit eine Webanwendung erstellen müssen, um ein Problem zu lösen.
+description: >-
+  Verwende diesen Skill, wenn der Nutzer/Entwickler möchte, dass du für eine beliebige Aufgabe zur
+  Lösung eines Problems oder wenn es eine Projektidee gibt diese als Webanwendung entwirfst. Wenn der
+  Entwickler dir beispielsweise eine Anweisung wie "Erstelle mir mit BS5 und Flask eine Notiz-App.",
+  "Erstelle mir mit BS5 ein Finanzverwaltungstool, und zwar in Form einer Webanwendung." gibt, lies
+  die Anweisungen dieses Skills und gehe Schritt für Schritt vor, um die für die Bedürfnisse des
+  Nutzers/Entwicklers am besten geeignete Webanwendung zu entwerfen. (Und bitte mach keinen AI Slop,
+  also diese billigen Designs mit leuchtenden/Neon-Effekten; das heißt, wenn der Entwickler dich nicht
+  ausdrücklich um so etwas bittet, folge bitte nicht einfach plump der Logik beim App-Bauen, sondern
+  sei etwas kreativer und origineller und halte dich an die Standards der Zeit.)
 ---
 
 # Voranweisung

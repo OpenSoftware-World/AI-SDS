@@ -1,6 +1,10 @@
 ---
 name: translation-specialist
-description: Käytä tätä, kun käyttäjä pyytää sinua kääntämään tiedoston/dokumentin ym.
+description: >-
+  Käytä tätä skilliä, kun käyttäjä/kehittäjä pyytää sinua kääntämään tiedoston/dokumentin tms.
+  täydellisesti kyseiselle kielelle (käyttäjän on kerrottava se). Esimerkiksi jos käyttäjä/kehittäjä
+  sanoo sinulle ”Käännä README.md ranskaksi.”, ”Käännä dokumentit kiinaksi.”, lue tämän skillin ohjeet
+  askel askeleelta ja tee käännös käyttäjän haluamalla tavalla.
 ---
 
 # Johdanto-ohje

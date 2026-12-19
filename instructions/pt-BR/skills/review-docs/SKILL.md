@@ -1,6 +1,10 @@
 ---
 name: review-docs
-description: Se em qualquer projeto, ao final do trabalho, você quiser examinar e avaliar a documentação, use isto.
+description: >-
+  Use esta skill se o usuário/desenvolvedor pedir, ao final do trabalho ou em qualquer fase do
+  projeto, que você examine e avalie os documentos criados para o projeto. Por exemplo, se o
+  desenvolvedor pedir coisas como "Examine estes documentos.", "Dá uma olhada nos documentos.", leia
+  passo a passo as instruções contidas nesta skill e apresente o relatório ao usuário.
 ---
 
 # Instrução prévia

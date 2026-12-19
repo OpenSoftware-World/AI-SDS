@@ -1,6 +1,16 @@
 ---
 name: create-webapp
-description: Utilisez-le si vous devez créer une application Web pour résoudre un problème dans le cadre de n'importe quelle tâche.
+description: >-
+  Utilise cette compétence lorsque l'utilisateur/le développeur te demande, pour n'importe quelle
+  tâche, de concevoir une application web pour résoudre un problème, ou s'il a une idée de projet, de
+  la concevoir sous forme d'application web. Par exemple, si le développeur te donne une instruction
+  du type « Fais-moi une application de notes en utilisant BS5, Flask. », « En utilisant BS5, fais-moi
+  un outil de gestion financière, sous forme d'application web. », lis les instructions de cette
+  compétence et avance étape par étape pour concevoir l'application web la plus adaptée aux besoins de
+  l'utilisateur/du développeur. (Et s'il te plaît, ne fais pas de AI Slop, c'est-à-dire ces designs
+  bon marché avec des effets lumineux/néon ; autrement dit, sauf si le développeur te demande
+  spécifiquement une telle chose, ne suis pas simplement une logique basique pour faire une app, sois
+  plutôt un peu plus créatif et original et mets-toi au niveau des standards de l'époque.)
 ---
 
 # Instruction préalable

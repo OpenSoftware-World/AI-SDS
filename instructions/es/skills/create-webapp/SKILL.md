@@ -1,6 +1,15 @@
 ---
 name: create-webapp
-description: Úsalo si necesitas crear una aplicación web para resolver un problema en cualquier trabajo.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador quiera que diseñes una aplicación web para
+  cualquier tarea con el fin de resolver un problema, o si tiene una idea de proyecto, que la diseñes
+  como aplicación web. Por ejemplo, si el desarrollador te da una instrucción como "Hazme una
+  aplicación de notas usando BS5, Flask.", "Usando BS5, hazme una herramienta de gestión financiera,
+  en forma de aplicación web.", lee las instrucciones de esta habilidad y avanza paso a paso para
+  diseñar la aplicación web más adecuada a las necesidades del usuario/desarrollador. (Y por favor no
+  hagas AI Slop, o sea esos diseños baratos con efectos de luces/neón; es decir, salvo que el
+  desarrollador te lo pida específicamente, por favor no sigas la lógica simple para hacer una app,
+  sino sé un poco más creativo y original y ponte al día con los estándares de la época.)
 ---
 
 # Instrucción previa

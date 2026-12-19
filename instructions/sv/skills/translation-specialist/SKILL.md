@@ -1,6 +1,10 @@
 ---
 name: translation-specialist
-description: Använd detta när användaren ber dig översätta en fil/dokument med mera.
+description: >-
+  Använd den här skillen när användaren/utvecklaren ber dig översätta en fil/dokument etc.
+  fullständigt till det relevanta språket (som användaren ska ange). Om användaren/utvecklaren till
+  exempel säger till dig ”Översätt README.md till franska.”, ”Översätt dokumenten till kinesiska.”,
+  läs instruktionerna i den här skillen steg för steg och gör en översättning som användaren önskar.
 ---
 
 # Förhandsinstruktion

@@ -1,6 +1,12 @@
 ---
 name: create-website
-description: Úsalo si se te pide crear un sitio web para cualquier trabajo.
+description: >-
+  Usa esta habilidad cuando el usuario/desarrollador quiera que crees un sitio web para cualquier
+  tarea, que hagas un sitio promocional, o que hagas un sitio web detallado/normal para su propio
+  proyecto. Por ejemplo, si el desarrollador te pide cosas como "Diseñame una Landing Page para este
+  proyecto." o "Hazme un sitio web detallado para este proyecto.", lee las instrucciones de esta
+  habilidad paso a paso y diséñale un sitio web en condiciones que no sea AI Slop; en resumen, toma en
+  serio lo que dice el desarrollador y sé original.
 ---
 
 # Instrucción previa

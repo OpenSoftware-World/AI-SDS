@@ -1,6 +1,10 @@
 ---
 name: review-docs
-description: Använd detta om du i slutet av arbetet i ett projekt vill granska och utvärdera dokumentationen.
+description: >-
+  Använd den här skillen om användaren/utvecklaren i ett projekt vid arbetets slut eller i något skede
+  ber dig granska och utvärdera de dokument som skapats för projektet. Om utvecklaren till exempel ber
+  dig om saker i stil med ”Granska de här dokumenten.”, ”Ta en titt på dokumenten.”, läs
+  instruktionerna i den här skillen steg för steg och presentera rapporten för användaren.
 ---
 
 # Förhandsinstruktion

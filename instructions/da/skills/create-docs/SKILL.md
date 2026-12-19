@@ -1,6 +1,16 @@
 ---
 name: create-docs
-description: Brug dette, hvis du som afslutning på arbejdet i et givet projekt vil udarbejde dokumenter, der kan vejlede brugerne.
+description: >-
+  Du bør bruge denne skill, når brugeren/udvikleren i et hvilket som helst projekt – ved afslutningen
+  af arbejdet eller i en hvilken som helst fase – beder dig om at udarbejde vejledende dokumenter for
+  hele projektet eller for en hvilken som helst komponent i projektet, som er nyttige for
+  brugerne/udviklerne. Hvis brugeren/udvikleren f.eks. med formuleringer som »Opret dokumentation til
+  mit ExampleApp-projekt.«, »Kunne du lave dokumentation til ExampleComponent-komponenten i mit
+  ExampleApp-projekt?« beder dig om at udarbejde dokumentation eller oprette et dokument, skal du læse
+  instruktionerne i denne skill trin for trin og anvende dem for at oprette kvalificeret dokumentation
+  til brugerne/udviklerne. (Udfør dokumentoprettelsen på grundlag af denne skill, men hvis der er
+  dele, du er i tvivl om, kan du spørge brugeren/udvikleren (spørg ikke om alt, men kun når det er
+  nødvendigt.)
 ---
 
 # Forhåndsinstruktion

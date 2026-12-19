@@ -1,6 +1,17 @@
 ---
 name: check-management
-description: Usalo se in qualsiasi progetto, alla fine del lavoro, ti viene chiesto di controllare il progetto o le modifiche apportate al progetto.
+description: >-
+  Usa questa skill quando l'utente/sviluppatore ti chiede di controllare un progetto o un componente
+  specifico del progetto in qualsiasi fase o al termine del lavoro, oppure di controllare le modifiche
+  apportate a quel progetto/componente, e quando, in base alle richieste dell'utente/sviluppatore, ti
+  chiede di controllare, verificare, eseguire i test e assicurarti che il progetto/componente funzioni
+  correttamente, effettuare il debug e monitorare i possibili rischi. Ad esempio, quando
+  l'utente/sviluppatore ti dice "Controlla le modifiche che ho fatto/abbiamo fatto sul mio progetto
+  ExampleApp.", "Dai un'occhiata alle modifiche che ho fatto/abbiamo fatto sul mio progetto
+  ExampleApp." o "Verifica questo componente sul mio progetto ExampleApp.", oppure quando fornisce una
+  spiegazione più dettagliata e ti chiede di svolgere un lavoro in tal senso, leggi questa skill,
+  segui e applica le istruzioni passo dopo passo, quindi presenta il rapporto all'utente/sviluppatore.
+  (Devi eseguire il lavoro di controllo/verifica secondo le istruzioni qui contenute.)
 ---
 
 # Istruzioni preliminari

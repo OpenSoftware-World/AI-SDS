@@ -1,6 +1,12 @@
 ---
 name: git-management
-description: Använd detta om du i slutet av arbetet i ett projekt blir ombedd att committa projektet med git eller göra något annat med git.
+description: >-
+  Använd den här skillen när användaren/utvecklaren vill att du committar ett projekt eller en del av
+  det aktuella projektet med git i ett projekt eller vid arbetets slut, eller vill att du gör en push
+  med git, eller vill att du gör något annat med git. Om användaren/utvecklaren till exempel säger
+  saker i stil med ”Committa det.”, ”Pusha det.”, ”Kontrollera det och skicka det till GitHub.”, läs
+  instruktionerna i den här skillen steg för steg och utför den åtgärd användaren vill; om användaren
+  har förklarat det mycket otydligt får du ställa en fråga till hen.
 ---
 
 # Förhandsinstruktion

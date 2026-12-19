@@ -1,6 +1,13 @@
 ---
 name: create-readme
-description: Använd detta om du i slutet av arbetet i ett projekt vill förbereda filen "README.md".
+description: >-
+  Du bör använda den här skillen när användaren/utvecklaren i något skede av projektet som hen/ni
+  arbetar med eller vid arbetets slut ber dig ta fram eller redigera en kvalificerad ”README.md”-fil
+  som kan beskriva projektet så bra som möjligt för användarna/utvecklarna. Om användaren/utvecklaren
+  till exempel ber dig om saker som ”Ta fram en README för mitt ExampleApp-projekt.”, ”Ta fram en
+  README för det här projektet”, ”Skapa README.”, läs instruktionerna i den här skillen steg för steg
+  och tillämpa dem med utgångspunkt i användarens/utvecklarens förklaringar. (Undersök först projektet
+  och ta sedan fram README, men om projektet är svårt att förstå, be utvecklaren om en förklaring.)
 ---
 
 # Förhandsinstruktion

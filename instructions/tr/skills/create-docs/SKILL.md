@@ -1,6 +1,7 @@
 ---
 name: create-docs
-description: Herhangi bir projede iş sonu olarak kullanıcılara rehberlik niteliğinde dokümanlar hazırlamak istiyorsan bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici senden herhangi bir projede o projenin iş sonunda veya herhangi bir aşamasında iken senden projenin tamamı için veya projenin herhangi bir bileşeni için kullanıcılara/geliştiricilere faydalı olacak şekilde rehberlik niteliğinde dokümanlar hazırlamanı talep ettiği zaman kullanmalısın. Örneğin kullanıcı/geliştirici sana "ExampleApp projem için doküman oluştur.", "ExampleApp projemin ExampleComponent bileşeni için doküman hazırlasana." tarzı ifadelerle senden doküman hazırlamanı veya belge oluşturmanı talep ettiyse bu beceride yer alan talimatları adım adım okuyarak ve onları uygulayarak kullanıcılar/geliştiriciler için nitelikli dokümanlar oluşturmalısın. (Doküman oluşturma işini bu beceriye dayanarak oluştur ancak merak ettiğin kısımlar var ise kullanıcıya/geliştiriciye sorabilirsin (her şeyi sormak yerine yalnızca gerektiği zaman sor.)
 ---
 
 # Ön talimat

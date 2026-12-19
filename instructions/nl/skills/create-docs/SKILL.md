@@ -1,6 +1,16 @@
 ---
 name: create-docs
-description: Gebruik dit als je aan het einde van het werk in een project documentatie wilt opstellen die als leidraad voor gebruikers dient.
+description: >-
+  Je moet deze skill gebruiken wanneer de gebruiker/ontwikkelaar je vraagt om in een willekeurig
+  project, aan het einde van het werk of in een willekeurige fase, gidsdocumenten voor te bereiden die
+  nuttig zijn voor gebruikers/ontwikkelaars voor het hele project of voor een willekeurig onderdeel
+  van het project. Bijvoorbeeld, als de gebruiker/ontwikkelaar je met uitspraken als "Maak
+  documentatie voor mijn project ExampleApp.", "Stel documentatie op voor het onderdeel
+  ExampleComponent van mijn project ExampleApp." vraagt om documentatie voor te bereiden of een
+  document te maken, moet je de instructies in deze skill stap voor stap lezen en toepassen om
+  kwaliteitsvolle documentatie voor gebruikers/ontwikkelaars te maken. (Maak de documentatie op basis
+  van deze skill, maar als je over bepaalde delen twijfelt kun je het aan de gebruiker/ontwikkelaar
+  vragen; vraag alleen wanneer nodig in plaats van alles te vragen.)
 ---
 
 # Voorafgaande instructie

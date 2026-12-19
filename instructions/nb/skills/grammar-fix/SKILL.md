@@ -1,6 +1,12 @@
 ---
 name: grammar-fix
-description: Bruk denne hvis du ved slutten av en hvilken som helst oppgave blir bedt om å rette grammatiske feil i en tekst eller et dokument.
+description: >-
+  Bruk denne skillen hvis brukeren/utvikleren ber deg revidere og gjennomgå dokumentene som er
+  utarbeidet for hele prosjektet eller for en del av det, mens prosjektet utvikles eller ved slutten
+  av arbeidet, og å gjøre grammatikkorreksjoner når du finner det nødvendig. Hvis utvikleren for
+  eksempel gir deg en instruksjon i stil med «Gjennomgå dokumentene i Docs-mappen og rett
+  grammatikkfeilene.», «Rett skrivefeilene i Docs-mappen.», skal du lese instruksjonene i denne
+  skillen steg for steg og bruke dem under forutsetning av at du bare gjør rettelser der du er sikker.
 ---
 
 # Forhåndsinstruks

@@ -1,6 +1,13 @@
 ---
 name: create-readme
-description: Use this when you want to prepare a "README.md" file as the end-of-work step in any project.
+description: >-
+  You should use this skill when the user/developer asks you, at any stage of the project they/you are
+  working on or at the end of the work, to prepare or edit a qualified "README.md" file that explains
+  the project as well as possible for users/developers. For example, if the user/developer asks you
+  with requests such as "Prepare a README for my ExampleApp project.", "Prepare a README for this
+  project", "Create a README.", read the instructions in this skill step by step and use them, also
+  taking the user's/developer's explanations into account. (First examine the project, then create the
+  README, but if the project is difficult to understand, ask the developer for an explanation.)
 ---
 
 # Preliminary instruction

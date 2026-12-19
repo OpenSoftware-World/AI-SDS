@@ -1,6 +1,7 @@
 ---
 name: create-website
-description: Herhangi bir iş için bir web sitesi oluşturman istendiyse bunu kullan.
+description: >-
+  Bu beceriyi kullanıcı/geliştirici senden herhangi bir iş için bir web sitesi oluşturmanı, tanıtım sitesi yapmanı veya kendi projesi için detaylı/normal bir web sitesi yapmanı istiyorsa bu beceriyi kullan. Örneğin geliştirici senden "Bana bu projem için bir Landing Page tasarla." veya "Bana bu projem için detaylı bir web sitesi yap." tarzı şeyler isterse bu becerideki talimatları adım adım okuyarak ona AI Slop olmayan adam akıllı bir web sitesi tasarla kısacası geliştiricinin dediklerini kale al ve özgün ol.
 ---
 
 # Ön talimat

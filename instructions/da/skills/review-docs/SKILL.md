@@ -1,6 +1,11 @@
 ---
 name: review-docs
-description: Brug dette, hvis du som afslutning på arbejdet i et givet projekt vil undersøge og vurdere dokumenterne.
+description: >-
+  Brug denne skill, hvis brugeren/udvikleren i et hvilket som helst projekt ved afslutningen af
+  arbejdet eller i en hvilken som helst fase beder dig om at gennemgå og vurdere de dokumenter, der er
+  oprettet til projektet. Hvis udvikleren f.eks. beder dig om ting i stil med »Gennemgå disse
+  dokumenter.«, »Tag et kig på dokumenterne.«, skal du læse instruktionerne i denne skill trin for
+  trin og præsentere rapporten for brugeren.
 ---
 
 # Forhåndsinstruktion
