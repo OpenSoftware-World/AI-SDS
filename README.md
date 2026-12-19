@@ -1,5 +1,23 @@
 # AI-SDS (AI Software Development System)
 
+[English](README.md) |
+[Türkçe](README.tr.md) |
+[Deutsch](README.de.md) |
+[Español](README.es.md) |
+[Français](README.fr.md) |
+[Italiano](README.it.md) |
+[Svenska](README.sv.md) |
+[Nederlands](README.nl.md) |
+[Dansk](README.da.md) |
+[Suomi](README.fi.md) |
+[Gaeilge](README.ga.md) |
+[Norsk bokmål](README.nb.md) |
+[Português](README.pt.md) |
+[Português (Brasil)](README.pt-BR.md) |
+[日本語](README.ja.md) |
+[한국어](README.ko.md) |
+[简体中文](README.zh-CN.md)
+
 ## What is this project?
 
 These are sets of instructions designed to help individuals whether they are developing (or looking to develop) applications using the "vibe coding" approach with the aid of various AI-powered coding tools, or are developers seeking to leverage AI for specific tasks within their own projects use these AI tools with ease.
@@ -28,7 +46,7 @@ I can say that, so far, I have only conducted tests on "opencode," and I have be
 
 ## What does it include?
 
-The instruction set is provided in two languages, Turkish and English. Each language lives in its own folder, `instructions/tr/` and `instructions/en/`, with the same structure and the same workflow, so you can pick the one that suits you or keep both side by side.
+The instruction sets are available in 17 languages, just as they are on the AI-SDS website. Each language uses the same content files. (For example: `instructions/tr/`, `instructions/en/`, `instructions/de/`, `instructions/fr/`, etc.)
 
 * The `AGENTS.md` file, which defines systematic rules for coding agents.
 * The `commands/review.md` command, which allows you to examine an open-source project and identify its shortcomings.
@@ -40,7 +58,7 @@ The instruction set is provided in two languages, Turkish and English. Each lang
 
 ## How do I use it?
 
-* Choose your language folder: `instructions/tr/` for Turkish or `instructions/en/` for English.
+* Choose your language folder: `instructions/tr/` for Turkish or `instructions/en/` for English or `instructions/de/` for German or `instructions/fr/` for French (As noted on the AI-SDS website, it is available in 17 different languages.).
 * If you are using a Linux distribution, navigate to the ".config/opencode" directory and copy the `AGENTS.md` file from the chosen language folder there.
 * For custom commands, navigate to the ".config/opencode/commands" directory and copy your custom commands there.
 * For agents and skills, copy the `agents/` and `skills/` folders from the chosen language folder into ".config/opencode".

@@ -103,7 +103,7 @@
               <span data-i18n="hero.cta.secondary">View on GitHub</span>
             </a>
           </div>
-          <p class="hero-note reveal" data-i18n="hero.note">Tested on opencode · Turkish and English</p>
+          <p class="hero-note reveal" data-i18n="hero.note">Tested on opencode · 17 languages</p>
         </div>
 
         <div class="hero-visual reveal" aria-hidden="true">
@@ -322,13 +322,13 @@
           <article class="card span-4 card-lang reveal">
             <div class="card-top">
               <span class="tag" data-i18n="content.lang.tag">05 · Languages</span>
-              <span class="card-meta">tr / en</span>
+              <span class="card-meta" data-i18n="content.lang.meta">17 languages</span>
             </div>
-            <h3 data-i18n="content.lang.title">Two languages, one standard</h3>
-            <p data-i18n="content.lang.text">Rules, commands, agents and skills are available in both Turkish and English; both languages follow the same workflow. The site interface is available in Turkish, English, German, Spanish, French, Italian, Swedish, Dutch, Danish, Finnish, Irish, Norwegian (Bokmål), Portuguese, Brazilian Portuguese, Japanese, Korean and Simplified Chinese.</p>
+            <h3 data-i18n="content.lang.title">17 languages, one standard</h3>
+            <p data-i18n="content.lang.text">Rules, commands, agents and skills are now available in all 17 languages; every language follows the same workflow. Each language lives in its own folder under instructions/ (tr, en, de, es, fr, it, sv, nl, da, fi, ga, nb, pt, pt-BR, ja, ko, zh-CN). The site interface is available in the same 17 languages.</p>
             <ul class="pill-list">
-              <li data-i18n="content.lang.c1">Turkish (instructions/tr/)</li>
-              <li data-i18n="content.lang.c2">English (instructions/en/)</li>
+              <li data-i18n="content.lang.c1">instructions/tr/ · instructions/en/ · … · instructions/zh-CN/</li>
+              <li data-i18n="content.lang.c2">Same workflow in all 17 languages</li>
             </ul>
           </article>
 
@@ -559,7 +559,7 @@
             </div>
 <pre id="installCode"><code><span class="c-comment"># 1. Clone the repository</span>
 git clone https://github.com/OpenSoftware-World/AI-SDS.git
-<span class="c-comment"># 2. Pick a language: tr (Turkish) or en (English)</span>
+<span class="c-comment"># 2. Pick a language: tr, en, de, es, fr, it, sv, nl, da, fi, ga, nb, pt, pt-BR, ja, ko or zh-CN</span>
 LANG_DIR=tr
 <span class="c-comment"># 3. Create the configuration folders</span>
 mkdir -p ~/.config/opencode/{commands,agents,skills}
@@ -582,7 +582,7 @@ ls ~/.config/opencode/</code></pre>
               <li><code>commands/</code><span data-i18n="install.where.commands">/review, /docs, /create-test, /run-test</span></li>
               <li><code>agents/</code><span data-i18n="install.where.agentsDir">orchestrator, ask and 9 subagents</span></li>
               <li><code>skills/</code><span data-i18n="install.where.skills">12 reusable skills</span></li>
-              <li><code>instructions/tr/ · instructions/en/</code><span data-i18n="install.where.langs">Language folders</span></li>
+              <li><code>instructions/&lt;lang&gt;/</code><span data-i18n="install.where.langs">Language folders (17 languages)</span></li>
             </ul>
           </div>
         </div>
@@ -611,16 +611,11 @@ ls ~/.config/opencode/</code></pre>
           </article>
           <article class="limit-card reveal">
             <span class="limit-mark" aria-hidden="true">03</span>
-            <h3 data-i18n="limits.l3.title">Turkish and English only</h3>
-            <p data-i18n="limits.l3.text">The instruction set currently supports only Turkish and English; other languages are not available yet. Each language lives in its own folder, instructions/tr/ and instructions/en/.</p>
-          </article>
-          <article class="limit-card reveal">
-            <span class="limit-mark" aria-hidden="true">04</span>
             <h3 data-i18n="limits.l4.title">It may not fit your workflow</h3>
             <p data-i18n="limits.l4.text">Before using it, check whether the rules are compatible with your own processes. You can fork and adapt the parts that do not fit.</p>
           </article>
           <article class="limit-card reveal">
-            <span class="limit-mark" aria-hidden="true">05</span>
+            <span class="limit-mark" aria-hidden="true">04</span>
             <h3 data-i18n="limits.l5.title">Be careful with critical systems</h3>
             <p data-i18n="limits.l5.text">In projects where a security vulnerability would have serious consequences, do not leave every step to AI. Verify critical decisions with human eyes.</p>
           </article>
@@ -660,7 +655,7 @@ ls ~/.config/opencode/</code></pre>
           </details>
           <details class="faq">
             <summary><span data-i18n="faq.q5">What language are the commands and skills in?</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <p data-i18n="faq.a5">Turkish and English. Both languages are provided in full in the instructions/tr/ and instructions/en/ folders; some workflows, such as documentation generation, produce English output by default.</p>
+            <p data-i18n="faq.a5">All 17 languages. Each language is provided in full in its own folder under instructions/ (tr, en, de, es, fr, it, sv, nl, da, fi, ga, nb, pt, pt-BR, ja, ko, zh-CN); some workflows, such as documentation generation, produce English output by default.</p>
           </details>
           <details class="faq">
             <summary><span data-i18n="faq.q6">How can I contribute?</span><span class="faq-icon" aria-hidden="true"></span></summary>

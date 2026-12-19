@@ -37,8 +37,8 @@
     'zh-CN': '<svg viewBox="0 0 24 18"><rect width="24" height="18" fill="#EE1C25"/><path fill="#FFDE00" d="M5.5 2 7.26 2.57 8.35 4.07 6.59 5.35 7.26 7.43 5.5 6.15 3.74 7.43 4.41 5.35 2.65 4.07 3.74 2.57Z"/><circle cx="10" cy="2.6" r="0.8" fill="#FFDE00"/><circle cx="11.6" cy="4.4" r="0.8" fill="#FFDE00"/><circle cx="11.6" cy="6.8" r="0.8" fill="#FFDE00"/><circle cx="10" cy="8.6" r="0.8" fill="#FFDE00"/></svg>'
   };
 
-  /* Language registry for the header menu. Instruction-set folders (instructions/tr/, instructions/en/)
-     are separate from the website interface languages. */
+  /* Language registry for the header menu. Instruction-set folders (instructions/<lang>/)
+     match the website interface languages, available for all 17 languages. */
   window.AI_SDS_LANGUAGES = [
     { code: 'tr', name: 'Türkçe', short: 'TR', locale: 'tr-TR', flag: FLAGS.tr },
     { code: 'en', name: 'English', short: 'EN', locale: 'en-GB', flag: FLAGS.en },
