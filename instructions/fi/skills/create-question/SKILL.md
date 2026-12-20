@@ -2,7 +2,7 @@
 name: create-question
 description: >-
   Käytä tätä skilliä, kun aloitat mitä tahansa työtä tai työskentelet jonkin asian parissa ja jokin
-  osa mietityttää, ja haluat kysyä käyttäjän/kehittäjän mielipidettä/esittää kysymyksen ja toimia sen
+  osa mietityttää, ja haluat kysyä käyttäjän/kehittäjän mielipidettä tai esittää kysymyksen ja toimia sen
   mukaan. Esimerkiksi jos työskentelet projektin parissa ja on hyvin tärkeää, että juuri se osa on
   oikein, ja kyseinen asia on niin tärkeä, ettei sitä voi pelkistää yleiseksi, esitä kysymys selittäen
   osan kehittäjälle/käyttäjälle parhaalla mahdollisella tavalla ja toimi kehittäjän antaman vastauksen

@@ -6,11 +6,11 @@ description: >-
   úsáideoir/do na forbróirí, don tionscadal ar fad nó do chomhpháirt ar bith den tionscadal. Mar
   shampla, má iarrann an t-úsáideoir/an forbróir ort le frásaí mar "Cruthaigh doiciméad do mo
   thionscadal ExampleApp.", "Ullmhaigh doiciméad do chomhpháirt ExampleComponent de mo thionscadal
-  ExampleApp." doiciméad a ullmhú nó doiciméad a chruthú, ba chóir duit treorceanna na scile seo a
+  ExampleApp." doiciméad a ullmhú nó doiciméad a chruthú, ba chóir duit treoracha na scile seo a
   léamh céim ar chéim agus iad a chur i bhfeidhm chun doiciméid ar ardchaighdeán a chruthú don
   úsáideoir/do na forbróirí. (Cruthaigh an obair chruthaithe doiciméad bunaithe ar an scil seo, ach má
   tá ceisteanna agat is féidir leat fiafraí den úsáideoir/den fhorbróir (ná cuir ceist faoi gach rud,
-  faighigh díreach nuair is gá.).)
+  faigh díreach nuair is gá.).)
 ---
 
 # Réamhthreoir

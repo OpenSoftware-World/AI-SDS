@@ -10,7 +10,7 @@ description: >-
   »Kontroller de ændringer, jeg/vi har lavet på mit ExampleApp-projekt.«, »Tag et kig på de ændringer,
   jeg/vi har lavet på mit ExampleApp-projekt.« eller »Revidér lige denne komponent i mit
   ExampleApp-projekt.«, eller giver en mere detaljeret forklaring og beder dig om at udføre et arbejde
-  i den retning, så læs denne skill og følg instruktionerne trin for trin, og præsentér derefter
+  i den retning, så læs denne skill og følg instruktionerne trin for trin, og præsenter derefter
   rapporten for brugeren/udvikleren. (Du skal udføre kontrol-/revisionsarbejdet i henhold til
   instruktionerne her.)
 ---

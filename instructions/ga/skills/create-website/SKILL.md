@@ -4,9 +4,9 @@ description: >-
   Úsáid an scil seo nuair a iarrann an t-úsáideoir/an forbróir ort suíomh Gréasáin a chruthú d'obair
   ar bith, suíomh taispeántais a dhéanamh, nó suíomh Gréasáin mionsonraithe/gnáthshuíomh Gréasáin a
   dhéanamh dá thionscadal féin. Mar shampla, má iarrann an forbróir rud mar "Dear Landing Page dom don
-  tionscadal seo." nó "Déan suíomh Gréasáin mionsonraithe dom don tionscadal seo.", léigh treorceanna
+  tionscadal seo." nó "Déan suíomh Gréasáin mionsonraithe dom don tionscadal seo.", léigh treoracha
   na scile seo céim ar chéim agus dearadh suíomh Gréasáin ceart nach AI Slop é, i mbeagán focal,
-  tabhair aird ar na luaíonn an forbróir agus bí uathúil.
+  tabhair aird ar a luaíonn an forbróir agus bí uathúil.
 ---
 
 # Réamhthreoir

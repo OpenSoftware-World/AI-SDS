@@ -5,7 +5,7 @@ description: >-
   Python, nó iad a thaifeadadh i gcomhad requirements.txt. Mar shampla, má iarrann an t-úsáideoir/an
   forbróir tascanna mar "Taifead na spleáchais sa tionscadal seo i gcomhad requirements.txt.",
   "Scrúdaigh an tionscadal Python seo agus déan na spleáchais i riocht gur féidir leis an úsáideoir
-  iad a shuiteáil.", léigh treorceanna na scile seo céim ar chéim agus cuir i bhfeidhm ar an mbealach
+  iad a shuiteáil.", léigh treoracha na scile seo céim ar chéim agus cuir i bhfeidhm ar an mbealach
   is fearr iad agus cuir an comhad requirements.txt i bhfréamh an tionscadail.
 ---
 

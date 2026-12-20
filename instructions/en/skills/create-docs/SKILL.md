@@ -6,7 +6,7 @@ description: >-
   component of the project in a way that is useful to users/developers. For example, if the
   user/developer asks you to prepare documentation or create a document with expressions such as
   "Create documentation for my ExampleApp project.", "Could you prepare documentation for the
-  ExampleComponent component of my ExampleApp project.", read and apply the instructions in this skill
+  ExampleComponent component of my ExampleApp project?", read and apply the instructions in this skill
   step by step and create qualified documentation for users/developers. (Create the documentation work
   based on this skill, but if there are parts you are curious about, you may ask the user/developer
   (rather than asking everything, ask only when necessary.))

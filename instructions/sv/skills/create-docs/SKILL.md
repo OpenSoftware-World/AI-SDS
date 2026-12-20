@@ -9,7 +9,7 @@ description: >-
   skapa ett dokument, ska du läsa instruktionerna i den här skillen steg för steg och tillämpa dem för
   att skapa kvalificerad dokumentation för användarna/utvecklarna. (Utför dokumentframtagningen
   utifrån den här skillen, men om det finns delar du undrar över kan du fråga användaren/utvecklaren
-  (fråga inte om allt, fråga bara när det behövs.)
+  (fråga inte om allt, fråga bara när det behövs.))
 ---
 
 # Förhandsinstruktion

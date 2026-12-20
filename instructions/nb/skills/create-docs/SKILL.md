@@ -9,7 +9,7 @@ description: >-
   ber deg lage dokumentasjon eller opprette et dokument, bør du lese instruksjonene i denne skillen
   steg for steg og anvende dem for å lage kvalifisert dokumentasjon for brukerne/utviklerne. (Utfør
   dokumentopprettelsen basert på denne skillen, men hvis det er deler du lurer på, kan du spørre
-  brukeren/utvikleren (ikke spør om alt, spør bare når det er nødvendig.)
+  brukeren/utvikleren (ikke spør om alt, spør bare når det er nødvendig.))
 ---
 
 # Forhåndsinstruks

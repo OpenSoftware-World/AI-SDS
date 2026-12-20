@@ -2,7 +2,7 @@
 name: create-question
 description: >-
   Använd den här skillen när du börjar ett arbete eller medan du arbetar med något och det finns delar
-  du undrar över, där du vill höra användarens/utvecklarens åsikt/ställa en fråga och agera utifrån
+  du undrar över, där du vill höra användarens/utvecklarens åsikt eller ställa en fråga och agera utifrån
   det. Om du till exempel arbetar på ett projekt och det är mycket viktigt att just den delen blir
   korrekt, och det arbetet är så viktigt att det inte kan reduceras till något generellt, ställ då
   frågan genom att förklara den delen för utvecklaren/användaren på bästa möjliga sätt och agera

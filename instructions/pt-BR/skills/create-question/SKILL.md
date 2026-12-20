@@ -2,7 +2,7 @@
 name: create-question
 description: >-
   Use esta skill quando, ao começar qualquer trabalho ou enquanto trabalha em um trabalho, nos pontos
-  que te deixam curioso, você quiser obter a opinião/fazer perguntas ao usuário/desenvolvedor e agir
+  que te deixam curioso, você quiser obter a opinião do usuário/desenvolvedor ou fazer perguntas ao usuário/desenvolvedor e agir
   de acordo. Por exemplo, se você estiver trabalhando em um projeto e essa parte for muito importante
   para estar correta e esse trabalho for importante demais para ser generalizado, explique essa parte
   da melhor forma ao usuário/desenvolvedor e faça a pergunta, e depois aja de acordo com a resposta

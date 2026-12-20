@@ -7,7 +7,7 @@ description: >-
   an-tábhachtach go bhfuil an chuid sin ceart agus go bhfuil an obair sin chomh tábhachtach nach
   féidir í a laghdú go ginearálta, mínigh an chuid sin don fhorbróir/don úsáideoir ar an mbealach is
   fearr agus cuir ceist mar sin í, agus gníomhaigh de réir an fhreagra a thugann an forbróir.
-  (Féadfaidh tú an próiseas cruthaithe ceiste a dhéanamh de réir na dtreorceanna atá sa scil seo.)
+  (Féadfaidh tú an próiseas cruthaithe ceiste a dhéanamh de réir na dtreoracha atá sa scil seo.)
 ---
 
 # Réamhthreoir

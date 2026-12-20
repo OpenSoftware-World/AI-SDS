@@ -5,7 +5,7 @@ description: >-
   rud ar bith nó obair ar bith a dhéanamh, agus í a chur i láthair mar dhoiciméad treorach do
   ghníomhairí AI. Mar shampla, má iarrann an t-úsáideoir/an forbróir ort obair mar "Déan scil le
   haghaidh nótaí a thógáil.", "Cruthaigh skill do nótaí.", "Cruthaigh scil d'iniúchadh tionscadail.",
-  léigh treorceanna na scile seo céim ar chéim agus iad a chur i bhfeidhm agus cruthaigh scil de réir
+  léigh treoracha na scile seo céim ar chéim agus cuir i bhfeidhm iad agus cruthaigh scil de réir
   riachtanais an úsáideora/an fhorbróra agus suiteáil ar a ríomhaire é, is é sin, i bhfoirm suiteáil &
   rith ionas gur féidir leis an úsáideoir/leis an bhforbróir an scil sin a úsáid go héasca.
 ---

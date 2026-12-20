@@ -1,7 +1,7 @@
 ---
 name: create-webapp
 description: >-
-  Bu beceriyi kullanıcı/geliştirici senden herhangi bir iş için bir problemi çözmek üzere veya bir proje fikri var ise bunu web uygulaması olarak tasarlamak/tasarlamanı istiyorsa bu beceriyi kullan. Örneğin geliştirici sana "BS5, Flask kullanarak bana not uygulaması yap.", "BS5 kullanarak bana finansal yönetim aracı yap web uygulaması şeklinde olsun." gibi talimat verirse bu becerideki talimatları okuyarak adım adım ilerleyerek kullanıcının/geliştiricinin ihtiyaçları için en uygun web uygulamasını tasarla. (Ve lütfen AI Slop yani şu ışıklı/neon efektli ucuz tasarımlardan yapma yani geliştiricinin senden özel olarak böyle bir talebi yoksa lütfen düz mantıkla ilerleyerek App yapmak yerine biraz daha yaratıcı ve özgün ol ve çağın standartlarına uy.)
+  Bu beceriyi kullanıcı/geliştirici senden herhangi bir iş için bir problemi çözmek üzere veya bir proje fikri varsa bunu web uygulaması olarak tasarlamanı istiyorsa bu beceriyi kullan. Örneğin geliştirici sana "BS5, Flask kullanarak bana not uygulaması yap.", "BS5 kullanarak bana finansal yönetim aracı yap, web uygulaması şeklinde olsun." gibi talimatlar verirse bu becerideki talimatları okuyarak adım adım ilerle ve kullanıcının/geliştiricinin ihtiyaçları için en uygun web uygulamasını tasarla. (Ve lütfen AI Slop yani şu ışıklı/neon efektli ucuz tasarımlar yapma; geliştiricinin senden özel olarak böyle bir talebi yoksa lütfen düz mantıkla ilerleyerek App yapmak yerine biraz daha yaratıcı ve özgün ol ve çağın standartlarına uy.)
 ---
 
 # Ön talimat

@@ -6,8 +6,7 @@ description: >-
   para todo el proyecto o para cualquier componente del proyecto, de forma que resulte útil a los
   usuarios/desarrolladores. Por ejemplo, si el usuario/desarrollador te pide que prepares
   documentación o crees un documento con expresiones como "Crea documentación para mi proyecto
-  ExampleApp.", "¿Podrías preparar documentación para el componente ExampleComponent de mi proyecto
-  ExampleApp.", lee y aplica las instrucciones de esta habilidad paso a paso para crear documentación
+  ExampleApp.", "¿Podrías preparar documentación para el componente ExampleComponent de mi proyecto ExampleApp?", lee y aplica las instrucciones de esta habilidad paso a paso para crear documentación
   de calidad para los usuarios/desarrolladores. (Crea el trabajo de documentación basándote en esta
   habilidad, pero si hay partes que te intrigan, puedes preguntar al usuario/desarrollador (en vez de
   preguntarlo todo, pregunta solo cuando sea necesario.))

@@ -6,7 +6,7 @@ description: >-
   eine beliebige Komponente des Projekts auf eine für Nutzer/Entwickler nützliche Weise anleitende
   Dokumentationen zu erstellen. Wenn der Nutzer/Entwickler dich beispielsweise mit Formulierungen wie
   "Erstelle eine Dokumentation für mein ExampleApp-Projekt.", "Könntest du eine Dokumentation für die
-  Komponente ExampleComponent meines ExampleApp-Projekts vorbereiten." bittet, eine Dokumentation
+  Komponente ExampleComponent meines ExampleApp-Projekts vorbereiten?" bittet, eine Dokumentation
   vorzubereiten oder ein Dokument zu erstellen, lies die Anweisungen dieses Skills Schritt für Schritt
   und wende sie an, um für Nutzer/Entwickler hochwertige Dokumentationen zu erstellen. (Erstelle die
   Dokumentationsarbeit auf Grundlage dieses Skills, aber wenn es Teile gibt, bei denen du unsicher

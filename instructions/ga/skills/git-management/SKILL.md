@@ -5,8 +5,7 @@ description: >-
   hoibre, an tionscadal nó cuid den tionscadal sin a choimeád (commit) le git, nó nuair is mian leo an
   próiseas push a dhéanamh le git, nó nuair a iarrann siad ort rud éigin eile a dhéanamh le git. Mar
   shampla, má deir an t-úsáideoir/an forbróir leat rud mar "Coimeád é.", "Cuir push air.", "Seiceáil
-  agus seol chuig GitHub é.", léigh treorceanna na scile seo céim ar chéim agus déan an próiseas atá
-  uait ag an úsáideoir, agus má mhínigh an t-úsáideoir é go an-doléir is féidir leat ceist a chur air.
+  agus seol chuig GitHub é.", léigh treoracha na scile seo céim ar chéim agus déan an próiseas a iarrann an t-úsáideoir, agus má mhínigh an t-úsáideoir é go an-doléir is féidir leat ceist a chur air.
 ---
 
 # Réamhthreoir

@@ -9,7 +9,7 @@ description: >-
   luomaan dokumentin, sinun tulee lukea tämän skillin ohjeet askel askeleelta ja soveltaa niitä
   laatiaksesi laadukasta dokumentaatiota käyttäjille/kehittäjille. (Luo dokumentaatio tämän skillin
   pohjalta, mutta jos jokin osa mietityttää, voit kysyä käyttäjältä/kehittäjältä (älä kysy kaikkea,
-  vaan kysy vain tarvittaessa.)
+  vaan kysy vain tarvittaessa.))
 ---
 
 # Johdanto-ohje

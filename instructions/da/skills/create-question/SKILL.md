@@ -2,8 +2,7 @@
 name: create-question
 description: >-
   Brug denne skill, når du starter et hvilket som helst arbejde, eller mens du arbejder på noget, og
-  der er dele, du er i tvivl om, hvor du vil indhente brugerens/udviklerens holdning/stille et
-  spørgsmål og handle derefter. Hvis du f.eks. arbejder på et projekt, og det er meget vigtigt, at
+  der er dele, du er i tvivl om, hvor du vil indhente brugerens/udviklerens holdning eller stille et spørgsmål og handle derefter. Hvis du f.eks. arbejder på et projekt, og det er meget vigtigt, at
   netop den del er korrekt, og det arbejde er så vigtigt, at det ikke kan reduceres til noget
   generelt, så stil spørgsmålet ved at forklare den del til udvikleren/brugeren på den bedst mulige
   måde, og handl ud fra det svar, udvikleren giver. (Du kan udføre spørgsmålsprocessen i henhold til

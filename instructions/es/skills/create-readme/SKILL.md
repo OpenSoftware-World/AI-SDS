@@ -2,7 +2,7 @@
 name: create-readme
 description: >-
   Debes usar esta habilidad cuando el usuario/desarrollador te pida, en cualquier etapa del proyecto
-  en el que él/tú trabajáis o al finalizar el trabajo, que prepares o edites un archivo "README.md" de
+  en el que él trabaja o vosotros trabajáis o al finalizar el trabajo, que prepares o edites un archivo "README.md" de
   calidad que explique el proyecto lo mejor posible para los usuarios/desarrolladores. Por ejemplo, si
   el usuario/desarrollador te hace peticiones como "Prepara un README para mi proyecto ExampleApp.",
   "Prepara un README para este proyecto", "Crea un README.", lee las instrucciones de esta habilidad

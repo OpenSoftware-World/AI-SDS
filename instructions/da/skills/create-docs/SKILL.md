@@ -10,7 +10,7 @@ description: >-
   instruktionerne i denne skill trin for trin og anvende dem for at oprette kvalificeret dokumentation
   til brugerne/udviklerne. (Udfør dokumentoprettelsen på grundlag af denne skill, men hvis der er
   dele, du er i tvivl om, kan du spørge brugeren/udvikleren (spørg ikke om alt, men kun når det er
-  nødvendigt.)
+  nødvendigt.))
 ---
 
 # Forhåndsinstruktion

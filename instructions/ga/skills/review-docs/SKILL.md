@@ -4,7 +4,7 @@ description: >-
   Úsáid an scil seo nuair a iarrann an t-úsáideoir/an forbróir ort, i dtionscadal ar bith ag deireadh
   na hoibre nó ag aon chéim den tionscadal, na doiciméid a cruthaíodh don tionscadal a scrúdú agus a
   mheas. Mar shampla, má iarrann an forbróir rud mar "Scrúdaigh na doiciméid seo.", "Bí ag féachaint
-  ar na doiciméid.", léigh treorceanna na scile seo céim ar chéim agus cuir tuairisc faoi bhráid an
+  ar na doiciméid.", léigh treoracha na scile seo céim ar chéim agus cuir tuairisc faoi bhráid an
   úsáideora.
 ---
 

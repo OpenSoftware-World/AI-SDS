@@ -6,7 +6,7 @@ description: >-
   "README.md" ar ardchaighdeán a ullmhú nó a chur in eagar a mhíníonn an tionscadal chomh maith agus
   is féidir don úsáideoir/do na forbróirí. Mar shampla, má iarrann an t-úsáideoir/an forbróir ort
   "Ullmhaigh README do mo thionscadal ExampleApp.", "Ullmhaigh README don tionscadal seo", "Cruthaigh
-  README." mar iarratais, léigh treorceanna na scile seo céim ar chéim agus úsáid iad bunaithe freisin
+  README." mar iarratais, léigh treoracha na scile seo céim ar chéim agus úsáid iad bunaithe freisin
   ar mhínithe an úsáideora/an fhorbróra. (Féach ar an tionscadal ar dtús agus ansin cruthaigh an
   README, ach má tá an tionscadal deacair le tuiscint, iarr míniú ar an bhforbróir.)
 ---

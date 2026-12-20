@@ -2,7 +2,7 @@
 name: create-question
 description: >-
   Bruk denne skillen når du starter et hvilket som helst arbeid, eller mens du jobber med noe, og det
-  er deler du lurer på, hvor du vil innhente brukerens/utviklerens mening/stille et spørsmål og handle
+  er deler du lurer på, hvor du vil innhente brukerens/utviklerens mening eller stille et spørsmål og handle
   ut fra det. Hvis du for eksempel jobber med et prosjekt og det er svært viktig at nettopp den delen
   er riktig, og det arbeidet er så viktig at det ikke kan reduseres til noe generelt, så still
   spørsmålet ved å forklare delen for utvikleren/brukeren på best mulig måte, og handle ut fra svaret

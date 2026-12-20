@@ -1,7 +1,7 @@
 ---
 name: grammar-fix
 description: >-
-  Bu beceriyi kullanıcı/geliştirici senden bir projenin geliştirilme esnasında veya iş sonu olarak projenin tamamı için hazırlanmış veya bir kısmı için hazırlanmış dokümanları denetleyip, incelemeni ve gerek gördüğün durumlarda dil bilgisi düzeltmesi yapmanı isterse kullan. Örneğin geliştirici sana "Docs klasöründeki dokümanları incele ve dil bilgisi hatalarını düzelt.", "Docs klasöründeki yazım yanlışlarını düzelt." tarzında talimat veriyorsa bu becerideki talimatları adım adım okuyarak ve yalnızca emin olduğun yerlerde düzeltme yapma şartıyla kullan.
+  Bu beceriyi kullanıcı/geliştirici senden bir projenin geliştirilmesi esnasında veya iş sonunda projenin tamamı için hazırlanmış veya bir kısmı için hazırlanmış dokümanları denetleyip incelemeni ve gerek gördüğün durumlarda dil bilgisi düzeltmesi yapmanı isterse kullan. Örneğin geliştirici sana "Docs klasöründeki dokümanları incele ve dil bilgisi hatalarını düzelt.", "Docs klasöründeki yazım yanlışlarını düzelt." tarzında talimat veriyorsa bu becerideki talimatları adım adım okuyarak ve yalnızca emin olduğun yerlerde düzeltme yapma şartıyla kullan.
 ---
 
 # Ön talimat
