@@ -2,6 +2,7 @@
 title: "create-skill" işte AI-SDS projemde en sevdiğim skill
 description: AI-SDS projemde yer alan "create-skill" becerisini neden çok sevdiğimi kısaca ve sohbet tadında anlatıyorum.
 date: 2026-12-23
+time: 21:51:17
 tags: AI, Yapay zekâ, Skills, AI-SDS, AI için talimatlar
 author: OpenSoftware-World
 lang: tr

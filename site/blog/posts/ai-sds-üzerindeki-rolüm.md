@@ -2,6 +2,7 @@
 title: AI-SDS üzerindeki rolüm
 description: AI-SDS projesinde AI ile benim aramdaki görev dağılımını sohbet tadında anlatıyorum.
 date: 2026-12-08
+time: 23:14:33
 tags: AI, Yapay zekâ, AI-SDS, Görev dağılımı
 author: OpenSoftware-World
 lang: tr

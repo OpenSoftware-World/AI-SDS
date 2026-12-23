@@ -2,6 +2,7 @@
 title: Vibe code nedir?
 description: AI ile yazılım yapmanın ne demek olduğunu kısacası vibe code kavramınının ne olduğunu anlatıyorum.
 date: 2026-12-05
+time: 17:13:34
 tags: AI, Yapay zekâ, AI destekli kod yazma, Vibe code, Vibe coding
 author: OpenSoftware-World
 lang: tr

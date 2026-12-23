@@ -1,17 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>AI-SDS Blog</title>
     <link>https://opensoftware-world.com/AI-SDS/blog/</link>
     <description>AI-SDS'nin mutfağından yazılım, yapay zekâ ve ürün tasarımı üzerine notlar.</description>
     <language>tr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <generator>AI-SDS build_blog.py</generator>
+    <lastBuildDate>Wed, 23 Dec 2026 18:51:17 GMT</lastBuildDate>
     <atom:link href="https://opensoftware-world.com/AI-SDS/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
+    <item xml:lang="tr">
       <title>"create-skill" işte AI-SDS projemde en sevdiğim skill</title>
       <link>https://opensoftware-world.com/AI-SDS/blog/create-skill-iste-ai-sds-projemde-en-sevdigim-skill.html</link>
       <guid isPermaLink="true">https://opensoftware-world.com/AI-SDS/blog/create-skill-iste-ai-sds-projemde-en-sevdigim-skill.html</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:51:17 GMT</pubDate>
+      <dc:creator>OpenSoftware-World</dc:creator>
       <description>AI-SDS projemde yer alan "create-skill" becerisini neden çok sevdiğimi kısaca ve sohbet tadında anlatıyorum.</description>
       <category>AI</category>
       <category>Yapay zekâ</category>
@@ -19,22 +21,24 @@
       <category>AI-SDS</category>
       <category>AI için talimatlar</category>
     </item>
-    <item>
+    <item xml:lang="tr">
       <title>AI-SDS üzerindeki rolüm</title>
       <link>https://opensoftware-world.com/AI-SDS/blog/ai-sds-uzerindeki-rolum.html</link>
       <guid isPermaLink="true">https://opensoftware-world.com/AI-SDS/blog/ai-sds-uzerindeki-rolum.html</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 20:14:33 GMT</pubDate>
+      <dc:creator>OpenSoftware-World</dc:creator>
       <description>AI-SDS projesinde AI ile benim aramdaki görev dağılımını sohbet tadında anlatıyorum.</description>
       <category>AI</category>
       <category>Yapay zekâ</category>
       <category>AI-SDS</category>
       <category>Görev dağılımı</category>
     </item>
-    <item>
+    <item xml:lang="tr">
       <title>AI-SDS ile yazılım geliştirmek</title>
       <link>https://opensoftware-world.com/AI-SDS/blog/ai-sds-ile-yazilim-gelistirmek.html</link>
       <guid isPermaLink="true">https://opensoftware-world.com/AI-SDS/blog/ai-sds-ile-yazilim-gelistirmek.html</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 19:08:32 GMT</pubDate>
+      <dc:creator>OpenSoftware-World</dc:creator>
       <description>AI-SDS ile nasıl yazılım geliştirileceğini kısaca anlatıyorum.</description>
       <category>AI</category>
       <category>Yapay zekâ</category>
@@ -42,11 +46,12 @@
       <category>AI-SDS</category>
       <category>AI için talimatlar</category>
     </item>
-    <item>
+    <item xml:lang="tr">
       <title>Vibe code nedir?</title>
       <link>https://opensoftware-world.com/AI-SDS/blog/vibe-code-nedir.html</link>
       <guid isPermaLink="true">https://opensoftware-world.com/AI-SDS/blog/vibe-code-nedir.html</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 14:13:34 GMT</pubDate>
+      <dc:creator>OpenSoftware-World</dc:creator>
       <description>AI ile yazılım yapmanın ne demek olduğunu kısacası vibe code kavramınının ne olduğunu anlatıyorum.</description>
       <category>AI</category>
       <category>Yapay zekâ</category>

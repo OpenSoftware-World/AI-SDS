@@ -470,11 +470,28 @@
   }
 
   if (header) {
-    var onScroll = function () {
-      header.classList.toggle('is-scrolled', window.scrollY > 8);
-    };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
+    if ('IntersectionObserver' in window) {
+      // An 8px sentinel at the top of the document replaces the scrollY read.
+      // IntersectionObserver updates the class during the current rendering
+      // frame, before paint, without a synchronous layout read in JavaScript.
+      var headerSentinel = document.createElement('div');
+      headerSentinel.setAttribute('aria-hidden', 'true');
+      headerSentinel.style.cssText =
+        'position:absolute;top:0;left:0;width:1px;height:8px;pointer-events:none;';
+      body.insertBefore(headerSentinel, body.firstChild);
+
+      var headerObserver = new IntersectionObserver(function (entries) {
+        var entry = entries[entries.length - 1];
+        header.classList.toggle('is-scrolled', !entry.isIntersecting);
+      }, { threshold: 0 });
+      headerObserver.observe(headerSentinel);
+    } else {
+      var onScroll = function () {
+        header.classList.toggle('is-scrolled', window.scrollY > 8);
+      };
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
   }
 
   /* ---------- Reveal on scroll ---------- */
@@ -785,6 +802,62 @@
     });
 
     var blogState = { tokens: [], tag: '' };
+    var tagIndicator = null;
+    var tagIndicatorReady = false;
+    var isInitialBlogApply = true;
+
+    // Single pill that slides between chips instead of flashing each chip's
+    // own background, so switching tags is one compositor-friendly animation.
+    if (blogTagGroup) {
+      tagIndicator = document.createElement('span');
+      tagIndicator.className = 'blog-chip-indicator is-hidden';
+      tagIndicator.setAttribute('aria-hidden', 'true');
+      blogTagGroup.appendChild(tagIndicator);
+    }
+
+    function positionTagIndicator(instant) {
+      if (!tagIndicator || !blogTagGroup) return;
+      var activeChip = blogTagGroup.querySelector('.blog-chip.is-active');
+      if (!activeChip) {
+        tagIndicator.classList.add('is-hidden');
+        return;
+      }
+      var snap = instant || !tagIndicatorReady;
+      if (snap) tagIndicator.classList.add('is-instant');
+      tagIndicator.classList.remove('is-hidden');
+      tagIndicator.style.width = activeChip.offsetWidth + 'px';
+      tagIndicator.style.height = activeChip.offsetHeight + 'px';
+      tagIndicator.style.transform =
+        'translate3d(' + activeChip.offsetLeft + 'px,' + activeChip.offsetTop + 'px,0)';
+      if (snap) {
+        // Flush the snapped position before re-enabling transitions.
+        void tagIndicator.offsetWidth;
+        tagIndicator.classList.remove('is-instant');
+        tagIndicatorReady = true;
+      }
+    }
+
+    // Card entrance animation: opacity and transform only, removed on end so
+    // the hover lift transition keeps working afterwards.
+    function animateEnteringCards(cards) {
+      if (!cards.length) return;
+      cards.forEach(function (card) { card.classList.add('is-visible'); });
+      if (reduceMotionQuery.matches) return;
+      cards.forEach(function (card) { card.classList.remove('blog-card-enter'); });
+      void blogToolbar.offsetWidth;
+      cards.forEach(function (card, index) {
+        card.style.setProperty('--blog-enter-index', String(Math.min(index, 5)));
+        card.classList.add('blog-card-enter');
+      });
+    }
+
+    blogCards.forEach(function (card) {
+      card.addEventListener('animationend', function (event) {
+        if (event.target !== card || event.animationName !== 'blogCardIn') return;
+        card.classList.remove('blog-card-enter');
+        card.style.removeProperty('--blog-enter-index');
+      });
+    });
 
     function blogCardMatches(entry) {
       if (blogState.tag && entry.tags.indexOf(blogState.tag) === -1) return false;
@@ -807,6 +880,7 @@
         chip.classList.toggle('is-active', active);
         chip.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
+      positionTagIndicator(false);
     }
 
     function hasTagChip(tag) {
@@ -834,10 +908,15 @@
       blogState.tokens = normalizeSearch(blogSearch ? blogSearch.value : '').split(' ').filter(Boolean);
 
       var visible = 0;
+      var enteringCards = [];
       blogIndex.forEach(function (entry) {
         var show = blogCardMatches(entry);
+        var wasHidden = entry.card.hidden;
         entry.card.hidden = !show;
-        if (show) visible += 1;
+        if (show) {
+          visible += 1;
+          if (!isInitialBlogApply && wasHidden) enteringCards.push(entry.card);
+        }
       });
 
       if (blogFeatured) blogFeatured.hidden = countVisibleCards(blogFeatured) === 0;
@@ -846,6 +925,9 @@
         blogGrid.hidden = !gridVisible;
         if (blogAllHead) blogAllHead.hidden = !gridVisible;
       }
+
+      // Cards that switched from hidden to visible ease in with a short stagger.
+      animateEnteringCards(enteringCards);
 
       var filtering = blogState.tokens.length > 0 || blogState.tag !== '';
       if (blogSearchClear) blogSearchClear.hidden = !(blogSearch && blogSearch.value);
@@ -858,6 +940,7 @@
       }
 
       updateBlogUrl();
+      isInitialBlogApply = false;
     }
 
     if (blogTagGroup) {
@@ -906,8 +989,25 @@
     if (blogSearch && initialQuery) blogSearch.value = initialQuery;
     if (initialTag && hasTagChip(initialTag)) setActiveTag(initialTag);
 
-    document.addEventListener('aisds:languagechange', applyBlogFilters);
+    // Chip labels change width with the language, so snap the pill afterwards.
+    document.addEventListener('aisds:languagechange', function () {
+      positionTagIndicator(true);
+      applyBlogFilters();
+    });
+
+    if (tagIndicator && blogTagGroup) {
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(function () { positionTagIndicator(true); }).observe(blogTagGroup);
+      } else {
+        window.addEventListener('resize', function () { positionTagIndicator(true); }, { passive: true });
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () { positionTagIndicator(true); });
+      }
+    }
+
     applyBlogFilters();
+    positionTagIndicator(true);
   }
 
   /* ---------- Misc ---------- */

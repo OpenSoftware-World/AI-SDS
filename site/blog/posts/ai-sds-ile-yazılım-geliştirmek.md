@@ -2,6 +2,7 @@
 title: AI-SDS ile yazılım geliştirmek
 description: AI-SDS ile nasıl yazılım geliştirileceğini kısaca anlatıyorum.
 date: 2026-12-07
+time: 22:08:32
 tags: AI, Yapay zekâ, AI destekli kod yazma, AI-SDS, AI için talimatlar
 author: OpenSoftware-World
 lang: tr

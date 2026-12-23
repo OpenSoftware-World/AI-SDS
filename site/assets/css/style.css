@@ -1847,11 +1847,33 @@ code, pre { font-family: var(--font-mono); }
   color: var(--muted);
 }
 .blog-filter-chips {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+  isolation: isolate;
 }
+/* Sliding pill behind the active chip; JS keeps its position in sync. */
+.blog-chip-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  pointer-events: none;
+  opacity: 1;
+  transition: transform 0.3s cubic-bezier(0.22, 0.8, 0.25, 1),
+              width 0.3s cubic-bezier(0.22, 0.8, 0.25, 1),
+              height 0.3s cubic-bezier(0.22, 0.8, 0.25, 1),
+              opacity 0.18s ease;
+  will-change: transform;
+}
+.blog-chip-indicator.is-hidden { opacity: 0; }
+.blog-chip-indicator.is-instant { transition: none; }
 .blog-chip {
+  position: relative;
+  z-index: 1;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1865,13 +1887,19 @@ code, pre { font-family: var(--font-mono); }
   letter-spacing: 0.03em;
   line-height: 1.6;
   cursor: pointer;
-  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+  transition: color 0.22s ease, border-color 0.22s ease, transform 0.12s ease;
 }
 .blog-chip:hover { border-color: var(--line-strong); color: var(--ink); }
-.blog-chip.is-active {
+.blog-chip:active { transform: scale(0.96); }
+.blog-chip.is-active,
+.blog-chip.is-active:hover {
+  border-color: transparent;
+  color: var(--bg);
+}
+/* Fallback when JS is unavailable and no sliding indicator exists. */
+body:not(.js) .blog-chip.is-active {
   background: var(--ink);
   border-color: var(--ink);
-  color: var(--bg);
 }
 .blog-chip-count {
   font-size: 0.54rem;
@@ -1923,6 +1951,14 @@ code, pre { font-family: var(--font-mono); }
   border: 1px solid var(--line);
   border-radius: 20px;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+@keyframes blogCardIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+.blog-card.blog-card-enter {
+  animation: blogCardIn 0.3s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  animation-delay: calc(var(--blog-enter-index, 0) * 35ms);
 }
 .blog-card:hover {
   transform: translateY(-3px);

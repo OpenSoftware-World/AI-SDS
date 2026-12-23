@@ -44,7 +44,7 @@ FEED_URL = SITE_URL + "feed.xml"
 # The changelog bodies use the blog's Markdown renderer. Keeping one renderer
 # means lists, links and inline code look the same in both sections.
 sys.path.insert(0, str(SCRIPTS_DIR))
-from build_blog import format_date, render_markdown  # noqa: E402
+from build_blog import CSP_META, format_date, render_markdown  # noqa: E402
 
 HEADING_RE = re.compile(r"^##\s+(\d{4}-\d{2}-\d{2})\s*[—–-]\s*(.+?)\s*$")
 
@@ -265,6 +265,7 @@ def document_head() -> str:
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
+{CSP_META}
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
